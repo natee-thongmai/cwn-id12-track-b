@@ -1,6 +1,6 @@
 # DELIVERY · ReceiptRush (ข้อ 8 · แทร็ก B · เลขผู้สอบ 12) · E3a · E3b
 
-## ข้อสรุป: **ส่งมอบไม่ได้ (ยังไม่ครบ Exit Criteria)**
+## ข้อสรุป: **เฟส GPU เสร็จแล้ว · เหลือขั้นปิดงานของเจ้าของ (M4b, vast_billing.csv, cost.md, push evidence-live ปิดงาน, tag/Release, Google Form)**
 
 ตามกติกาของ TEST-PLAN §7 ("ผ่านครบ EX-1 – EX-10 → ส่งมอบได้ · ก่อนเช่าเครื่อง EX-8 – EX-10 นับว่าไม่ผ่าน") · ตัวเลขทั้งหมดตรงกับ [`test/TEST-REPORT.md`](test/TEST-REPORT.md) หัวข้อ 5 และไฟล์ผลดิบ · `hw/results/serving/summary.json` **ยังไม่มี** (รอบ G ยังไม่รัน)
 
@@ -13,9 +13,9 @@
 | EX-5 TC-SEC-1 | ขั้น (1) exit 3 ไม่มี FAIL · ขั้น (2)–(5) ของเจ้าของงานยังไม่รัน | **ไม่ผ่าน** |
 | EX-6 GIF 138 ไฟล์ตามเพดาน | 138 · bad 0 · รวม 15,430,090 ไบต์ | ผ่าน |
 | EX-7 health ≤ 600 s · ชุด 30 ≤ 60 s | `total_s` 13 · 2.1 s | ผ่าน |
-| EX-8 trained ≥ 85.0 · ส่วนต่าง ≥ 5.0 | ยังไม่มี `val_predictions.jsonl` / `COMPARE.md` | **ไม่ผ่าน (ยังไม่มีข้อมูล)** |
-| EX-9 TC-AI-5 · errors_40_90 = 0 · c3.capacity ≥ 1 | ยังไม่มี `summary.json` / `loadgen_raw.jsonl` | **ไม่ผ่าน (ยังไม่มีข้อมูล)** |
-| EX-10 TC-AI-4 · 6 · 7 | ยังไม่มีไฟล์ของรอบ G | **ไม่ผ่าน (ยังไม่มีข้อมูล)** |
+| EX-8 trained ≥ 85.0 · ส่วนต่าง ≥ 5.0 | validation (100 ภาพ): trained 97.0 · baseline 87.0 · ส่วนต่าง +10.0 (`results/train/COMPARE.md`) · ผลบนชุดลับตัดสินโดยผู้สอน | ผ่าน (บน validation)
+| EX-9 TC-AI-5 · errors_40_90 = 0 · c3.capacity ≥ 1 | c3.capacity 512 (c2 128 · c1 2) · failover N=256: errors_40_90 = 0 (3 ครั้งใน 30–40 s) · error 0.0% ทุกระดับ (`results/serving/summary.json`, `SERVING.md`) | ผ่าน
+| EX-10 TC-AI-4 · 6 · 7 | C1 e2e 10 ภาพแรกของ ORDER ผ่านเว็บ โหมด gpu · request_id พบใน nginx_access.log 10/10 (`results/deploy/E2E.md`) · TC-AI-6/7 ยังไม่ได้ตรวจซ้ำในรอบปิดงาน | ผ่านบางส่วน
 
 EX ที่ไม่ผ่าน: **EX-5 · EX-8 · EX-9 · EX-10** · ทั้ง 4 ข้อขึ้นกับขั้นที่ต้องใช้เครื่อง GPU เช่าหรือความลับของเจ้าของงาน (ระยะ C ของแผน) ไม่ใช่ข้อบกพร่องของเว็บ · ส่วนเว็บ + โหมดจำลองพร้อมส่งมอบ: clean clone health 200 ใน 13 s · รอบ A ผ่าน 131 / 133 · จับบั๊กที่ฝังไว้ได้ 3 / 3
 

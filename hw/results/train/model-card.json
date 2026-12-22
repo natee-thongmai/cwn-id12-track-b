@@ -1,0 +1,30 @@
+{
+  "tag": "hw-12b-fcjziz",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "train_seconds": 2167.8,
+  "best_epoch": 1,
+  "files": [
+    {
+      "name": "adapter.tar.gz",
+      "sha256": "9504d7850815b9b564d77079e24a57e5692ca38e873342cdfa7506e393b8ef91",
+      "bytes": 32303897
+    }
+  ],
+  "vllm_version": "0.34.0",
+  "selected_checkpoint": "epoch_1",
+  "val_metric": 97.0,
+  "val_loss": 0.044124,
+  "epochs_trained": 3,
+  "method": "lora",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "image_size": 1024,
+  "processor_kwargs": {
+    "size": {
+      "longest_edge": 1048576,
+      "shortest_edge": 65536
+    }
+  },
+  "max_tokens": 512,
+  "adapter_dir": "/root/hw/results/train/weights/adapter"
+}

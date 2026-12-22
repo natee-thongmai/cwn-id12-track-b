@@ -1,10 +1,8 @@
 # AUDIT · ReceiptRush (id12 · Track B) · ตรวจกับ processor / tokenizer เท่านั้น (ไม่โหลดน้ำหนักโมเดล)
 
-> backend `offline`: ผลนี้ใช้ตรวจล่วงหน้า **ต้องรัน `python3 audit.py --backend transformers` อีกครั้งบนเครื่องที่เช่า (phase `setup` หลัง `prepare.py`) เพื่อยืนยันกับ processor จริง**
-
-- สคริปต์: `hw/app/ai/train/audit.py --backend offline` · ผลรวม: **PASS**
-- processor: pure-Python byte-level BPE + jinja2 from `Qwen/Qwen3-VL-2B-Instruct` @ `89644892e4d85e24eaac8bacfd4f463576704203` (tokenizer.json, chat_template.json, preprocessor_config.json, tokenizer_config.json)
-- ข้อมูล: CORD-v2 ground truth + meta.image_size only (prepare.py --source gt-only, no images) · train 800 · validation 100
+- สคริปต์: `hw/app/ai/train/audit.py --backend transformers` · ผลรวม: **PASS**
+- processor: transformers 5.22.2
+- ข้อมูล: CORD-v2 parquet (original image bytes) · train 800 · validation 100
 - prompt: `prompt.md` sha256 `f04afb304de44ea9006be210619ba169a95451d4284d84233c7da3599701a2ee` · `max_tokens` 512 · `IMAGE_SIZE` 1024 · `processor_kwargs` `{"size": {"longest_edge": 1048576, "shortest_edge": 65536}}`
 
 | ข้อ | ผล | รายละเอียด |

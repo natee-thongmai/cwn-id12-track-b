@@ -1,0 +1,55 @@
+{
+  "tag": "hw-12b-fcjziz",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "method": "lora",
+  "seed": 362526346,
+  "epochs": 3,
+  "batch_size": 1,
+  "learning_rate": 0.0002,
+  "image_size": 1024,
+  "lora_rank": 8,
+  "gpus": 1,
+  "selected_checkpoint": "epoch_1",
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": "model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q|k|v|o)_proj|mlp\\.(gate|up|down)_proj)",
+  "grad_accum": 4,
+  "effective_batch": 4,
+  "warmup_steps": 10,
+  "lr_schedule": "linear warmup 10 steps -> constant -> linear decay over the last 30% of planned steps",
+  "optimizer": "AdamW (weight_decay 0, grad clip 1.0)",
+  "max_tokens": 512,
+  "processor_kwargs": {
+    "size": {
+      "longest_edge": 1048576,
+      "shortest_edge": 65536
+    }
+  },
+  "loss": "answer tokens + <|im_end|> only (prompt + image tokens masked to -100)",
+  "selection": "validation only: max val_metric (total_exact_pct), then min val_loss, then later epoch",
+  "epoch_plan": {
+    "mode": "auto",
+    "epochs": 3,
+    "total_steps": 600,
+    "decay_steps": 180,
+    "measured_epoch1_seconds": 725.8,
+    "planned_at_elapsed_seconds": 746.1,
+    "projected_end_minutes": 36.6,
+    "target_minutes": 37.5,
+    "max_minutes": 55.0
+  },
+  "steps_per_epoch": 200,
+  "train_examples": 800,
+  "val_examples": 100,
+  "dataset": "naver-clova-ix/cord-v2 (train + validation only; test never used)",
+  "prompt_sha256": "f04afb304de44ea9006be210619ba169a95451d4284d84233c7da3599701a2ee",
+  "split_sha256": "918a9d2363982e05a37b4547d02eefe40b10aeeee98441f09d33d7384cd28ba2",
+  "backend": "qwen",
+  "versions": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.22.2",
+    "peft": "0.21.3",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  }
+}
