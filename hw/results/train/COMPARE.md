@@ -11,6 +11,16 @@ On the rental machine, inspect the trained predictions below against the corresp
 
 | Confirmed wrong ID | Reason |
 |---|---|
+| 288da034 | ยอดรวมจริง 60,500 แต่โมเดลตอบ 40,500 |
+| 47a205bb | ตกรายการ GORENGAN 6 ชิ้น รวม 6,000 |
+| 79f14871 | BUBUR GO 2 ที่รวม 40,000 แต่โมเดลใส่ 20,000 ซึ่งเป็นราคาต่อที่ |
+| 7c47c9d5 | ตกรายการ TRUFFLE CREAM 1 ที่ ราคา 77,000 |
+| 7dd49cb0 | ยอดจ่ายจริง 36,000 จากเงินสด 50,000 หักเงินทอน 14,000 แต่โมเดลตอบ 38,000 |
+| 8d970efb | ตกรายการ ADD CHICKEN BOX ราคา 909 |
+| 973edab7 | โมเดลใช้ชื่อหมวดแทนชื่อสินค้า โดยรายการจริงคือ Nasi Cap Cay Porsi Besar, Teh Tawar และ Fu Yung Hai |
+| a73e02c3 | โมเดลรวม Chili Pepper Croquette กับ Cheese Croquette เป็นรายการเดียว ทั้งที่บิลแยกเป็นสองรายการ ราคาที่ละ 14,000 |
+| aa498e3c | ตกรายการ Extra Jelly Lychee 1 ที่ ราคา 5,000 |
+| f540eadd | ตกรายการ Topping Milo Sparkle ราคา 1,250 และอ่านขนาดแพ็ก 14 ชิ้นเป็นจำนวนสั่ง ทั้งที่บิลระบุ 2 แพ็ก |
 
 ### IDs available for manual review
 
