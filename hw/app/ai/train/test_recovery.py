@@ -1,12 +1,16 @@
 """Exercise CSV crash recovery without loading a model or using a GPU."""
 import csv
+import hashlib
+import json
+import os
 import tempfile
 import unittest
+from argparse import Namespace
 from pathlib import Path
 from unittest.mock import patch
 
-from common import TRAIN_LOG_HEADER, VAL_LOG_HEADER, replace_dir_atomic
-from train import recover_log
+from common import TRAIN_LOG_HEADER, VAL_LOG_HEADER, env_identity, replace_dir_atomic
+from train import check_split, recover_log, train_config
 
 
 class LogRecovery(unittest.TestCase):
@@ -61,6 +65,37 @@ class LogRecovery(unittest.TestCase):
         self.assertEqual((current / "state").read_text(), "previous")
         replace_dir_atomic(new, current)
         self.assertEqual((current / "state").read_text(), "next")
+
+    def test_split_checks_actual_image_bytes(self):
+        base = Path(self.tmp.name)
+        image = base / "image.jpg"
+        image.write_bytes(b"original image")
+        sha = hashlib.sha256(image.read_bytes()).hexdigest()
+        rows = {"train": [{"id": "train_000", "sha256": sha, "image": image.name}], "val": []}
+        split = base / "split.json"
+        split.write_text(json.dumps({"train": [{"id": "train_000", "sha256": sha}], "val": []}))
+        check_split(rows, split, True, base)
+        image.write_bytes(b"modified image")
+        with self.assertRaises(SystemExit):
+            check_split(rows, split, True, base)
+
+
+class TrainConfigSeed(unittest.TestCase):
+    def test_derived_seed_is_integer_before_and_after_completion(self):
+        nonce = "smoke1234567"
+        with patch.dict(os.environ, {"NONCE": nonce, "STUDENT_TAG": "hw-12b-smoke1", "SEED": ""}):
+            ident = env_identity("test")
+        args = Namespace(base_model="fake", lr=0.001, image_size=256, rank=8, alpha=16,
+                         dropout=0.0, grad_accum=1, warmup_steps=1, decay_frac=0.1)
+        state = {"plan": {"epochs": 2}, "epochs_done": 2, "steps_per_epoch": 1,
+                 "n_train": 1, "n_val": 1, "prompt_sha256": "", "split_sha256": ""}
+        expected = int(hashlib.sha256(nonce.encode()).hexdigest()[:8], 16)
+        for done in (False, True):
+            state["done"] = done
+            config = train_config(args, ident, state, "fake", None)
+            self.assertIs(type(config["seed"]), int)
+            self.assertEqual(config["seed"], expected)
+            self.assertNotIn(nonce, json.dumps(config))
 
 
 if __name__ == "__main__":

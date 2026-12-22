@@ -198,7 +198,7 @@ def load_rows(data_dir: Path, prefix: str) -> list[dict]:
     return rows
 
 
-def check_split(rows: dict, split_path: Path, allow_small: bool) -> str:
+def check_split(rows: dict, split_path: Path, allow_small: bool, data_dir: Path) -> str:
     """The data on disk must be exactly what split.json lists (ids + image sha256)."""
     split = read_json(split_path)
     if split is None:
@@ -208,6 +208,12 @@ def check_split(rows: dict, split_path: Path, allow_small: bool) -> str:
         got = [(r["id"], r["sha256"]) for r in rows[key]]
         if want != got:
             die(f"data/{key}.jsonl differs from split.json ({key})", prog=PROG)
+        for row in rows[key]:
+            image = (data_dir / row["image"]).resolve()
+            if not image.is_relative_to(data_dir.resolve()) or not image.is_file():
+                die(f"invalid image path for {row['id']}", prog=PROG)
+            if sha256_file(image) != row["sha256"]:
+                die(f"image hash differs from split.json for {row['id']}", prog=PROG)
     if not allow_small and (len(rows["train"]) != 800 or len(rows["val"]) != 100):
         die("expected 800 train + 100 validation receipts", prog=PROG)
     return sha256_file(split_path)
@@ -440,7 +446,7 @@ def plot_curves(train_rows: list, val_hist: list, best_epoch, path: Path, title:
 def train_config(a, ident: dict, state: dict, backend_name: str, selected) -> dict:
     plan = state["plan"]
     return {
-        "tag": ident["tag"], "base_model": a.base_model, "method": "lora", "seed": "<derived from NONCE in environment>",
+        "tag": ident["tag"], "base_model": a.base_model, "method": "lora", "seed": ident["seed"],
         "epochs": state.get("epochs_done") if state.get("done") else plan.get("epochs"),
         "batch_size": 1, "learning_rate": a.lr, "image_size": a.image_size, "lora_rank": a.rank, "gpus": 1,
         "selected_checkpoint": selected,
@@ -513,7 +519,7 @@ def cmd_train(a) -> int:
     prompt = load_prompt(a.prompt_file)
     prompt_sha = sha256_file(a.prompt_file)
     rows = {"train": load_rows(a.data, "train"), "val": load_rows(a.data, "val")}
-    split_sha = check_split(rows, out / "split.json", a.allow_small)
+    split_sha = check_split(rows, out / "split.json", a.allow_small, a.data)
     random.seed(ident["seed"])
     torch.manual_seed(ident["seed"])
     if torch.cuda.is_available():

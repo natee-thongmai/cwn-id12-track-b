@@ -9,7 +9,7 @@ Transformers with Qwen3-VL support, and PEFT. Install these in the training
 environment before the timed phase.
 
 Set `NONCE`, `STUDENT_TAG`, and optionally the matching `SEED` in the environment;
-never put their values in commands, files or logs. Set `IMAGE_SIZE` consistently
+never write the full NONCE in commands, files or logs. Set `IMAGE_SIZE` consistently
 for training, evaluation and serving. After copying the repository's prompt to
 `~/hw/results/train/prompt.md`, run:
 
@@ -30,12 +30,9 @@ The first completed epoch measures the speed used to plan the remaining epochs;
 the 55-minute guard reserves time for finalization, but cannot preempt an unusually
 slow first epoch or a single long-running operation. Monitor the phase deadline.
 
-The request prohibits writing the seed value. Consequently `train-config.json`
-contains a descriptive placeholder in the required `seed` field; this is not the
-numeric seed required by the external checker. That conflict must be resolved by
-the project owner before a scored run. No actual nonce or seed is stored in the
-config or checkpoint; deterministic per-step random streams are reconstructed from
-the environment during resume.
+`train-config.json` records the integer seed derived from the environment as
+`int(sha256(NONCE)[:8], 16)`; it never stores the full NONCE. Deterministic
+per-step random streams are reconstructed from the environment during resume.
 
 For an isolated CPU smoke test, set a disposable NONCE and matching STUDENT_TAG in
 the process environment and run the following with CPU PyTorch, Pillow and
@@ -46,6 +43,17 @@ training evidence:
 python3 hw/app/ai/train/prepare.py --synthetic 8 3 --ignore-phase --data hw/app/ai/train/.smoke/data --results hw/app/ai/train/.smoke/results
 python3 hw/app/ai/train/audit.py --backend fake --allow-small --data hw/app/ai/train/.smoke/data --results hw/app/ai/train/.smoke/results
 python3 hw/app/ai/train/train.py train --backend fake --ignore-phase --allow-small --epochs 2 --workers 0 --data hw/app/ai/train/.smoke/data --results hw/app/ai/train/.smoke/results --work hw/app/ai/train/.smoke/work
+python3 - <<'PY'
+import csv, hashlib, json, os
+from pathlib import Path
+out = Path('hw/app/ai/train/.smoke/results/train')
+tc = json.loads((out / 'train-config.json').read_text())
+assert type(tc['seed']) is int
+assert tc['seed'] == int(hashlib.sha256(os.environ['NONCE'].encode()).hexdigest()[:8], 16)
+with (out / 'val-log.csv').open(newline='') as f:
+    epochs = [int(row['epoch']) for row in csv.DictReader(f)]
+assert epochs == list(range(1, tc['epochs'] + 1))
+PY
 ```
 
 CPU smoke verification passed with synthetic images and the fake backend: two
