@@ -2,7 +2,7 @@
 
 ## ข้อสรุป: **เฟส GPU เสร็จแล้ว · เหลือเฉพาะขั้นปิดงาน (push evidence-live ปิดงาน, tag/Release, ลบ token, public repo, Google Form)**
 
-ตามกติกาของ TEST-PLAN §7 ("ผ่านครบ EX-1 – EX-10 → ส่งมอบได้ · ก่อนเช่าเครื่อง EX-8 – EX-10 นับว่าไม่ผ่าน") · ตัวเลขทั้งหมดตรงกับ [`test/TEST-REPORT.md`](test/TEST-REPORT.md) หัวข้อ 5 และไฟล์ผลดิบ · `hw/results/serving/summary.json` **ยังไม่มี** (รอบ G ยังไม่รัน)
+ตามกติกาของ TEST-PLAN §7 ("ผ่านครบ EX-1 – EX-10 → ส่งมอบได้ · ก่อนเช่าเครื่อง EX-8 – EX-10 นับว่าไม่ผ่าน") · ตัวเลขทั้งหมดตรงกับ [`test/TEST-REPORT.md`](test/TEST-REPORT.md) หัวข้อ 5 และไฟล์ผลดิบ · `hw/results/serving/summary.json` มีแล้ว (รอบ G รันบนเครื่อง GPU จริง)
 
 | EX | ผลจริง | ผล |
 |---|---|---|
@@ -57,7 +57,7 @@ EX ที่ยังไม่ผ่านเต็ม: **EX-5** (TC-SEC-1 ข�
 | US-26 ไม่สำเร็จ < 1% | FR-22 · NFR-03 | TC-AI-5 | ผ่าน 0/1 · ยังไม่รัน (รอระยะ C) TC-AI-5 |
 | US-27 ยอดรวมแม่น ≥ 85 | FR-20 · FR-21 · NFR-04 · NFR-05 · NFR-12 · NFR-13 | TC-AI-2 · TC-AI-3 · TC-AI-4 · TC-AI-7 | ผ่าน 2/4 · ยังไม่รัน (รอระยะ C) TC-AI-4 TC-AI-7 |
 | US-28 ข้อมูลภายในและ key | FR-06 · FR-15 · FR-19 · BR-G12 · NFR-08 · NFR-09 | TC-SEC-1 – TC-SEC-3 · TC-AUTH-1 · TC-AUTH-2 | ผ่าน 4/5 · ไม่ผ่าน TC-SEC-1 |
-| US-29 GPU 2 ใบ Failover · ไม่หาย | FR-04 · FR-19 · FR-22 · NFR-06 · NFR-07 | TC-FO-1 · TC-OUT-1 · TC-AI-5 | ผ่าน 2/3 · ยังไม่รัน (รอระยะ C) TC-AI-5 |
+| US-29 GPU 2 ใบ Failover · ไม่หาย | FR-04 · FR-19 · FR-22 · NFR-06 · NFR-07 | TC-FO-1 · TC-OUT-1 · TC-AI-5 | ผ่าน 3/3 (TC-AI-5 ผ่านบนเครื่อง GPU: failover N=256 errors_40_90 = 0) |
 | US-30 ปิดเครื่องคืน | FR-23 · NFR-11 | TC-AI-6 | ผ่าน 0/1 · ยังไม่รัน (รอระยะ C) TC-AI-6 |
 
 สรุปตาราง: 

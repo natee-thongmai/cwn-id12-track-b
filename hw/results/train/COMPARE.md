@@ -124,3 +124,16 @@ On the rental machine, inspect the trained predictions below against the corresp
 - `7c8e573f`
 - `1cf0452d`
 - `37b7993d`
+
+## Overfitting check (from `train-log.csv` and `val-log.csv`)
+
+`train_loss` is the mean of the logged steps of each epoch; `val_loss` is the value logged at the end of that epoch (`val-log.csv`).
+
+| epoch | train_loss | val_loss | val total_exact_pct |
+|---:|---:|---:|---:|
+| 1 | 0.0680 | 0.044124 | 97.0 |
+| 2 | 0.0311 | 0.047665 | 95.0 |
+| 3 | 0.0155 | 0.044795 | 97.0 |
+
+Reading: train_loss drops by about 4x from epoch 1 to epoch 3 (0.0680 -> 0.0155) while val_loss does not improve (0.0441 -> 0.0477 -> 0.0448) and val total_exact_pct stays 95-97: after epoch 1 the model only memorizes the 800 training receipts, a mild overfit. The selected checkpoint is epoch 1 (best val_loss 0.044124, total_exact 97.0).
+What to do next: (1) train for 1 epoch (or evaluate every half epoch), which would also cut training time, (2) add more receipts or augmentation, since 100 validation receipts give a coarse 1-point step in total_exact, (3) compare epochs on a larger held-out set before choosing a longer schedule.

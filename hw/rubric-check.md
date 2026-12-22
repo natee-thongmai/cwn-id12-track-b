@@ -12,10 +12,10 @@
 | A3b | `hw/docs/DESIGN.md` · `hw/docs/CONTRACT.md` | API contract Dispatcher ↔ NGINX · Outbox / Dispatcher กับ G3 G4 G5 G6 | ผ่าน (ดูด้วยตา) |
 | A3c | `hw/docs/DESIGN.md` · `CONTRACT.md` §5 | ข้อกำหนดของเว็บเพื่อการตรวจ 5 ส่วน · e2e ใช้ `data-testid` ตาม CONTRACT แล้วผ่าน 131 / 133 | ผ่าน |
 | A4 | `hw/docs/TEST-DATA.md` · `hw/docs/BUGS-SECRET.md` | ค่าขอบ R1–R4 · BUGS-SECRET 3 กติกา (R2 · R4 · G3) พร้อมค่าขอบ · ถูกจับได้ 3 / 3 ใน BUG-HUNT | ผ่าน |
-| B1 | `hw/plan/blocks.json` | 14 บล็อกใน `/workspace/plans/id12-receiptrush-b/blocks.json` · ยังไม่ได้คัดเข้า `hw/plan/` | ผ่าน (คัดเข้า `hw/plan/` แล้ว) |
-| B2 | `hw/plan/PLAN.md` · `dag.png` · `gantt-plan.png` | มีที่ `/workspace/plans/id12-receiptrush-b/` · ยังไม่ได้คัดเข้า repo | ผ่าน (มี `PLAN.md` ใน `hw/plan/`) |
+| B1 | `hw/plan/blocks.json` | 14 บล็อกใน `/workspace/plans/id12-receiptrush-b/blocks.json` | ผ่าน (คัดเข้า `hw/plan/` แล้ว) |
+| B2 | `hw/plan/PLAN.md` · `dag.png` · `gantt-plan.png` | มีที่ `/workspace/plans/id12-receiptrush-b/` | ผ่าน (มี `PLAN.md` ใน `hw/plan/`) |
 | B3a | `hw/plan/REPORT.md` · `gantt-actual.png` | สร้างได้หลังจบ run เท่านั้น | ผ่าน (มี `REPORT.md` ใน `hw/plan/`) |
-| B3b | `hw/agent-team/` | `board.md` · `state.json` · `ledger.jsonl` อยู่ที่ `/workspace/.agent-team/<run_id>/` · ยังไม่ได้คัด | ผ่าน (คัดเข้า `hw/agent-team/` แล้ว) |
+| B3b | `hw/agent-team/` | `board.md` · `state.json` · `ledger.jsonl` อยู่ที่ `/workspace/.agent-team/<run_id>/` | ผ่าน (คัดเข้า `hw/agent-team/` แล้ว) |
 | C1a | `hw/results/deploy/E2E.md` · `nginx_access.log` | ระยะ C (GPU) | ผ่าน (`E2E.md` 10/10 · `nginx_access.log`) |
 | C1b | `hw/evidence/gif/gpu-e2e.gif` | ระยะ C | ผ่าน (`gpu-e2e.gif`) |
 | C2a – C2c | `hw/results/quality/*.jsonl` · `train/COMPARE.md` | K7 K8 K9 · ระยะ C · TC-AI-4 | ผ่าน (predictions 100/100 ทั้งสอง · K9 PASS · validation trained 97.0 vs baseline 87.0 · M4b 10 id ที่เจ้าของยืนยัน · ผลชุดลับตัดสินโดยผู้สอน) |
