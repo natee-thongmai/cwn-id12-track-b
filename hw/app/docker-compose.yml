@@ -1,0 +1,81 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-receiptrush}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-receiptrush-local-only}
+      POSTGRES_DB: ${POSTGRES_DB:-receiptrush}
+      TZ: UTC
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+  nginx:
+    image: nginx:1.27-alpine
+    environment:
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+      STUDENT_TAG: ${STUDENT_TAG:-hw-12b-xxxxxx}
+      NGINX_ENVSUBST_FILTER: '^(AI_API_KEY|STUDENT_TAG)$'
+      TZ: UTC
+    volumes:
+      - ./nginx/default.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./logs:/var/log/hw
+  mock-ai-0:
+    build: ./mock-ai
+    network_mode: service:nginx
+    depends_on: [nginx]
+    environment:
+      MOCK_PORT: 8001
+      MOCK_NAME: mock-ai-0
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_TOKEN_MS: ${MOCK_TOKEN_MS:-0}
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+      TZ: UTC
+  mock-ai-1:
+    build: ./mock-ai
+    network_mode: service:nginx
+    depends_on: [nginx]
+    environment:
+      MOCK_PORT: 8002
+      MOCK_NAME: mock-ai-1
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_TOKEN_MS: ${MOCK_TOKEN_MS:-0}
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+      TZ: UTC
+  web:
+    build: ./web
+    ports: ["3430:3430"]
+    depends_on:
+      db: {condition: service_healthy}
+      nginx: {condition: service_started}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ../../.git:/repo-git:ro
+      - ../results/train:/app/prompt:ro
+    environment:
+      PORT: 3430
+      TZ: UTC
+      DATABASE_URL: ${DATABASE_URL:-postgres://receiptrush:receiptrush-local-only@db:5432/receiptrush}
+      AI_MODE: ${AI_MODE:-mock}
+      ENABLE_TEST_API: ${ENABLE_TEST_API:-1}
+      TEST_KEY: ${TEST_KEY:-hw-test-key}
+      BUG_MODE: ${BUG_MODE:-0}
+      STUDENT_TAG: ${STUDENT_TAG:-hw-12b-xxxxxx}
+      SEED_PASSWORD: ${SEED_PASSWORD:-Hw-test-pass}
+      SESSION_SECRET: ${SESSION_SECRET:-mock-only-session-secret-not-for-gpu-mode}
+      GIT_COMMIT: ${GIT_COMMIT:-}
+      VAST_INSTANCE_ID: ${VAST_INSTANCE_ID:-}
+      AI_BASE_URL: ${AI_BASE_URL:-http://nginx:8080}
+      AI_API_KEY: ${AI_API_KEY:-mock-only-not-a-secret}
+      AI_MODEL: ${AI_MODEL:-trained}
+      AI_MAX_TOKENS: ${AI_MAX_TOKENS:-512}
+      AI_TIMEOUT_MS: ${AI_TIMEOUT_MS:-60000}
+      PROMPT_FILE: ${PROMPT_FILE:-/app/prompt/prompt.md}
+      AI_UPSTREAMS: ${AI_UPSTREAMS:-127.0.0.1:8001,127.0.0.1:8002}
+      DISPATCH_CONCURRENCY: ${DISPATCH_CONCURRENCY:-4}
+      DISPATCH_POLL_MS: ${DISPATCH_POLL_MS:-100}
+      RETRY_BACKOFF_MS: ${RETRY_BACKOFF_MS:-200}
+volumes:
+  pgdata:

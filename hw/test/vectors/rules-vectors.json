@@ -1,0 +1,1685 @@
+{
+  "version": 1,
+  "sources": [
+    "PROBLEM.md §2 §4 §5 §6",
+    "WEB-SPEC.md กติกากลาง G1–G12",
+    "hw/docs/CONTRACT.md §8"
+  ],
+  "cases": [
+    {
+      "id": "R1-1",
+      "rule": "R1",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 499999,
+          "sum_items": 499999,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R1-2",
+      "rule": "R1",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 500000,
+          "sum_items": 500000,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "WARN",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R1-3",
+      "rule": "R1",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 500001,
+          "sum_items": 500001,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "WARN",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R2-4",
+      "rule": "R2",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 100000,
+          "sum_items": 99001,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R2-5",
+      "rule": "R2",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 100000,
+          "sum_items": 99000,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R2-6",
+      "rule": "R2",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 100000,
+          "sum_items": 98999,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "WARN",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R2-7",
+      "rule": "R2",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 100000,
+          "sum_items": 100999,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R2-8",
+      "rule": "R2",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 100000,
+          "sum_items": 101000,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R2-9",
+      "rule": "R2",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 100000,
+          "sum_items": 101001,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "WARN",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R3-10",
+      "rule": "R3",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 21000,
+          "sum_items": 0,
+          "n_items": 0,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "ALERT",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R3-11",
+      "rule": "R3",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 21000,
+          "sum_items": 21000,
+          "n_items": 1,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R3-12",
+      "rule": "R3",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 21000,
+          "sum_items": 21000,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R4-13",
+      "rule": "R4",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": null,
+          "sum_items": 21000,
+          "n_items": 2,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "INVALID",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R4-14",
+      "rule": "R4",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 1,
+          "sum_items": 1,
+          "n_items": 1,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R4-15",
+      "rule": "R4",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 2,
+          "sum_items": 2,
+          "n_items": 1,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "R4-16",
+      "rule": "R4",
+      "scope": "rules",
+      "fn": "decide_status",
+      "args": [
+        {
+          "total": 0,
+          "sum_items": 0,
+          "n_items": 1,
+          "conf_pct": 90
+        }
+      ],
+      "expect": "INVALID",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G1-17",
+      "rule": "G1",
+      "scope": "rules",
+      "fn": "g1_batch_size",
+      "args": [
+        0
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G1_EMPTY"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G1-18",
+      "rule": "G1",
+      "scope": "rules",
+      "fn": "g1_batch_size",
+      "args": [
+        1
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G1-19",
+      "rule": "G1",
+      "scope": "rules",
+      "fn": "g1_batch_size",
+      "args": [
+        30
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G1-20",
+      "rule": "G1",
+      "scope": "rules",
+      "fn": "g1_batch_size",
+      "args": [
+        31
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G1_TOO_MANY"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-21",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.jpg",
+        0
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G2_EMPTY"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-22",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.jpg",
+        5242879
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-23",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.jpg",
+        5242880
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-24",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.jpg",
+        5242881
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G2_SIZE"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-25",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.pdf",
+        1
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G2_TYPE"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-26",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.PNG",
+        100
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-27",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.JPEG",
+        100
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G3-28",
+      "rule": "G3",
+      "scope": "rules",
+      "fn": "g3_urgent",
+      "args": [
+        4,
+        true
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G3-29",
+      "rule": "G3",
+      "scope": "rules",
+      "fn": "g3_urgent",
+      "args": [
+        5,
+        true
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G3-30",
+      "rule": "G3",
+      "scope": "rules",
+      "fn": "g3_urgent",
+      "args": [
+        6,
+        true
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G3_URGENT_LIMIT"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G4-31",
+      "rule": "G4",
+      "scope": "rules",
+      "fn": "g4_next",
+      "args": [
+        true,
+        true,
+        3
+      ],
+      "expect": {
+        "pick": "urgent",
+        "urgent_streak": 4
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G4-32",
+      "rule": "G4",
+      "scope": "rules",
+      "fn": "g4_next",
+      "args": [
+        true,
+        true,
+        4
+      ],
+      "expect": {
+        "pick": "normal",
+        "urgent_streak": 0
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G4-33",
+      "rule": "G4",
+      "scope": "rules",
+      "fn": "g4_next",
+      "args": [
+        true,
+        false,
+        4
+      ],
+      "expect": {
+        "pick": "urgent",
+        "urgent_streak": 5
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G4-34",
+      "rule": "G4",
+      "scope": "rules",
+      "fn": "g4_next",
+      "args": [
+        false,
+        false,
+        1
+      ],
+      "expect": {
+        "pick": null,
+        "urgent_streak": 1
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G5-35",
+      "rule": "G5",
+      "scope": "rules",
+      "fn": "g5_after_attempt",
+      "args": [
+        1,
+        false
+      ],
+      "expect": "RETRY",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G5-36",
+      "rule": "G5",
+      "scope": "rules",
+      "fn": "g5_after_attempt",
+      "args": [
+        2,
+        false
+      ],
+      "expect": "RETRY",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G5-37",
+      "rule": "G5",
+      "scope": "rules",
+      "fn": "g5_after_attempt",
+      "args": [
+        3,
+        false
+      ],
+      "expect": "ERROR",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G5-38",
+      "rule": "G5",
+      "scope": "rules",
+      "fn": "g5_after_attempt",
+      "args": [
+        3,
+        true
+      ],
+      "expect": "SUCCESS",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G6-39",
+      "rule": "G6",
+      "scope": "rules",
+      "fn": "g6_check",
+      "args": [
+        198,
+        1,
+        false
+      ],
+      "expect": {
+        "ok": true,
+        "http": 201,
+        "retry_after": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G6-40",
+      "rule": "G6",
+      "scope": "rules",
+      "fn": "g6_check",
+      "args": [
+        199,
+        1,
+        false
+      ],
+      "expect": {
+        "ok": true,
+        "http": 201,
+        "retry_after": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G6-41",
+      "rule": "G6",
+      "scope": "rules",
+      "fn": "g6_check",
+      "args": [
+        200,
+        1,
+        false
+      ],
+      "expect": {
+        "ok": false,
+        "http": 429,
+        "retry_after": 60
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G6-42",
+      "rule": "G6",
+      "scope": "rules",
+      "fn": "g6_check",
+      "args": [
+        200,
+        9,
+        false
+      ],
+      "expect": {
+        "ok": false,
+        "http": 429,
+        "retry_after": 120
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G6-43",
+      "rule": "G6",
+      "scope": "rules",
+      "fn": "g6_check",
+      "args": [
+        200,
+        5,
+        true
+      ],
+      "expect": {
+        "ok": true,
+        "http": 201,
+        "retry_after": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G7-44",
+      "rule": "G7",
+      "scope": "rules",
+      "fn": "g7_pick",
+      "args": [
+        [
+          "OK",
+          "WARN"
+        ]
+      ],
+      "expect": "WARN",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G7-45",
+      "rule": "G7",
+      "scope": "rules",
+      "fn": "g7_pick",
+      "args": [
+        [
+          "WARN",
+          "ALERT",
+          "INVALID"
+        ]
+      ],
+      "expect": "INVALID",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G7-46",
+      "rule": "G7",
+      "scope": "rules",
+      "fn": "g7_pick",
+      "args": [
+        [
+          null,
+          null
+        ]
+      ],
+      "expect": "OK",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G8-47",
+      "rule": "G8",
+      "scope": "rules",
+      "fn": "g8_reason",
+      "args": [
+        "aaaaaaaaa",
+        "reviewer"
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G8_REASON_SHORT"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G8-48",
+      "rule": "G8",
+      "scope": "rules",
+      "fn": "g8_reason",
+      "args": [
+        "aaaaaaaaaa",
+        "reviewer"
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G8-49",
+      "rule": "G8",
+      "scope": "rules",
+      "fn": "g8_reason",
+      "args": [
+        "aaaaaaaaaaa",
+        "reviewer"
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-50",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        0,
+        0,
+        0
+      ],
+      "expect": {
+        "x10": null,
+        "text": "NA"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-51",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        1,
+        15,
+        0
+      ],
+      "expect": {
+        "x10": 63,
+        "text": "6.3"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-52",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        799,
+        201,
+        0
+      ],
+      "expect": {
+        "x10": 799,
+        "text": "79.9"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-53",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        8,
+        2,
+        0
+      ],
+      "expect": {
+        "x10": 800,
+        "text": "80.0"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-54",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        801,
+        199,
+        0
+      ],
+      "expect": {
+        "x10": 801,
+        "text": "80.1"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G10-55",
+      "rule": "G10",
+      "scope": "rules",
+      "fn": "g10_alert",
+      "args": [
+        799
+      ],
+      "expect": "red",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G10-56",
+      "rule": "G10",
+      "scope": "rules",
+      "fn": "g10_alert",
+      "args": [
+        800
+      ],
+      "expect": "none",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G10-57",
+      "rule": "G10",
+      "scope": "rules",
+      "fn": "g10_alert",
+      "args": [
+        801
+      ],
+      "expect": "none",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G10-58",
+      "rule": "G10",
+      "scope": "rules",
+      "fn": "g10_alert",
+      "args": [
+        null
+      ],
+      "expect": "none",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G11-59",
+      "rule": "G11",
+      "scope": "rules",
+      "fn": "g11_header",
+      "args": [],
+      "expect": "date,unit,total,ok,warn,alert,invalid,error,ok_rate",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G11-60",
+      "rule": "G11",
+      "scope": "rules",
+      "fn": "g11_row",
+      "args": [
+        {
+          "date": "2026-12-21",
+          "unit": "U1",
+          "total": 2,
+          "ok": 1,
+          "warn": 1,
+          "alert": 0,
+          "invalid": 0,
+          "error": 0,
+          "ok_rate": "50.0"
+        }
+      ],
+      "expect": "2026-12-21,U1,2,1,1,0,0,0,50.0",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G12-61",
+      "rule": "G12",
+      "scope": "rules",
+      "fn": "g12_can",
+      "args": [
+        "staff",
+        "submit"
+      ],
+      "expect": true,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G12-62",
+      "rule": "G12",
+      "scope": "rules",
+      "fn": "g12_can",
+      "args": [
+        "staff",
+        "view_telemetry"
+      ],
+      "expect": false,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G12-63",
+      "rule": "G12",
+      "scope": "rules",
+      "fn": "g12_can",
+      "args": [
+        "reviewer",
+        "override"
+      ],
+      "expect": true,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G12-64",
+      "rule": "G12",
+      "scope": "rules",
+      "fn": "g12_can",
+      "args": [
+        "reviewer",
+        "submit"
+      ],
+      "expect": false,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G12-65",
+      "rule": "G12",
+      "scope": "rules",
+      "fn": "g12_can",
+      "args": [
+        "admin",
+        "view_telemetry"
+      ],
+      "expect": true,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G12-66",
+      "rule": "G12",
+      "scope": "rules",
+      "fn": "g12_can",
+      "args": [
+        "admin",
+        "override"
+      ],
+      "expect": false,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-67",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"items\":[{\"price\":\"10.500\"},{\"price\":\"10.500\"}],\"total\":\"21.000\"}",
+        [
+          {
+            "token": "2",
+            "logprob": -0.1
+          },
+          {
+            "token": "1",
+            "logprob": -0.05
+          }
+        ],
+        60
+      ],
+      "expect": {
+        "total": 21000,
+        "n_items": 2,
+        "sum_items": 21000,
+        "conf_pct": 86
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-68",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"items\":[],\"total\":60.0}",
+        [],
+        10
+      ],
+      "expect": {
+        "total": 600,
+        "n_items": 0,
+        "sum_items": 0,
+        "conf_pct": 100
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-69",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"total\":",
+        [],
+        40
+      ],
+      "expect": null,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-70",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"total\":\"5\"}",
+        [],
+        512
+      ],
+      "expect": null,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-71",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "[{\"total\":\"5\"}]",
+        [],
+        10
+      ],
+      "expect": null,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-72",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"items\":[],\"total\":null}",
+        [],
+        12
+      ],
+      "expect": {
+        "total": null,
+        "n_items": 0,
+        "sum_items": 0,
+        "conf_pct": 100
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-extra-72",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "a.gif",
+        100
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G2_TYPE"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G2-extra-73",
+      "rule": "G2",
+      "scope": "rules",
+      "fn": "g2_item",
+      "args": [
+        "noext",
+        100
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G2_TYPE"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G3-extra-74",
+      "rule": "G3",
+      "scope": "rules",
+      "fn": "g3_urgent",
+      "args": [
+        6,
+        false
+      ],
+      "expect": {
+        "ok": true,
+        "code": null
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G4-extra-75",
+      "rule": "G4",
+      "scope": "rules",
+      "fn": "g4_next",
+      "args": [
+        false,
+        true,
+        2
+      ],
+      "expect": {
+        "pick": "normal",
+        "urgent_streak": 0
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G4-extra-76",
+      "rule": "G4",
+      "scope": "rules",
+      "fn": "g4_sequence",
+      "args": [
+        [
+          {
+            "id": "N1",
+            "urgent": false
+          },
+          {
+            "id": "N2",
+            "urgent": false
+          },
+          {
+            "id": "N3",
+            "urgent": false
+          },
+          {
+            "id": "N4",
+            "urgent": false
+          },
+          {
+            "id": "N5",
+            "urgent": false
+          },
+          {
+            "id": "N6",
+            "urgent": false
+          },
+          {
+            "id": "N7",
+            "urgent": false
+          },
+          {
+            "id": "N8",
+            "urgent": false
+          },
+          {
+            "id": "N9",
+            "urgent": false
+          },
+          {
+            "id": "N10",
+            "urgent": false
+          },
+          {
+            "id": "U1",
+            "urgent": true
+          },
+          {
+            "id": "U2",
+            "urgent": true
+          },
+          {
+            "id": "U3",
+            "urgent": true
+          },
+          {
+            "id": "U4",
+            "urgent": true
+          },
+          {
+            "id": "U5",
+            "urgent": true
+          },
+          {
+            "id": "U6",
+            "urgent": true
+          },
+          {
+            "id": "U7",
+            "urgent": true
+          },
+          {
+            "id": "U8",
+            "urgent": true
+          },
+          {
+            "id": "U9",
+            "urgent": true
+          },
+          {
+            "id": "U10",
+            "urgent": true
+          }
+        ],
+        0
+      ],
+      "expect": [
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "N1",
+        "U5",
+        "U6",
+        "U7",
+        "U8",
+        "N2",
+        "U9",
+        "U10",
+        "N3",
+        "N4",
+        "N5",
+        "N6",
+        "N7",
+        "N8",
+        "N9",
+        "N10"
+      ],
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G6-extra-77",
+      "rule": "G6",
+      "scope": "rules",
+      "fn": "g6_check",
+      "args": [
+        200,
+        8,
+        false
+      ],
+      "expect": {
+        "ok": false,
+        "http": 429,
+        "retry_after": 60
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G8-extra-78",
+      "rule": "G8",
+      "scope": "rules",
+      "fn": "g8_reason",
+      "args": [
+        "  abcdefghi  ",
+        "reviewer"
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G8_REASON_SHORT"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G8-extra-79",
+      "rule": "G8",
+      "scope": "rules",
+      "fn": "g8_reason",
+      "args": [
+        "abcdefghij",
+        "staff"
+      ],
+      "expect": {
+        "ok": false,
+        "code": "G8_FORBIDDEN"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-extra-80",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        9,
+        1,
+        0
+      ],
+      "expect": {
+        "x10": 900,
+        "text": "90.0"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-extra-81",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        2,
+        1,
+        0
+      ],
+      "expect": {
+        "x10": 667,
+        "text": "66.7"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-extra-82",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "g9_ok_rate",
+      "args": [
+        1,
+        0,
+        0
+      ],
+      "expect": {
+        "x10": 1000,
+        "text": "100.0"
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-extra-83",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "bangkok_date",
+      "args": [
+        "2026-12-20T16:59:59.999Z"
+      ],
+      "expect": "2026-12-20",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "G9-extra-84",
+      "rule": "G9",
+      "scope": "rules",
+      "fn": "bangkok_date",
+      "args": [
+        "2026-12-20T17:00:00.000Z"
+      ],
+      "expect": "2026-12-21",
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-85",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "is_truncated",
+      "args": [
+        511,
+        "stop"
+      ],
+      "expect": false,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-86",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "is_truncated",
+      "args": [
+        512,
+        "stop"
+      ],
+      "expect": true,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-87",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "is_truncated",
+      "args": [
+        300,
+        "length"
+      ],
+      "expect": true,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-88",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "is_truncated",
+      "args": [
+        511,
+        null
+      ],
+      "expect": false,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-89",
+      "rule": "ANSWER",
+      "scope": "rules",
+      "fn": "find_total_span",
+      "args": [
+        "{\"total\": \"60.000\"}"
+      ],
+      "expect": [
+        11,
+        17
+      ],
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-90",
+      "rule": "ANSWER",
+      "scope": "rules",
+      "fn": "find_total_span",
+      "args": [
+        "{\"items\": [], \"total\": null}"
+      ],
+      "expect": [
+        23,
+        27
+      ],
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-91",
+      "rule": "ANSWER",
+      "scope": "rules",
+      "fn": "find_total_span",
+      "args": [
+        "{\"items\": []}"
+      ],
+      "expect": null,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-92",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "Here is the JSON: {\"total\":\"5\"}",
+        [],
+        20
+      ],
+      "expect": null,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-93",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"items\":[],\"total\":NaN}",
+        [],
+        20
+      ],
+      "expect": null,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-94",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "parse_model_text",
+      "args": [
+        "{\"items\":[{\"price\":null},\"x\",{\"price\":\"free\"}],\"total\":\"Rp 1,346,000\"}",
+        [],
+        20
+      ],
+      "expect": {
+        "total": 1346000,
+        "n_items": 3,
+        "sum_items": 0,
+        "conf_pct": 100
+      },
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-95",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "conf_pct",
+      "args": [
+        []
+      ],
+      "expect": 100,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-96",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "conf_pct",
+      "args": [
+        [
+          {
+            "logprob": -0.1
+          },
+          {
+            "logprob": -0.05
+          }
+        ]
+      ],
+      "expect": 86,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "ANSWER-extra-97",
+      "rule": "ANSWER",
+      "scope": "answer",
+      "fn": "conf_pct",
+      "args": [
+        [
+          {
+            "logprob": -9999
+          }
+        ]
+      ],
+      "expect": 0,
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "TELEMETRY-extra-98",
+      "rule": "TELEMETRY",
+      "scope": "rules",
+      "fn": "attempt_upstream_outcomes",
+      "args": [
+        "127.0.0.1:8002, 127.0.0.1:8001",
+        true
+      ],
+      "expect": [
+        {
+          "upstream": "127.0.0.1:8002",
+          "ok": false
+        },
+        {
+          "upstream": "127.0.0.1:8001",
+          "ok": true
+        }
+      ],
+      "tc": null,
+      "note": ""
+    },
+    {
+      "id": "TELEMETRY-extra-99",
+      "rule": "TELEMETRY",
+      "scope": "rules",
+      "fn": "attempt_upstream_outcomes",
+      "args": [
+        "-",
+        false
+      ],
+      "expect": [],
+      "tc": null,
+      "note": ""
+    }
+  ]
+}

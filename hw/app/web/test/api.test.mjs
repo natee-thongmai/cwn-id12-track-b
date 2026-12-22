@@ -1,0 +1,19 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import http from 'node:http';
+import {once} from 'node:events';
+const db=process.env.API_TEST_DATABASE_URL;
+test('API integration: sessions, queue, permissions, overrides and report', {skip:!db,timeout:30000},async()=>{
+ const mock=http.createServer((req,res)=>{const data=JSON.stringify({choices:[{delta:{content:'{"items":[{"price":"100"}],"total":"100"}'},finish_reason:null}]});res.writeHead(200,{'content-type':'text/event-stream','x-upstream':'127.0.0.1:8001'});res.end(`data: ${data}\n\ndata: ${JSON.stringify({choices:[{delta:{},finish_reason:'stop'}],usage:{completion_tokens:10}})}\n\ndata: [DONE]\n\n`)}).listen(0,'127.0.0.1');await once(mock,'listening');
+ const port=39000+Math.floor(Math.random()*2000),key='integration-key',password='integration-password';const proc=spawn(process.execPath,['server.mjs'],{cwd:new URL('..',import.meta.url),env:{...process.env,PORT:String(port),DATABASE_URL:db,NEXT_DISABLED:'1',SEED_PASSWORD:password,SESSION_SECRET:'integration-session',ENABLE_TEST_API:'1',TEST_KEY:key,AI_BASE_URL:`http://127.0.0.1:${mock.address().port}`,RETRY_BACKOFF_MS:'1'},stdio:'inherit'});const base=`http://127.0.0.1:${port}`;
+ async function request(path,opts={}){return fetch(base+path,opts)}
+ try{let ready=false;for(let i=0;i<100;i++){try{if((await request('/api/health')).ok){ready=true;break}}catch{}await new Promise(r=>setTimeout(r,100))}assert.ok(ready,'server starts');
+ assert.equal((await request('/api/test/reset',{method:'POST'})).status,403);assert.equal((await request('/api/test/reset',{method:'POST',headers:{'X-Test-Key':key}})).status,200);
+ async function login(username){const res=await request('/api/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({username,password})});assert.equal(res.status,200);return res.headers.get('set-cookie').split(';')[0]}
+ const staff=await login('staff1'),staff2=await login('staff2'),reviewer=await login('reviewer1'),admin=await login('admin1');assert.equal((await request('/api/items',{headers:{cookie:admin}})).status,403);assert.equal((await request('/telemetry',{headers:{cookie:staff}})).status,403);
+ const form=new FormData();form.append('files',new Blob(['data'],{type:'image/jpeg'}),'i1_s100_t100.jpg');let response=await request('/api/batches',{method:'POST',headers:{cookie:staff},body:form});assert.equal(response.status,201);const id=(await response.json()).items[0].id;
+ let item;for(let i=0;i<100;i++){const rr=await request(`/api/items/${id}`,{headers:{cookie:reviewer}});item=(await rr.json()).item;if(item.status==='OK')break;await new Promise(r=>setTimeout(r,100))}assert.equal(item.status,'OK');assert.equal(item.seq,1);assert.equal(item.attempts,1);assert.equal((await request('/api/items',{headers:{cookie:staff2}})).status,200);assert.equal((await (await request('/api/items',{headers:{cookie:staff2}})).json()).items.length,0);
+ const override=reason=>request(`/api/items/${id}/override`,{method:'POST',headers:{cookie:reviewer,'content-type':'application/json'},body:JSON.stringify({status:'WARN',reason})});assert.equal((await override('123456789')).status,400);assert.equal((await override('1234567890')).status,200);response=await request(`/api/items/${id}`,{headers:{cookie:reviewer}});const result=await response.json();assert.equal(result.item.original_status,'OK');assert.equal(result.overrides.length,1);response=await request('/api/report',{headers:{cookie:reviewer}});const report=await response.json();assert.equal(report.rows[0].warn,1);assert.equal(report.rows[0].ok_rate,'0.0');assert.equal(report.rows[0].alert_flag,'red');assert.match(await (await request('/api/report.csv',{headers:{cookie:reviewer}})).text(),/^date,unit,total,ok,warn,alert,invalid,error,ok_rate\n/);
+ }finally{proc.kill('SIGTERM');mock.close()}
+});

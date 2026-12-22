@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*storage-state*
+node_modules/
+__pycache__/
+.local/
+hw/results/train/weights/
+hw/app/logs/*.log
+# B14: raw screenshot frames, per-run setup state and dev runs stay local (the GIFs in hw/evidence/gif are the evidence)
+hw/test/evidence/*/frames/
+hw/test/evidence/*/state/
+hw/test/evidence/round-dev/

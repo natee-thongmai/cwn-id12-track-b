@@ -1,0 +1,30 @@
+log_format hw '$request_id|$msec|$upstream_addr|$upstream_response_time|$request_time|$status|$request_method|$uri|${STUDENT_TAG}';
+map $http_authorization $hw_auth_ok { default 0; "Bearer ${AI_API_KEY}" 1; }
+upstream hw_ai {
+    least_conn;
+    server 127.0.0.1:8001 max_fails=1 fail_timeout=30s;
+    server 127.0.0.1:8002 max_fails=1 fail_timeout=30s;
+}
+server {
+    listen 8080;
+    client_max_body_size 32m;
+    access_log /var/log/hw/nginx_access.log hw;
+    error_log /var/log/hw/nginx_error.log warn;
+    add_header X-Request-Id $request_id always;
+    add_header X-Upstream $upstream_addr always;
+    location / {
+        if ($hw_auth_ok = 0) { return 401 '{"error":{"message":"unauthorized","type":"auth","code":401}}'; }
+        proxy_pass http://hw_ai;
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_set_header X-Request-Id $request_id;
+        proxy_hide_header X-Request-Id;
+        proxy_hide_header X-Upstream;
+        proxy_buffering off;
+        proxy_cache off;
+        proxy_next_upstream error timeout non_idempotent;
+        proxy_connect_timeout 2s;
+        proxy_send_timeout 65s;
+        proxy_read_timeout 65s;
+    }
+}

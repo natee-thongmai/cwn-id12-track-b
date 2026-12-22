@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReceiptRush · Live Training Dashboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a111d;color:#e5edf7;font:15px system-ui,sans-serif}main{width:1280px;height:720px;padding:20px;display:flex;flex-direction:column;gap:14px}header{height:64px;display:flex;justify-content:space-between;align-items:center}h1{font-size:23px;margin:0;letter-spacing:.02em}header p,.hint{color:#9baec6;margin:4px 0 0;font-size:12px}.stamp{text-align:right;font:13px ui-monospace,monospace;line-height:1.6;color:#bdd0e5}.stamp strong{color:#74e2bd}.grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px}.panel{border:1px solid #263b54;border-radius:12px;background:#111e2d;padding:16px;overflow:hidden;display:flex;flex-direction:column}.title{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.title h2{font-size:16px;margin:0}.badge{font-size:11px;color:#9bb5cc;border:1px solid #38516b;border-radius:20px;padding:4px 8px}.screen{flex:1;min-height:0;background:#080f19;border:1px solid #283b50;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#8ba0b8;overflow:hidden}.screen img{width:100%;height:100%;object-fit:contain}.gpu{padding:11px 0;border-top:1px solid #25384d}.gpu:first-of-type{border-top:0}.gpu-line{display:flex;justify-content:space-between;margin-bottom:8px}.muted{color:#9baec6}.bar{height:8px;background:#25364b;border-radius:5px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:#4ed7ae}.stats{display:flex;justify-content:space-between;font:12px ui-monospace,monospace;color:#adbed0;margin-top:7px}.chart{flex:1;min-height:0;width:100%}.legend{display:flex;gap:18px;color:#b0c0d1;font-size:12px}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.eval-number{font:700 30px ui-monospace,monospace;margin:18px 0 14px}.eval-number small{font-size:14px;color:#9baec6}.eval-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-size:13px}.eval-details div{background:#17283a;border-radius:7px;padding:10px}.eval-details b{display:block;margin-top:5px;overflow-wrap:anywhere}.error{color:#ffad9f}.footer{font-size:11px;color:#8da3bb}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>ReceiptRush <span class="muted">/ Live Training</span></h1><p>hw-12b · สถานะการฝึกและประเมินผลจากเครื่องที่เช่า</p></div><div class="stamp"><div id="clock">UTC —</div><div>nonce: <strong id="nonce">—</strong> · commit: <span id="commit">—</span> · phase: <span id="phase">—</span></div></div></header>
+<div class="grid">
+<section class="panel"><div class="title"><h2>01 · Vast.ai Instances</h2><span class="badge" id="instance-status">รอภาพล่าสุด</span></div><div class="screen"><span id="instance-placeholder">รอภาพ Instances ที่เบลอข้อมูลส่วนตัวแล้ว</span><img id="instances" alt="ภาพหน้า Vast.ai Instances ล่าสุด" hidden></div><p class="hint">ภาพต้องผ่านการเบลอข้อมูลส่วนตัวก่อนส่งเข้า dashboard</p></section>
+<section class="panel"><div class="title"><h2>02 · GPU / nvidia-smi</h2><span class="badge" id="gpu-status">รอข้อมูล</span></div><div id="gpus"></div><p class="hint">การใช้งานและหน่วยความจำจากเครื่องที่เช่า</p></section>
+<section class="panel"><div class="title"><h2>03 · Training &amp; validation</h2><span class="badge" id="chart-status">รอข้อมูล</span></div><canvas class="chart" id="chart" aria-label="กราฟ train loss, val loss และ validation metric"></canvas><div class="legend"><span><i style="background:#54d7ad"></i>Train loss</span><span><i style="background:#f4b860"></i>Val loss</span><span><i style="background:#72aaff"></i>Total exact %</span></div></section>
+<section class="panel"><div class="title"><h2>04 · Evaluation progress</h2><span class="badge" id="eval-status">รอข้อมูล</span></div><div class="eval-number"><span id="done">—</span> <small>/ <span id="total">—</span> รายการ</small></div><div class="bar"><span id="eval-bar"></span></div><div class="eval-details"><div>Errors<b class="error" id="errors">—</b></div><div>ความคืบหน้า<b id="percent">—</b></div><div>Baseline / upstream<b id="baseline">—</b></div><div>Predictions / upstream<b id="predictions">—</b></div></div></section>
+</div><div class="footer" id="source-status">รอข้อมูลจากตัวเชื่อมต่อในเครื่อง · ไม่มีการสร้างข้อมูลจำลอง</div>
+</main>
+<script>
+'use strict';
+// The local collector supplies redacted instance imagery and live measurements.
+// POST-free integration: call window.updateDashboard(data), or serve data.json alongside this page.
+const $ = id => document.getElementById(id);
+const show = v => v === undefined || v === null || v === '' ? '—' : String(v);
+const number = v => v === null || v === undefined || v === '' || !Number.isFinite(Number(v)) ? null : Number(v);
+const countMap = v => v && typeof v === 'object' && Object.keys(v).length ? Object.entries(v).map(([k,n]) => `${k}: ${n}`).join(' · ') : '—';
+function clock(){ $('clock').textContent = `UTC ${new Date().toISOString().replace('T',' ').slice(0,19)}`; }
+function draw(series){
+ const canvas=$('chart'), rect=canvas.getBoundingClientRect(), ratio=window.devicePixelRatio||1;
+ canvas.width=Math.round(rect.width*ratio);canvas.height=Math.round(rect.height*ratio);
+ const ctx=canvas.getContext('2d');ctx.scale(ratio,ratio); const w=rect.width,h=rect.height,p=27;
+ ctx.strokeStyle='#2b4055';ctx.fillStyle='#8da3bb';ctx.font='11px system-ui';
+ for(let i=0;i<4;i++){let y=p+(h-2*p)*i/3;ctx.beginPath();ctx.moveTo(p,y);ctx.lineTo(w-8,y);ctx.stroke();}
+ const items=[['train_loss','#54d7ad'],['val_loss','#f4b860'],['val_metric','#72aaff']].map(([key,color])=>({color,points:Array.isArray(series?.[key])?series[key].map((v,i)=>({x:number(v?.x)??i,y:number(typeof v==='object'?v.y:v)})).filter(v=>v.y!==null):[]}));
+ const points=items.flatMap(s=>s.points); if(!points.length){ctx.fillText('รอข้อมูลจาก train-log.csv และ val-log.csv',p,h/2);return;}
+ let xmin=Math.min(...points.map(v=>v.x)),xmax=Math.max(...points.map(v=>v.x)),ymin=Math.min(0,...points.map(v=>v.y)),ymax=Math.max(...points.map(v=>v.y)); if(xmin===xmax)xmax=xmin+1;if(ymin===ymax)ymax=ymin+1;
+ ctx.fillText(ymax.toFixed(2),0,p);ctx.fillText(ymin.toFixed(2),0,h-p);items.forEach(s=>{ctx.strokeStyle=s.color;ctx.lineWidth=2;ctx.beginPath();s.points.forEach((v,i)=>{let x=p+(v.x-xmin)/(xmax-xmin)*(w-p-8),y=h-p-(v.y-ymin)/(ymax-ymin)*(h-2*p);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke()});
+}
+let current={};
+function updateDashboard(data){
+ if(!data || typeof data!=='object')return;current=data;
+ $('nonce').textContent=show(data.nonce);$('commit').textContent=show(data.commit);$('phase').textContent=show(data.phase);
+ const img=$('instances'), source=data.instances_image;
+ if(typeof source==='string' && /^(data:image\/(jpeg|png);base64,|blob:|\/)/.test(source)){img.src=source;img.hidden=false;$('instance-placeholder').hidden=true;$('instance-status').textContent='ภาพล่าสุด'}else{img.hidden=true;img.removeAttribute('src');$('instance-placeholder').hidden=false;$('instance-status').textContent='รอภาพล่าสุด'}
+ const gpus=Array.isArray(data.gpus)?data.gpus:[];$('gpus').replaceChildren();
+ for(let i=0;i<2;i++){const gpu=gpus[i]||{},util=number(gpu.util), used=number(gpu.memory_used_mb),total=number(gpu.memory_total_mb);const el=document.createElement('div');el.className='gpu';el.innerHTML='<div class="gpu-line"><strong></strong><span class="muted"></span></div><div class="bar"><span></span></div><div class="stats"><span></span><span></span></div>';el.querySelector('strong').textContent=`GPU ${i} · ${show(gpu.name)}`;el.querySelector('.muted').textContent=util===null?'—':`${util}%`;el.querySelector('.bar span').style.width=`${Math.min(100,Math.max(0,util??0))}%`;const spans=el.querySelectorAll('.stats span');spans[0].textContent=`หน่วยความจำ ${show(used)} / ${show(total)} MB`;spans[1].textContent=`util ${util===null?'—':util+'%'}`;$('gpus').append(el)}
+ $('gpu-status').textContent=gpus.length>=2?'ข้อมูลล่าสุด':'รอ GPU ทั้ง 2 ใบ';draw(data.series);$('chart-status').textContent=data.series?'ข้อมูลล่าสุด':'รอข้อมูล';
+ const e=data.eval||{},done=number(e.done),total=number(e.total),pct=done!==null&&total!==null&&total>0?Math.max(0,Math.min(100,100*done/total)):null;
+ $('done').textContent=show(done);$('total').textContent=show(total);$('errors').textContent=show(e.errors);$('percent').textContent=pct===null?'—':`${pct.toFixed(1)}%`;$('eval-bar').style.width=`${pct??0}%`;$('baseline').textContent=countMap(e.baseline_upstreams);$('predictions').textContent=countMap(e.prediction_upstreams);$('eval-status').textContent=data.eval?'ข้อมูลล่าสุด':'รอข้อมูล';$('source-status').textContent='ข้อมูลล่าสุดจากตัวเชื่อมต่อในเครื่อง';
+}
+window.updateDashboard=updateDashboard;clock();setInterval(clock,1000);updateDashboard({});$('source-status').textContent='รอข้อมูลจากตัวเชื่อมต่อในเครื่อง · ไม่มีการสร้างข้อมูลจำลอง';
+async function poll(){try{const r=await fetch('./data.json',{cache:'no-store'});if(!r.ok)throw Error('unavailable');updateDashboard(await r.json())}catch(_){$('source-status').textContent='รอข้อมูลจากตัวเชื่อมต่อในเครื่อง หรือเชื่อมต่อไม่สำเร็จ'}}
+if(location.protocol!=='file:'){poll();setInterval(poll,5000)}window.addEventListener('resize',()=>draw(current.series));
+</script>
+</body>
+</html>
