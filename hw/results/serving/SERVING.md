@@ -32,3 +32,4 @@ ginx_access.log). The retry succeeded each time, so the c1/c2 error rate stays 0
 ginx_c1.conf/
 ginx_c2.conf list only 8001 while the running NGINX evidently still had the c3 upstream list in that period.
 - At c2 N=512 (an already failing level) NGINX hit Too many open files (10 HTTP 500 within one second at 09:17:22 UTC); this did not affect any level that counts as a pass.
+- `nginx_access.log` has 14 rows whose `$upstream_addr` is not a `127.0.0.1:800x` address: 10 HTTP 500 with `-` or empty (NGINX hit `Too many open files` at c2 N=512, see above) and 4 HTTP 502 with the group name `gpu_backend` (alone or after a failed attempt) when both replicas were briefly unavailable around the failover. These are raw log lines, left unedited; the matching 6 of those requests have no `x_upstream` in `loadgen_raw.jsonl`. The failover window counted 3 errors in 30-40 s and 0 in 40-90 s, as reported above.

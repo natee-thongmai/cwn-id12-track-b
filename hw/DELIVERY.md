@@ -1,6 +1,6 @@
 # DELIVERY · ReceiptRush (ข้อ 8 · แทร็ก B · เลขผู้สอบ 12) · E3a · E3b
 
-## ข้อสรุป: **เฟส GPU เสร็จแล้ว · เหลือขั้นปิดงานของเจ้าของ (M4b, vast_billing.csv, cost.md, push evidence-live ปิดงาน, tag/Release, Google Form)**
+## ข้อสรุป: **เฟส GPU เสร็จแล้ว · เหลือเฉพาะขั้นปิดงาน (push evidence-live ปิดงาน, tag/Release, ลบ token, public repo, Google Form)**
 
 ตามกติกาของ TEST-PLAN §7 ("ผ่านครบ EX-1 – EX-10 → ส่งมอบได้ · ก่อนเช่าเครื่อง EX-8 – EX-10 นับว่าไม่ผ่าน") · ตัวเลขทั้งหมดตรงกับ [`test/TEST-REPORT.md`](test/TEST-REPORT.md) หัวข้อ 5 และไฟล์ผลดิบ · `hw/results/serving/summary.json` **ยังไม่มี** (รอบ G ยังไม่รัน)
 
@@ -17,7 +17,7 @@
 | EX-9 TC-AI-5 · errors_40_90 = 0 · c3.capacity ≥ 1 | c3.capacity 512 (c2 128 · c1 2) · failover N=256: errors_40_90 = 0 (3 ครั้งใน 30–40 s) · error 0.0% ทุกระดับ (`results/serving/summary.json`, `SERVING.md`) | ผ่าน
 | EX-10 TC-AI-4 · 6 · 7 | C1 e2e 10 ภาพแรกของ ORDER ผ่านเว็บ โหมด gpu · request_id พบใน nginx_access.log 10/10 (`results/deploy/E2E.md`) · TC-AI-6/7 ยังไม่ได้ตรวจซ้ำในรอบปิดงาน | ผ่านบางส่วน
 
-EX ที่ไม่ผ่าน: **EX-5 · EX-8 · EX-9 · EX-10** · ทั้ง 4 ข้อขึ้นกับขั้นที่ต้องใช้เครื่อง GPU เช่าหรือความลับของเจ้าของงาน (ระยะ C ของแผน) ไม่ใช่ข้อบกพร่องของเว็บ · ส่วนเว็บ + โหมดจำลองพร้อมส่งมอบ: clean clone health 200 ใน 13 s · รอบ A ผ่าน 131 / 133 · จับบั๊กที่ฝังไว้ได้ 3 / 3
+EX ที่ยังไม่ผ่านเต็ม: **EX-5** (TC-SEC-1 ขั้น (2)–(5) ของเจ้าของงานยังไม่รัน) และ **EX-10** ผ่านบางส่วน (TC-AI-4 ผ่าน · TC-AI-6/7 ไม่ได้ตรวจซ้ำหลังเฟส GPU) · EX-8 และ EX-9 ผ่านแล้วด้วยผลจริงบนเครื่อง GPU · ส่วนเว็บ + โหมดจำลอง: clean clone health 200 ใน 13 s · รอบ A ผ่าน 131 / 133 · จับบั๊กที่ฝังไว้ได้ 3 / 3
 
 ข้อบกพร่องที่ค้าง (ไม่ใช่ Critical / High): DEF-1 ชื่อไฟล์ไทยเป็น mojibake (Medium · `Busboy` ไม่ตั้ง `defParamCharset:'utf8'`) · DEF-2 restart nginx ในโหมดจำลองทำให้ mock หลุด (Low) · OBS-1 cookie ยังใช้ได้หลัง logout (Low) · รายละเอียด [`test/EXPLORATION.md`](test/EXPLORATION.md) · [`test/TEST-REPORT.md`](test/TEST-REPORT.md) หัวข้อ 4
 
