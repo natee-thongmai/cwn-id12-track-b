@@ -1,0 +1,78 @@
+{
+ "tc": "TC-G9-7",
+ "title": "bangkokDate boundary · report-date = D",
+ "level": "E2E + UNIT",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:08:52.860Z",
+ "ended": "2026-12-22T03:08:54.850Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "bangkokDate(2026-12-20T16:59:59.999Z)",
+   "expected": "2026-12-20",
+   "actual": "2026-12-20",
+   "ok": true
+  },
+  {
+   "name": "bangkokDate(2026-12-20T17:00:00.000Z)",
+   "expected": "2026-12-21",
+   "actual": "2026-12-21",
+   "ok": true
+  },
+  {
+   "name": "report-date input.value",
+   "expected": "2026-12-22",
+   "actual": "2026-12-22",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-7/003.png",
+   "hold": 2.5,
+   "caption": "UNIT bangkokDate (hw/app/web/lib/rules.mjs)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-7/004.png",
+   "hold": 2,
+   "caption": "reviewer1 /report opens on today (Asia/Bangkok)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-7/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

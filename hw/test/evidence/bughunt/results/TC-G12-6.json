@@ -1,0 +1,51 @@
+{
+ "tc": "TC-G12-6",
+ "title": "admin1 /telemetry → 200 · pending · ≥ 2 upstream rows",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:46.405Z",
+ "ended": "2026-12-22T03:09:47.005Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "HTTP",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "upstream-row ≥ 2",
+   "expected": "≥ 2",
+   "actual": "2",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-6/001.png",
+   "hold": 2.5,
+   "caption": "admin1 /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-6/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

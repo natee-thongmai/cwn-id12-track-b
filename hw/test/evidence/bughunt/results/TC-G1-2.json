@@ -1,0 +1,80 @@
+{
+ "tc": "TC-G1-2",
+ "title": "normal batch of 31 → 400 G1_TOO_MANY",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:02:52.537Z",
+ "ended": "2026-12-22T03:02:58.826Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-UI(e) submit-error count 1 and visible",
+   "expected": "1 visible",
+   "actual": "1 visible",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(f) Thai text",
+   "expected": "Thai text",
+   "actual": "ส่งได้ไม่เกิน 30 ภาพต่อชุด",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(g) submit-ok not visible",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) error",
+   "expected": "G1_TOO_MANY",
+   "actual": "G1_TOO_MANY",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) Thai message",
+   "expected": "Thai text",
+   "actual": "ส่งได้ไม่เกิน 30 ภาพต่อชุด",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) items before = after 5 s",
+   "expected": "30",
+   "actual": "30",
+   "ok": true
+  },
+  {
+   "name": "rows with _b31_",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-2/001.png",
+   "hold": 3,
+   "caption": "staff1 /submit → 400 G1_TOO_MANY"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-2/002.png",
+   "hold": 2,
+   "caption": "reviewer1 /results · rows with _b31_"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-2/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

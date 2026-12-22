@@ -1,0 +1,69 @@
+{
+ "tc": "TC-G2-2",
+ "title": "5,242,881 bytes → 400 G2_SIZE",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:03:15.865Z",
+ "ended": "2026-12-22T03:03:23.236Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-UI(e) submit-error count 1 and visible",
+   "expected": "1 visible",
+   "actual": "1 visible",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(f) Thai text",
+   "expected": "Thai text",
+   "actual": "ไฟล์ต้องมีขนาดไม่เกิน 5 MB",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(g) submit-ok not visible",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) error",
+   "expected": "G2_SIZE",
+   "actual": "G2_SIZE",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) Thai message",
+   "expected": "Thai text",
+   "actual": "ไฟล์ต้องมีขนาดไม่เกิน 5 MB",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) items before = after 5 s",
+   "expected": "32",
+   "actual": "32",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-2/001.png",
+   "hold": 3,
+   "caption": "staff1 /submit → 400 G2_SIZE"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

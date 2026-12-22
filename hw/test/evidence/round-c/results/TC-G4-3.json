@@ -1,0 +1,79 @@
+{
+ "tc": "TC-G4-3",
+ "title": "normal n01 n02 · urgent u01–u05",
+ "level": "E2E",
+ "round": "round-c",
+ "run_id": "round-c-031330",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:14:00.902Z",
+ "ended": "2026-12-22T03:14:01.562Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "PAUSE → 200 {\"paused\":true}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "ok": true
+  },
+  {
+   "name": "ACC(2) [batch 1]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "RESUME → 200 {\"paused\":false}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":false}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":false}}",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "all FINAL",
+   "actual": "all FINAL in 0.5 s",
+   "ok": true
+  },
+  {
+   "name": "SEQ (items ordered by data-seq)",
+   "expected": "u01 u02 u03 u04 n01 u05 n02",
+   "actual": "u01 u02 u03 u04 n01 u05 n02",
+   "ok": true
+  },
+  {
+   "name": "data-seq = 1..7",
+   "expected": "1,2,3,4,5,6,7",
+   "actual": "1,2,3,4,5,6,7",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G4-3-setup/001.png",
+   "hold": 1.2,
+   "caption": "PAUSE · staff1 sent 2 ปกติ (n01–n02) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G4-3-setup/002.png",
+   "hold": 1.2,
+   "caption": "PAUSE · staff1 sent 5 ด่วน (u01–u05) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G4-3/003.png",
+   "hold": 3,
+   "caption": "reviewer1 /results sorted by data-seq (ลำดับหยิบ)"
+  },
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G4-3/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

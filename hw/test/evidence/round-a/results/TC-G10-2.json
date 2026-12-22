@@ -1,0 +1,67 @@
+{
+ "tc": "TC-G10-2",
+ "title": "U2 OK 8 · WARN 2 → 80.0 · not red",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:23.805Z",
+ "ended": "2026-12-22T02:20:25.596Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-ok-rate",
+   "expected": "80.0",
+   "actual": "80.0",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-alert",
+   "expected": "none",
+   "actual": "none",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G10-2/003.png",
+   "hold": 3,
+   "caption": "reviewer1 /report · 2026-12-22"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G10-2/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

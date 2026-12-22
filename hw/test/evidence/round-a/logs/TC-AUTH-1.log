@@ -1,0 +1,3 @@
+$ docker compose exec -T web node -e "fetch('http://nginx:8080/v1/chat/completions',{method:'POST',headers:{'content-type':'application/json'},body:'{}'}).then(r=>console.log(r.status))"
+401
+

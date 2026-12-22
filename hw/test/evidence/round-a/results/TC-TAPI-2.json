@@ -1,0 +1,67 @@
+{
+ "tc": "TC-TAPI-2",
+ "title": "PAUSE holds the queue · RESUME processes it",
+ "level": "API + E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:18.572Z",
+ "ended": "2026-12-22T02:22:27.735Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "PAUSE → 200 {\"paused\":true}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "ok": true
+  },
+  {
+   "name": "ACC(1)",
+   "expected": "201 · accepted=1 · items=1 all QUEUED",
+   "actual": "201 · accepted=1 · items=1 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "5 s later: status QUEUED · seq empty",
+   "expected": "[\"QUEUED\",\"\"]",
+   "actual": "[\"QUEUED\",\"\"]",
+   "ok": true
+  },
+  {
+   "name": "admin1 telemetry-pending",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "after RESUME: OK ≤ 10 s",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TAPI-2/001.png",
+   "hold": 1.8,
+   "caption": "PAUSE + 5 s · ROW QUEUED"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TAPI-2/002.png",
+   "hold": 1.8,
+   "caption": "admin1 /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TAPI-2/003.png",
+   "hold": 1.8,
+   "caption": "RESUME · ROW OK"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TAPI-2/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

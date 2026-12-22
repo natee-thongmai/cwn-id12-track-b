@@ -1,0 +1,126 @@
+{
+ "charter": "CH-02",
+ "at": "2026-12-22T03:15:42.281Z",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:15:39Z",
+  "instance": null
+ },
+ "data": {
+  "build": {
+   "tag": "hw-12b-xxxxxx",
+   "mode": "mock",
+   "commit": "34d24dc",
+   "utc": "2026-12-22T03:15:39Z",
+   "instance": null
+  },
+  "staff2_get_u1": {
+   "status": 404,
+   "json": {
+    "error": "NOT_FOUND",
+    "message": "NOT_FOUND"
+   },
+   "location": null,
+   "retry": null
+  },
+  "staff2_override_u1": {
+   "status": 403,
+   "json": {
+    "error": "FORBIDDEN",
+    "message": "ไม่มีสิทธิ์เข้าหน้านี้"
+   },
+   "location": null,
+   "retry": null
+  },
+  "staff1_report_csv": {
+   "status": 403,
+   "json": {
+    "error": "FORBIDDEN",
+    "message": "ไม่มีสิทธิ์เข้าหน้านี้"
+   },
+   "location": null,
+   "retry": null
+  },
+  "admin_get_item": {
+   "status": 403,
+   "json": {
+    "error": "FORBIDDEN",
+    "message": "ไม่มีสิทธิ์เข้าหน้านี้"
+   },
+   "location": null,
+   "retry": null
+  },
+  "forged_me": {
+   "status": 401,
+   "json": {
+    "error": "UNAUTHENTICATED",
+    "message": "UNAUTHENTICATED"
+   },
+   "location": null,
+   "retry": null
+  },
+  "no_sig_me": {
+   "status": 401,
+   "json": {
+    "error": "UNAUTHENTICATED",
+    "message": "UNAUTHENTICATED"
+   },
+   "location": null,
+   "retry": null
+  },
+  "logout": 200,
+  "reuse_after_logout_me": {
+   "status": 200,
+   "json": {
+    "username": "staff1",
+    "role": "staff",
+    "unit": "U1"
+   },
+   "location": null,
+   "retry": null
+  },
+  "login_page_logged_in": {
+   "status": 200,
+   "json": null,
+   "text": "<!DOCTYPE html><html lang=\"th\"><head><meta charSet=\"utf-8\"/><title>เข้าสู่ระบบ · ReceiptRush</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"next-head-count\" content=\"3\"/><link rel=\"icon\" href=\"/receiptrush-logo.png\"/><noscript data-n-css=\"\"></noscript><script",
+   "location": null,
+   "retry": null
+  },
+  "root_redirect": {
+   "staff1": "/submit",
+   "anon": "/login"
+  },
+  "reset_from_reviewer_no_key": {
+   "status": 403,
+   "json": {
+    "error": "BAD_TEST_KEY",
+    "message": "BAD_TEST_KEY"
+   },
+   "location": null,
+   "retry": null
+  },
+  "admin_report_csv": {
+   "status": 403,
+   "json": {
+    "error": "FORBIDDEN",
+    "message": "ไม่มีสิทธิ์เข้าหน้านี้"
+   },
+   "location": null,
+   "retry": null
+  },
+  "staff_telemetry_api": {
+   "status": 403,
+   "json": {
+    "error": "FORBIDDEN",
+    "message": "ไม่มีสิทธิ์เข้าหน้านี้"
+   },
+   "location": null,
+   "retry": null
+  },
+  "any_5xx": false,
+  "p403_status": 403
+ },
+ "notes": []
+}

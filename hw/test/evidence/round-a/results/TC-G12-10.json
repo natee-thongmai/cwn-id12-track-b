@@ -1,0 +1,95 @@
+{
+ "tc": "TC-G12-10",
+ "title": "4 accounts log in · wrong password rejected (V1)",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:21:27.696Z",
+ "ended": "2026-12-22T02:21:30.278Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "staff1 lands on",
+   "expected": "/submit",
+   "actual": "/submit",
+   "ok": true
+  },
+  {
+   "name": "staff2 lands on",
+   "expected": "/submit",
+   "actual": "/submit",
+   "ok": true
+  },
+  {
+   "name": "reviewer1 lands on",
+   "expected": "/results",
+   "actual": "/results",
+   "ok": true
+  },
+  {
+   "name": "admin1 lands on",
+   "expected": "/telemetry",
+   "actual": "/telemetry",
+   "ok": true
+  },
+  {
+   "name": "wrong-pass: login-error visible",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "wrong-pass: URL still /login",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "wrong-pass: GET /api/me",
+   "expected": "401",
+   "actual": "401",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-10/001.png",
+   "hold": 1.2,
+   "caption": "staff1 logged in → /submit"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-10/002.png",
+   "hold": 1.2,
+   "caption": "staff2 logged in → /submit"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-10/003.png",
+   "hold": 1.2,
+   "caption": "reviewer1 logged in → /results"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-10/004.png",
+   "hold": 1.2,
+   "caption": "admin1 logged in → /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-10/005.png",
+   "hold": 2,
+   "caption": "staff1 + wrong-pass (new context)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-10/006.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

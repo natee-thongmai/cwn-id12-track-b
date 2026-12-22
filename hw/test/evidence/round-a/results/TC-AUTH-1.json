@@ -1,0 +1,33 @@
+{
+ "tc": "TC-AUTH-1",
+ "title": "NGINX without Authorization → 401",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:29.228Z",
+ "ended": "2026-12-22T02:22:30.039Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "stdout",
+   "expected": "401",
+   "actual": "401",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AUTH-1/001.png",
+   "hold": 2.5,
+   "caption": "SYS (cwd /tmp/rr-clean/hw/app · project rr-sys1-ac59322e)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AUTH-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

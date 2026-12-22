@@ -1,0 +1,39 @@
+{
+ "tc": "TC-SEC-3",
+ "title": "tampered cookie (role → reviewer) is rejected",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:10:50.147Z",
+ "ended": "2026-12-22T03:10:50.697Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "GET /api/me",
+   "expected": "401",
+   "actual": "401",
+   "ok": true
+  },
+  {
+   "name": "GET /report → 302 /login",
+   "expected": "[302,true]",
+   "actual": "[302,true]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-SEC-3/001.png",
+   "hold": 2.5,
+   "caption": "forged rc_session (payload role=reviewer, old signature)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-SEC-3/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

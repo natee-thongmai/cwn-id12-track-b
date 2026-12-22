@@ -1,0 +1,63 @@
+{
+ "tc": "TC-SYS-3",
+ "title": ".env.example mock values",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:43.666Z",
+ "ended": "2026-12-22T02:16:44.096Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "line AI_MODE=mock",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "line ENABLE_TEST_API=1",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "line TEST_KEY=hw-test-key",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "line BUG_MODE=0",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "line MOCK_DELAY_MS=200",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "STUDENT_TAG= ~ ^STUDENT_TAG=hw-12b-[a-z0-9]{6}$",
+   "expected": "match",
+   "actual": "STUDENT_TAG=hw-12b-xxxxxx",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SYS-3/001.png",
+   "hold": 2.5,
+   "caption": "SYS"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SYS-3/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

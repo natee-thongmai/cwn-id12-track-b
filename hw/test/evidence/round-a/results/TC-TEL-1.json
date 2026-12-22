@@ -1,0 +1,69 @@
+{
+ "tc": "TC-TEL-1",
+ "title": "/telemetry: pending counts normal only · no receipt data",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:37.248Z",
+ "ended": "2026-12-22T02:22:40.132Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(5) [normal]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(3) [urgent]",
+   "expected": "201 · accepted=3 · items=3 all QUEUED",
+   "actual": "201 · accepted=3 · items=3 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending ~ ^[0-9]+$ and = 5",
+   "expected": "5",
+   "actual": "5",
+   "ok": true
+  },
+  {
+   "name": "upstream-row data-upstream",
+   "expected": "[\"127.0.0.1:8001\",\"127.0.0.1:8002\"]",
+   "actual": "[\"127.0.0.1:8001\",\"127.0.0.1:8002\"]",
+   "ok": true
+  },
+  {
+   "name": "data-state ∈ {up, down}",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "page text contains i2_s21000_t21000",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "result-row count",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TEL-1/001.png",
+   "hold": 3,
+   "caption": "admin1 /telemetry (PAUSE · 5 normal + 3 urgent queued)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TEL-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

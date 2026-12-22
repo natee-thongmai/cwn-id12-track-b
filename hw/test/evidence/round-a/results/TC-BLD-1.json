@@ -1,0 +1,234 @@
+{
+ "tc": "TC-BLD-1",
+ "title": "build-stamp on every page (tag · mock · commit · server UTC)",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:21:30.493Z",
+ "ended": "2026-12-22T02:21:44.866Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "/login: build-stamp count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "/login: text ~ regex",
+   "expected": "tag · mock · 7 hex · UTC",
+   "actual": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T02:21:30Z",
+   "ok": true
+  },
+  {
+   "name": "/login: commit = HEAD",
+   "expected": "34d24dc",
+   "actual": "34d24dc",
+   "ok": true
+  },
+  {
+   "name": "/login: |server UTC − local clock| ≤ 5 s",
+   "expected": "≤ 5 s",
+   "actual": "0.902 s",
+   "ok": true
+  },
+  {
+   "name": "/login: time changes after 2 s",
+   "expected": "changed",
+   "actual": "changed",
+   "ok": true
+  },
+  {
+   "name": "403 page (staff1 /report): build-stamp count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "403 page (staff1 /report): text ~ regex",
+   "expected": "tag · mock · 7 hex · UTC",
+   "actual": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T02:21:33Z",
+   "ok": true
+  },
+  {
+   "name": "403 page (staff1 /report): commit = HEAD",
+   "expected": "34d24dc",
+   "actual": "34d24dc",
+   "ok": true
+  },
+  {
+   "name": "403 page (staff1 /report): |server UTC − local clock| ≤ 5 s",
+   "expected": "≤ 5 s",
+   "actual": "0.209 s",
+   "ok": true
+  },
+  {
+   "name": "403 page (staff1 /report): time changes after 2 s",
+   "expected": "changed",
+   "actual": "changed",
+   "ok": true
+  },
+  {
+   "name": "/submit: build-stamp count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "/submit: text ~ regex",
+   "expected": "tag · mock · 7 hex · UTC",
+   "actual": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T02:21:35Z",
+   "ok": true
+  },
+  {
+   "name": "/submit: commit = HEAD",
+   "expected": "34d24dc",
+   "actual": "34d24dc",
+   "ok": true
+  },
+  {
+   "name": "/submit: |server UTC − local clock| ≤ 5 s",
+   "expected": "≤ 5 s",
+   "actual": "0.517 s",
+   "ok": true
+  },
+  {
+   "name": "/submit: time changes after 2 s",
+   "expected": "changed",
+   "actual": "changed",
+   "ok": true
+  },
+  {
+   "name": "/results: build-stamp count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "/results: text ~ regex",
+   "expected": "tag · mock · 7 hex · UTC",
+   "actual": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T02:21:37Z",
+   "ok": true
+  },
+  {
+   "name": "/results: commit = HEAD",
+   "expected": "34d24dc",
+   "actual": "34d24dc",
+   "ok": true
+  },
+  {
+   "name": "/results: |server UTC − local clock| ≤ 5 s",
+   "expected": "≤ 5 s",
+   "actual": "0.841 s",
+   "ok": true
+  },
+  {
+   "name": "/results: time changes after 2 s",
+   "expected": "changed",
+   "actual": "changed",
+   "ok": true
+  },
+  {
+   "name": "/report: build-stamp count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "/report: text ~ regex",
+   "expected": "tag · mock · 7 hex · UTC",
+   "actual": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T02:21:40Z",
+   "ok": true
+  },
+  {
+   "name": "/report: commit = HEAD",
+   "expected": "34d24dc",
+   "actual": "34d24dc",
+   "ok": true
+  },
+  {
+   "name": "/report: |server UTC − local clock| ≤ 5 s",
+   "expected": "≤ 5 s",
+   "actual": "0.138 s",
+   "ok": true
+  },
+  {
+   "name": "/report: time changes after 2 s",
+   "expected": "changed",
+   "actual": "changed",
+   "ok": true
+  },
+  {
+   "name": "/telemetry: build-stamp count",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "/telemetry: text ~ regex",
+   "expected": "tag · mock · 7 hex · UTC",
+   "actual": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T02:21:42Z",
+   "ok": true
+  },
+  {
+   "name": "/telemetry: commit = HEAD",
+   "expected": "34d24dc",
+   "actual": "34d24dc",
+   "ok": true
+  },
+  {
+   "name": "/telemetry: |server UTC − local clock| ≤ 5 s",
+   "expected": "≤ 5 s",
+   "actual": "0.482 s",
+   "ok": true
+  },
+  {
+   "name": "/telemetry: time changes after 2 s",
+   "expected": "changed",
+   "actual": "changed",
+   "ok": true
+  }
+ ],
+ "notes": [
+  "git rev-parse --short=7 HEAD of /tmp/rr-clean = 34d24dc"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/001.png",
+   "hold": 1.4,
+   "caption": "/login · build-stamp"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/002.png",
+   "hold": 1.4,
+   "caption": "403 page (staff1 /report) · build-stamp"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/003.png",
+   "hold": 1.4,
+   "caption": "/submit · build-stamp"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/004.png",
+   "hold": 1.4,
+   "caption": "/results · build-stamp"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/005.png",
+   "hold": 1.4,
+   "caption": "/report · build-stamp"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/006.png",
+   "hold": 1.4,
+   "caption": "/telemetry · build-stamp"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-BLD-1/007.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

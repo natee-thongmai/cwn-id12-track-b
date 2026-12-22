@@ -1,0 +1,75 @@
+{
+ "tc": "TC-G2-5",
+ "title": ".gif / no extension → 400 G2_TYPE",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:03:32.723Z",
+ "ended": "2026-12-22T03:03:43.532Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-API(a) [gif] HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) [gif] error",
+   "expected": "G2_TYPE",
+   "actual": "G2_TYPE",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) [gif] Thai message",
+   "expected": "Thai text",
+   "actual": "รับเฉพาะไฟล์ JPG หรือ PNG",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) [gif] items before = after 5 s",
+   "expected": "33",
+   "actual": "33",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) [no ext] HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) [no ext] error",
+   "expected": "G2_TYPE",
+   "actual": "G2_TYPE",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) [no ext] Thai message",
+   "expected": "Thai text",
+   "actual": "รับเฉพาะไฟล์ JPG หรือ PNG",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) [no ext] items before = after 5 s",
+   "expected": "33",
+   "actual": "33",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-5/001.png",
+   "hold": 3,
+   "caption": "POST /api/batches (staff1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-5/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

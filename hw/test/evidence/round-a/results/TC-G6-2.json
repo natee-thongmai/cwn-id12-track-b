@@ -1,0 +1,50 @@
+{
+ "tc": "TC-G6-2",
+ "title": "P 180 · 19 normal (P + n = 199) → ACC(19)",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:19:17.624Z",
+ "ended": "2026-12-22T02:19:19.909Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "precondition telemetry-pending = P before",
+   "expected": "180",
+   "actual": "180",
+   "ok": true
+  },
+  {
+   "name": "ACC(19)",
+   "expected": "201 · accepted=19 · items=19 all QUEUED",
+   "actual": "201 · accepted=19 · items=19 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending text",
+   "expected": "199",
+   "actual": "199",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-2/001.png",
+   "hold": 1.5,
+   "caption": "staff1 cap181–cap199 → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-2/002.png",
+   "hold": 2,
+   "caption": "admin1 /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-2/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

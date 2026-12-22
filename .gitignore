@@ -12,3 +12,10 @@ hw/app/logs/*.log
 hw/test/evidence/*/frames/
 hw/test/evidence/*/state/
 hw/test/evidence/round-dev/
+# GPU run artifacts that go to the Release / stay out of git
+hw/results/train/adapter/
+*.safetensors
+*.tar.gz
+*.pt
+.tmp/
+.smoke/

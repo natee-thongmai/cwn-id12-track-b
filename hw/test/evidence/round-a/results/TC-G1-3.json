@@ -1,0 +1,80 @@
+{
+ "tc": "TC-G1-3",
+ "title": "0 files → rejected (UI) · 400 G1_EMPTY (API)",
+ "level": "E2E + API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:17:18.915Z",
+ "ended": "2026-12-22T02:17:29.934Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-UI(e) submit-error count 1 and visible",
+   "expected": "1 visible",
+   "actual": "1 visible",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(f) Thai text",
+   "expected": "Thai text",
+   "actual": "กรุณาเลือกภาพใบเสร็จอย่างน้อย 1 ภาพ",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(g) submit-ok not visible",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "UI: items before = after 5 s",
+   "expected": "30",
+   "actual": "30",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) [API] HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) [API] error",
+   "expected": "G1_EMPTY",
+   "actual": "G1_EMPTY",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) [API] Thai message",
+   "expected": "Thai text",
+   "actual": "กรุณาเลือกภาพใบเสร็จอย่างน้อย 1 ภาพ",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) [API] items before = after 5 s",
+   "expected": "30",
+   "actual": "30",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-3/001.png",
+   "hold": 3,
+   "caption": "staff1 /submit · send with no file"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-3/002.png",
+   "hold": 3,
+   "caption": "API: multipart without a files part"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-3/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

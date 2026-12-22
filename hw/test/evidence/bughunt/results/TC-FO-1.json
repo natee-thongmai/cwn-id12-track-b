@@ -1,0 +1,62 @@
+{
+ "tc": "TC-FO-1",
+ "title": "stop mock-ai-1 → 20 items all OK (V16)",
+ "level": "SYS + E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:11:13.838Z",
+ "ended": "2026-12-22T03:11:39.046Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "precondition: both upstream rows up",
+   "expected": "{\"127.0.0.1:8001\":\"up\",\"127.0.0.1:8002\":\"up\"}",
+   "actual": "{\"127.0.0.1:8001\":\"up\",\"127.0.0.1:8002\":\"up\"}",
+   "ok": true
+  },
+  {
+   "name": "docker compose stop mock-ai-1 exit",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "ACC(20)",
+   "expected": "201 · accepted=20 · items=20 all QUEUED",
+   "actual": "201 · accepted=20 · items=20 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "20 rows FINAL ≤ 60 s",
+   "expected": "≤ 60 s",
+   "actual": "1.6 s",
+   "ok": true
+  },
+  {
+   "name": "statuses of the 20 rows",
+   "expected": "[\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\"]",
+   "actual": "[\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\",\"OK\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-FO-1/001.png",
+   "hold": 1.5,
+   "caption": "SYS"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-FO-1/002.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results · 20 rows (mock-ai-1 stopped)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-FO-1/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

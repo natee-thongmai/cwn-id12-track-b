@@ -1,0 +1,4436 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/final-hw/track-b/hw/test/e2e/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/workspace/final-hw/track-b/hw/test/e2e/playwright.config.mjs",
+    "rootDir": "/workspace/final-hw/track-b/hw/test/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/tmp/rr-pw-out/bughunt",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/final-hw/track-b/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 900000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/tmp/rr-pw-out/bughunt",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/final-hw/track-b/hw/test/e2e/tests",
+        "snapshotDir": "/workspace/final-hw/track-b/hw/test/e2e/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 900000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "viewport": {
+            "width": 960,
+            "height": 720
+          },
+          "locale": "th-TH",
+          "timezoneId": "Asia/Bangkok",
+          "acceptDownloads": true,
+          "trace": "off",
+          "video": "off",
+          "screenshot": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../evidence/bughunt/playwright-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "10-ru-r.spec.mjs",
+      "file": "10-ru-r.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-R",
+          "file": "10-ru-r.spec.mjs",
+          "line": 36,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-R1-1 i2_s499999_t499999.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 980,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:01:59.824Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-caea7e65a34b597a4563",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R1-2 i2_s500000_t500000.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 876,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:04.264Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-8d13b4234b0d332c0bd5",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R1-3 i2_s500001_t500001.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 870,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:05.159Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-5fbb6b648e8f78d2de58",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R2-1 i2_s99001_t100000.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 828,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:06.046Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-5c4b9340df81f0037907",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R2-2 i2_s99000_t100000.jpg → OK",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 909,
+                      "error": {
+                        "message": "Error: STD(i2_s99000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i2_s99000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: STD(i2_s99000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i2_s99000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: STD(i2_s99000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i2_s99000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:06.897Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/10-ru-r-RU-R-TC-R2-2-i2-s99000-t100000-jpg-→-OK/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-ad92dbf3ec3fbfed3fdc",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R2-3 i2_s98999_t100000.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 946,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:13.302Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-2dc49b8670b3d6e84b11",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R2-4 i2_s100999_t100000.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 862,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:14.726Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-6ecda0079ac9e6ff24be",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R2-5 i2_s101000_t100000.jpg → OK",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 924,
+                      "error": {
+                        "message": "Error: STD(i2_s101000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i2_s101000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: STD(i2_s101000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i2_s101000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: STD(i2_s101000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i2_s101000_t100000.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:15.610Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/10-ru-r-RU-R-TC-R2-5-i2-s101000-t100000-jpg-→-OK/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-ea55f8e89d60b511fcea",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R2-6 i2_s101001_t100000.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 979,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:21.552Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-e8def1f54f2e5b31925e",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R3-1 i0_s0_t21000.jpg → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 820,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:22.991Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-7262d835039dadab4405",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R3-2 i1_s21000_t21000.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 899,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:23.834Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-ad76ffec4e9b5f6d5ec1",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R3-3 i2_s21000_t21000.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 913,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:24.753Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-45f339a0d35aeb381f08",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R4-1 i2_s21000_t0.jpg → INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 952,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:25.693Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-c5cb68d2f129448bfb1f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R4-2 i1_s1_t1.jpg → OK",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1051,
+                      "error": {
+                        "message": "Error: STD(i1_s1_t1.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=INVALID original=INVALID\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i1_s1_t1.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=INVALID original=INVALID\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: STD(i1_s1_t1.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=INVALID original=INVALID\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i1_s1_t1.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=INVALID original=INVALID\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: STD(i1_s1_t1.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=INVALID original=INVALID\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(i1_s1_t1.jpg, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=INVALID original=INVALID\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:26.670Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/10-ru-r-RU-R-TC-R4-2-i1-s1-t1-jpg-→-OK/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-39c3e7c499c3b79f69ce",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-R4-3 i1_s2_t2.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1000,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:32.637Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-6e2503f7bb89eb0fee88",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-PRI-1 i0_s0_t600000.jpg → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 807,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:34.068Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-86094b4806688e5cf5f1",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-PRI-2 i0_s0_t0.jpg → INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 803,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:34.898Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-e4c2d34a4db936ace75b",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-MOCK-1 lunch.jpg → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 800,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:35.724Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-544a23f3c91fac8c697f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-PRI-3 i2_s600000_t600000.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 810,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:36.542Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-64dc89f7cc4a88783cad",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-PRI-4 i2_s0_t600000.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 822,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:37.376Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-8258e3d0cff637af3fae",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-PRI-5 i0_s0_t500000.jpg → ALERT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1103,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:38.217Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-c1c94926bb167a5a4eee",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-MOCK-2 i2_s500000_t500000_a.jpg → WARN",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 914,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:39.343Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-d0ff49e733e7c6f58e4e",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-MOCK-3 I2_S99000_T100000.JPG → OK",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1061,
+                      "error": {
+                        "message": "Error: STD(I2_S99000_T100000.JPG, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(I2_S99000_T100000.JPG, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: STD(I2_S99000_T100000.JPG, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(I2_S99000_T100000.JPG, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: STD(I2_S99000_T100000.JPG, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"STD(I2_S99000_T100000.JPG, OK): expected status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok got status=WARN original=WARN\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:40.285Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/10-ru-r-RU-R-TC-MOCK-3-I2-S99000-T100000-JPG-→-OK/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-17958c0ce56da0c486c1",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-MOCK-4 i1_s21000_t21000.png → OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1002,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:46.262Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-2c471e41d355161280c5",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-ANS-5 answer of all 24 files = {T, I, S, conf_pct 90}",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 827,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:47.717Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2819ff5acb36d17ca5cf-62b23f145cb464862f15",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "20-ru-sub.spec.mjs",
+      "file": "20-ru-sub.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-SUB",
+          "file": "20-ru-sub.spec.mjs",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G1-1 normal batch of 30 → ACC(30) · all OK ≤ 60 s",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3703,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:48.599Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-0d7c70710162ce2c880d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G1-2 normal batch of 31 → 400 G1_TOO_MANY",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6456,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:52.458Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-290ca89b387da27f7aee",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G1-3 0 files → rejected (UI) · 400 G1_EMPTY (API)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11258,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:02:58.942Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-06a031b568e924eef42f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G1-4 normal batch of 1 → ACC(1) · OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1931,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:10.224Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-94b1a31c7945d40f6948",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-1 5,242,880 bytes → ACC · OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3603,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:12.176Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-c9766421853fbe266086",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-2 5,242,881 bytes → 400 G2_SIZE",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7498,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:15.797Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-49c616085aceeb69a67a",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-3 5,242,879 bytes PNG → ACC · OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3374,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:23.312Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-772e967d084355b20ff0",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-4 PDF → 400 G2_TYPE",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5923,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:26.704Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-fc83ef7349210c5cbb74",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-5 .gif / no extension → 400 G2_TYPE",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10950,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:32.649Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-db6dd949610ca2c1576d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-6 0-byte file → 400 G2_EMPTY",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6018,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:43.619Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-64d16e6d38dffe4732f8",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-7 one PDF in the batch → whole batch 400 G2_TYPE",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6445,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:49.658Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-3c69e8c3fa886a447814",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G2-8 upper-case extensions → ACC(3) · OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1731,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:56.121Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-924fa0c6313c4c261012",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-1 urgent 4 → ACC(4) · urgent=true · OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2055,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:57.866Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-de7f8779a34cb305867f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-2 urgent 5 → ACC(5) · urgent=true · OK",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 11595,
+                      "error": {
+                        "message": "Error: ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nROW of every file: expected 5 rows got missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg\nSTD(i2_s21000_t21000_u5_1.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_2.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_3.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_4.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_5.jpg, OK): expected row exists got no row\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 9\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ROW of every file: expected 5 rows got missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_1.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_2.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_3.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_4.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_5.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nROW of every file: expected 5 rows got missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg\nSTD(i2_s21000_t21000_u5_1.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_2.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_3.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_4.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_5.jpg, OK): expected row exists got no row\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 9\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ROW of every file: expected 5 rows got missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_1.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_2.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_3.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_4.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_5.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nROW of every file: expected 5 rows got missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg\nSTD(i2_s21000_t21000_u5_1.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_2.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_3.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_4.jpg, OK): expected row exists got no row\nSTD(i2_s21000_t21000_u5_5.jpg, OK): expected row exists got no row\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 9\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ROW of every file: expected 5 rows got missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_1.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_2.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_3.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_4.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+   \"STD(i2_s21000_t21000_u5_5.jpg, OK): expected row exists got no row\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:03:59.938Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/20-ru-sub-RU-SUB-TC-G3-2-urgent-5-→-ACC-5-·-urgent-true-·-OK/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-558e5d1dcbad75a9f952",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-3 urgent 6 → 400 G3_URGENT_LIMIT",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6685,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:04:16.571Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-7029cde6123de8b3714c",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G3-4 normal 6 → ACC(6) · urgent=false",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1996,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:04:23.707Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-d6a3c3aed60d3f7a2e8e",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-VAL-1 check order G1 → G3 → G2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10975,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:04:25.722Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8f09f8f7440722ec738-aad5f4b8dde389f02487",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "30-ru-g4.spec.mjs",
+      "file": "30-ru-g4.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-G4-1",
+          "file": "30-ru-g4.spec.mjs",
+          "line": 19,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G4-1 normal n01–n10 · urgent u01–u05 · urgent u06–u10 (V9)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 20900,
+                      "error": {
+                        "message": "Error: ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nACC(5) [batch 3]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10 got n01 n02 n03 n04 n05 n06 n07 n08 n09 n10\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 3]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10 got n01 n02 n03 n04 n05 n06 n07 n08 n09 n10\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nACC(5) [batch 3]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10 got n01 n02 n03 n04 n05 n06 n07 n08 n09 n10\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 3]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10 got n01 n02 n03 n04 n05 n06 n07 n08 n09 n10\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nACC(5) [batch 3]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10 got n01 n02 n03 n04 n05 n06 n07 n08 n09 n10\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 3]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10 got n01 n02 n03 n04 n05 n06 n07 n08 n09 n10\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:04:36.757Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/30-ru-g4-RU-G4-1-TC-G4-1-n-60413-01–u05-·-urgent-u06–u10-V9-/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a9e14f66a90514699a6e-c60c14d55f908762581b",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-G4-2",
+          "file": "30-ru-g4.spec.mjs",
+          "line": 19,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G4-2 normal n01 n02 · urgent u01–u04",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 998,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:05:25.581Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a9e14f66a90514699a6e-a7c22db1e268bc053249",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-G4-3",
+          "file": "30-ru-g4.spec.mjs",
+          "line": 19,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G4-3 normal n01 n02 · urgent u01–u05",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 20854,
+                      "error": {
+                        "message": "Error: ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 n02 got n01 n02\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 n02 got n01 n02\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 n02 got n01 n02\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 n02 got n01 n02\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 n02 got n01 n02\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 n01 u05 n02 got n01 n02\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:05:29.131Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/30-ru-g4-RU-G4-3-TC-G4-3-normal-n01-n02-·-urgent-u01–u05/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a9e14f66a90514699a6e-88bd1be39266cc925102",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-G4-4",
+          "file": "30-ru-g4.spec.mjs",
+          "line": 19,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G4-4 urgent u01–u05 · urgent u06–u10 (no normal)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 21009,
+                      "error": {
+                        "message": "Error: ACC(5) [batch 1]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 u05 u06 u07 u08 u09 u10 got \n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 1]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 u05 u06 u07 u08 u09 u10 got \",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: ACC(5) [batch 1]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 u05 u06 u07 u08 u09 u10 got \n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 1]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 u05 u06 u07 u08 u09 u10 got \",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: ACC(5) [batch 1]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\nSEQ (items ordered by data-seq): expected u01 u02 u03 u04 u05 u06 u07 u08 u09 u10 got \n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 1]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"ACC(5) [batch 2]: expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+   \"SEQ (items ordered by data-seq): expected u01 u02 u03 u04 u05 u06 u07 u08 u09 u10 got \",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:06:06.868Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/30-ru-g4-RU-G4-4-TC-G4-4-u-308ea-·-urgent-u06–u10-no-normal-/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a9e14f66a90514699a6e-e1f215265a74cb72dc2d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-G4-5",
+          "file": "30-ru-g4.spec.mjs",
+          "line": 19,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G4-5 normal n01–n03 (no urgent)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 878,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:06:55.095Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a9e14f66a90514699a6e-1c0408078e9d99a17afd",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "40-ru-g5.spec.mjs",
+      "file": "40-ru-g5.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-G5",
+          "file": "40-ru-g5.spec.mjs",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G5-1 fail2 (500 · 500 · 200) → OK · attempts 3",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 780,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:06:58.256Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-2c3c86333c3a975db6c9",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-2 poison (500 × 3) → ERROR · attempts 3 · no 4th",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6207,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:02.523Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-02b36eba0bee4f1aa686",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-3 R1 + fail2 → WARN · attempts 3",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1031,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:08.751Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-3cb9560b1869ed23468f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-4 batch B: fail2 · poison · ok1 · ok2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 770,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:09.806Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-509a020641500b439af2",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-5 mockbadjson_i2_s21000_t21000.jpg → ERROR · attempts 3 · error bad_json",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 702,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:10.594Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-0bf4e37dca247f0a0bfc",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-6 mocktrunc_i2_s21000_t21000.jpg → ERROR · attempts 3 · error truncated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 631,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:11.321Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-e0cc68e99e649a9f5ba0",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G5-7 resend poison as a new batch → 2 ERROR rows, different ids",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2757,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:11.968Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4fe88fe46bc7a5ca0dc3-dfa3e8c2354fbe581f97",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "50-ru-g6.spec.mjs",
+      "file": "50-ru-g6.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-G6",
+          "file": "50-ru-g6.spec.mjs",
+          "line": 39,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G6-1 P 0 · 6 × 30 normal → ACC(30) × 6 · pending 180",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4511,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:14.769Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-6852aa5096cfe399fba0",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-2 P 180 · 19 normal (P + n = 199) → ACC(19)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2492,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:19.423Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-00e9ce3d86a98fc4764e",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-3 P 199 · 1 normal (P + n = 200) → ACC(1)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2393,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:21.950Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-5e6c55f9562776a2db8f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-4 P 200 · 1 normal (P + n = 201) → 429 · Retry-After 60",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6422,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:24.363Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-ccebc179170117af2511",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-5 P 200 · urgent 5 → ACC(5) · pending stays 200",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2416,
+                      "error": {
+                        "message": "Error: ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51",
+                        "location": {
+                          "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                          "column": 51,
+                          "line": 14
+                        },
+                        "snippet": "  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                            "column": 51,
+                            "line": 14
+                          },
+                          "message": "Error: ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"ACC(5): expected 201 · accepted=5 · items=5 all QUEUED got 400 · accepted=undefined · items=-\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  12 |     catch (e) { rec.check('no exception in test script', 'none', e.message.split('\\n')[0].slice(0, 300), false); }\n  13 |     await rec.finish(browser);\n> 14 |     expect(rec.failed(), rec.failed().join('\\n')).toEqual([]);\n     |                                                   ^\n  15 |   });\n  16 | }\n  17 | // log the page in as `user` with a cookie from POST /api/login (cookie stays in memory only, no storage state file)\n    at /workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs:14:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:30.799Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/50-ru-g6-RU-G6-TC-G6-5-P-2-8db1b-→-ACC-5-·-pending-stays-200/error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/tmp/rr-pw-out/bughunt/50-ru-g6-RU-G6-TC-G6-5-P-2-8db1b-→-ACC-5-·-pending-stays-200/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/workspace/final-hw/track-b/hw/test/e2e/lib/tc.mjs",
+                        "column": 51,
+                        "line": 14
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2268810019869b4b6413-a6b3785ed0cbce4e5cbf",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-6 P 200 · 8 normal (P + n = 208) → 429 · Retry-After 60",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6735,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:50.586Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-103eca72877f1efddf09",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-7 P 200 · 9 normal (P + n = 209) → 429 · Retry-After 120",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5842,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:07:57.798Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-83b092856e445ae3bdde",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-8 P 200 · 30 normal (P + n = 230) → 429 · Retry-After 240",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5945,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:03.661Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-44e1d598c489bfb3cff1",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G6-9 RESUME → pending ≤ 199 → PAUSE → 1 normal → ACC(1)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2990,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:09.619Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2268810019869b4b6413-e91f04f2d110506e1d26",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "60-ru-g8.spec.mjs",
+      "file": "60-ru-g8.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-G8",
+          "file": "60-ru-g8.spec.mjs",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G8-1 reviewer1 · WARN · reason 9 chars → 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1375,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:24.147Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-3a1b0990a024cfe043c1",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-2 reviewer1 · WARN · 10 chars → 200 · original OK",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1551,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:27.583Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-203e757b1c23240bfde3",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-3 reviewer1 · OK · 11 chars → 200",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1576,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:29.168Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-a5fc00e9ab3d5b55afba",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-4 reviewer1 · ALERT · ยอดผิดค่ะ (9 code points) → 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1547,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:30.776Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-a5f2f011901ee5b131fa",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-5 reviewer1 · ALERT · ยอดผิดครับ (10 code points) → 200",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1699,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:32.350Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-cbc2c65fe5b0cfa7d9bc",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-6 reason \"  abcdefghi  \" (9 after trim) → 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 645,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:34.074Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-51fa8a8eb02d0f8e2166",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-7 reasons \"ok\" and \"แก้แล้ว\" → 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 631,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:34.743Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-6d55d3a997be14f62454",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-8 staff1 cannot override (UI 0 buttons · API 403)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 931,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:35.397Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-59684035bdb09c323a2a",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-9 admin1 cannot override (API 403)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 633,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:36.364Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-dce3ce5afb9a4e278402",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-10 reviewer1 · poison_ovr ERROR → INVALID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1389,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:37.011Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-9b47a47ac91b3d29b526",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-11 not FINAL (QUEUED) → button disabled · API 400 NOT_FINAL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1116,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:38.416Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-0e501d33e9ee6c5af10c",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G8-12 override history of _ovr (3 entries)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 583,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:39.552Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbd6ab0446112bed165d-16c067229fdc23538ea5",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "70-ru-rep.spec.mjs",
+      "file": "70-ru-rep.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-REP-A",
+          "file": "70-ru-rep.spec.mjs",
+          "line": 52,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G10-2 U2 OK 8 · WARN 2 → 80.0 · not red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1969,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:40.197Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-0711babfe474ae9882f7",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-1 U2 counts 14/8/2/0/3/1 · U1 total 5",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1927,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:46.630Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-46f054e73350920532ff",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G11-1 CSV file name and header",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2118,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:48.576Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-9023f342e66e0b4528b4",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G11-2 CSV rows = report-row",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2068,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:50.713Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-d5138ded83df4df1664f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-7 bangkokDate boundary · report-date = D",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2109,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:52.799Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-a85bd410b967561c264d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-8 report-date D − 1 → 2 rows · 0 · NA · none",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1894,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:54.925Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-9e80a54481074a291aa9",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G11-4 CSV of D − 1 → 0 rows · NA",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 537,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:56.835Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-10c295046c386474481d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-4 override U1 ok001 OK → WARN → 60.0 · red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4072,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:08:57.389Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-cc807d4f8d91c4d7e1cb",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G11-3 CSV of D after TC-G9-4 → U1 5,3,2 · 60.0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 608,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:01.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-6656381027b15a0b426c",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G9-5 override U2 v101 INVALID → OK → 81.8",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3749,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:02.101Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-4ec03c88b9d5ed9b4237",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-REP-B",
+          "file": "70-ru-rep.spec.mjs",
+          "line": 154,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G10-1 U1 OK 107 · WARN 27 → 79.9 · red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1929,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:05.861Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-0544de022f53dc21405f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-REP-C",
+          "file": "70-ru-rep.spec.mjs",
+          "line": 154,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G10-3 U1 OK 109 · WARN 27 → 80.1 · not red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1857,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:19.416Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-3d27d704faedd430d079",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-REP-D",
+          "file": "70-ru-rep.spec.mjs",
+          "line": 154,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G9-2 U1 OK 3 · ALERT 1 → 75.0 · red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1859,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:32.891Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-45ebd09b3c822cfbbad3",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-REP-E",
+          "file": "70-ru-rep.spec.mjs",
+          "line": 154,
+          "column": 8,
+          "specs": [
+            {
+              "title": "TC-G9-3 U1 INVALID 2 → NA · U2 none",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1988,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:36.257Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "efaee4b2e83086902394-b266a646b0023ad512f2",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "80-ru-g12.spec.mjs",
+      "file": "80-ru-g12.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-G12",
+          "file": "80-ru-g12.spec.mjs",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-G12-1 staff2 sees only U2 (UI + API)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 913,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:39.782Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-20c7be9ba0aff02e3222",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-2 staff1 sees only U1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 836,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:41.600Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-7a5892bdae0670a90a9d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-3 reviewer1 sees both units",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 859,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:42.458Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-bd482f999b7f69cdbddb",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-4 admin1 cannot submit (page 403 · API 403)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1892,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:43.340Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-3e60d093d4fb66816511",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-5 admin1: override · /results · /report · GET /api/items → 403",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1074,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:45.251Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-d51b5524949594f59501",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-6 admin1 /telemetry → 200 · pending · ≥ 2 upstream rows",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 712,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:46.345Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-bcce49dbfb49d21102f1",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-7 staff1 /telemetry · /report → 403 pages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 760,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:47.069Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-72d4879f9b79c58a5be4",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-8 reviewer1 /submit · /telemetry → 403 · POST batches 403",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 822,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:47.847Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-660d2b00702a1d6fc6b6",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-9 no cookie: pages 302 → /login · API 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 609,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:48.684Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-4ca7d45dae73135f3408",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-G12-10 4 accounts log in · wrong password rejected (V1)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2836,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:49.311Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ac3fda3a2c8b8eeeb1c3-41eac7bad765eed3c173",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "90-ru-single.spec.mjs",
+      "file": "90-ru-single.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-single",
+          "file": "90-ru-single.spec.mjs",
+          "line": 18,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-BLD-1 build-stamp on every page (tag · mock · commit · server UTC)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14512,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:09:52.221Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-f7731cc0b81eda18de12",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-RES-1 310 rows on one page · newest first · no paging",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27740,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:06.746Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-89bd472191e3ea1c26b0",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-RES-2 QUEUED row attributes empty · then STD + RID-IN-LOG",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1982,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:34.506Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-27d6b37043370a11f8a4",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-RES-3 new row appears on an open /results without reload",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2367,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:36.502Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-adcb2f8f7c5140cc594d",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-TAPI-1 POST /api/test/reset key check · reset keeps users",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1122,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:38.891Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-4f5e81ea44dc36ac3658",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-TAPI-2 PAUSE holds the queue · RESUME processes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9296,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:40.036Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-e2c837b92fd0bc8cae15",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-SEC-2 login cookie flags HttpOnly · SameSite=Lax",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 703,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:49.356Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-17bef5687eabc3d67a05",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-SEC-3 tampered cookie (role → reviewer) is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 664,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:50.082Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-679afce154ed14c55987",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-LB-1 30 items → both upstreams used (V15)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5242,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:50.760Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-ee39c016b5528c4a6b8f",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-TEL-1 /telemetry: pending counts normal only · no receipt data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2973,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:56.019Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3e603f27bab815262f2c-cacd3552977075c06884",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "95-ru-out-fo.spec.mjs",
+      "file": "95-ru-out-fo.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "RU-OUT",
+          "file": "95-ru-out-fo.spec.mjs",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-OUT-1 queued items survive docker compose restart web",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14709,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:10:59.050Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e9f125a1d2d3c4e8cdd-9cee51bb8e06a590ec84",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "RU-FO",
+          "file": "95-ru-out-fo.spec.mjs",
+          "line": 66,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-FO-1 stop mock-ai-1 → 20 items all OK (V16)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 25335,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:11:13.775Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e9f125a1d2d3c4e8cdd-9478004f63ae225f6008",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-TEL-2 telemetry: 8002 down while stopped · up after start",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 41624,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T03:11:39.123Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e9f125a1d2d3c4e8cdd-b5602875ec5a29090caa",
+              "file": "../lib/tc.mjs",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-22T03:01:52.550Z",
+    "duration": 628816.227,
+    "expected": 103,
+    "skipped": 0,
+    "unexpected": 9,
+    "flaky": 0
+  }
+}

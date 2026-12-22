@@ -1,0 +1,16 @@
+npm notice run npx
+npm notice run 'playwright' test --grep TC-G3-2 |TC-G4-1 |TC-G4-3 |TC-G4-4 |TC-G6-5 |TC-MOCK-3 |TC-R2-2 |TC-R2-5 |TC-R4-2
+
+Running 9 tests using 1 worker
+
+  ✓  1 lib/tc.mjs:9:3 › RU-R › TC-R2-2 i2_s99000_t100000.jpg → OK (1.0s)
+  ✓  2 lib/tc.mjs:9:3 › RU-R › TC-R2-5 i2_s101000_t100000.jpg → OK (817ms)
+  ✓  3 lib/tc.mjs:9:3 › RU-R › TC-R4-2 i1_s1_t1.jpg → OK (823ms)
+  ✓  4 lib/tc.mjs:9:3 › RU-R › TC-MOCK-3 I2_S99000_T100000.JPG → OK (822ms)
+  ✓  5 lib/tc.mjs:9:3 › RU-SUB › TC-G3-2 urgent 5 → ACC(5) · urgent=true · OK (2.0s)
+  ✓  6 lib/tc.mjs:9:3 › RU-G4-1 › TC-G4-1 normal n01–n10 · urgent u01–u05 · urgent u06–u10 (V9) (905ms)
+  ✓  7 lib/tc.mjs:9:3 › RU-G4-3 › TC-G4-3 normal n01 n02 · urgent u01–u05 (782ms)
+  ✓  8 lib/tc.mjs:9:3 › RU-G4-4 › TC-G4-4 urgent u01–u05 · urgent u06–u10 (no normal) (791ms)
+  ✓  9 lib/tc.mjs:9:3 › RU-G6 › TC-G6-5 P 200 · urgent 5 → ACC(5) · pending stays 200 (3.2s)
+
+  9 passed (41.8s)

@@ -1,0 +1,91 @@
+{
+ "tc": "TC-G10-1",
+ "title": "U1 OK 107 · WARN 27 → 79.9 · red",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:17.527Z",
+ "ended": "2026-12-22T03:09:19.325Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(30) [batch 1]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [batch 2]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [batch 3]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [batch 4]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(14) [batch 5]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-ok-rate",
+   "expected": "79.9",
+   "actual": "79.9",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-alert",
+   "expected": "red",
+   "actual": "red",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-total",
+   "expected": "134",
+   "actual": "134",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-B-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 30 files → 201 (batch 1/5)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-B-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 14 files → 201 (batch 5/5)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G10-1/003.png",
+   "hold": 3,
+   "caption": "reviewer1 /report · 2026-12-22"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G10-1/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

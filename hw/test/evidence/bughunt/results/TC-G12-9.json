@@ -1,0 +1,75 @@
+{
+ "tc": "TC-G12-9",
+ "title": "no cookie: pages 302 → /login · API 401",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:48.742Z",
+ "ended": "2026-12-22T03:09:49.206Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "GET /results → 302 /login",
+   "expected": "[302,true]",
+   "actual": "[302,true]",
+   "ok": true
+  },
+  {
+   "name": "GET /report → 302 /login",
+   "expected": "[302,true]",
+   "actual": "[302,true]",
+   "ok": true
+  },
+  {
+   "name": "GET /telemetry → 302 /login",
+   "expected": "[302,true]",
+   "actual": "[302,true]",
+   "ok": true
+  },
+  {
+   "name": "GET /submit → 302 /login",
+   "expected": "[302,true]",
+   "actual": "[302,true]",
+   "ok": true
+  },
+  {
+   "name": "GET /api/items → 401 UNAUTHENTICATED",
+   "expected": "[401,\"UNAUTHENTICATED\"]",
+   "actual": "[401,\"UNAUTHENTICATED\"]",
+   "ok": true
+  },
+  {
+   "name": "GET /api/report → 401 UNAUTHENTICATED",
+   "expected": "[401,\"UNAUTHENTICATED\"]",
+   "actual": "[401,\"UNAUTHENTICATED\"]",
+   "ok": true
+  },
+  {
+   "name": "GET /api/telemetry → 401 UNAUTHENTICATED",
+   "expected": "[401,\"UNAUTHENTICATED\"]",
+   "actual": "[401,\"UNAUTHENTICATED\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-9/001.png",
+   "hold": 2.5,
+   "caption": "requests without cookie (maxRedirects 0)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-9/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

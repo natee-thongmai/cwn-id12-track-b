@@ -1,0 +1,96 @@
+{
+ "tc": "TC-G9-5",
+ "title": "override U2 v101 INVALID → OK → 81.8",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:02.171Z",
+ "ended": "2026-12-22T03:09:05.794Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "precondition RR(U2) data-n-invalid",
+   "expected": "3",
+   "actual": "3",
+   "ok": true
+  },
+  {
+   "name": "override i2_s21000_t0_v101.jpg → OK HTTP",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-ok-rate",
+   "expected": "81.8",
+   "actual": "81.8",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-n-ok",
+   "expected": "9",
+   "actual": "9",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-n-invalid",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-total",
+   "expected": "14",
+   "actual": "14",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-5/003.png",
+   "hold": 1.5,
+   "caption": "reviewer1 override i2_s21000_t0_v101.jpg → OK (abcdefghij)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-5/004.png",
+   "hold": 3,
+   "caption": "reviewer1 /report reloaded"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-5/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

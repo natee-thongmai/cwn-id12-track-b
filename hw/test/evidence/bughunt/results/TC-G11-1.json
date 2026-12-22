@@ -1,0 +1,72 @@
+{
+ "tc": "TC-G11-1",
+ "title": "CSV file name and header",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:08:48.645Z",
+ "ended": "2026-12-22T03:08:50.632Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "file name",
+   "expected": "report-2026-12-22.csv",
+   "actual": "report-2026-12-22.csv",
+   "ok": true
+  },
+  {
+   "name": "line 1",
+   "expected": "date,unit,total,ok,warn,alert,invalid,error,ok_rate",
+   "actual": "date,unit,total,ok,warn,alert,invalid,error,ok_rate",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G11-1/003.png",
+   "hold": 2,
+   "caption": "reviewer1 /report · ดาวน์โหลด CSV"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G11-1/004.png",
+   "hold": 2.5,
+   "caption": "downloaded report-2026-12-22.csv"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G11-1/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

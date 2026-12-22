@@ -1,0 +1,39 @@
+{
+ "tc": "TC-G6-10",
+ "title": "g6Check vector",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:37.906Z",
+ "ended": "2026-12-22T02:16:38.459Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ok for (198,1) (190,10) (199,1) (200,1) (200,8) (200,9) (200,5,urgent)",
+   "expected": "[true,true,true,false,false,false,true]",
+   "actual": "[true,true,true,false,false,false,true]",
+   "ok": true
+  },
+  {
+   "name": "retry_after of the 3 false",
+   "expected": "[60,60,120]",
+   "actual": "[60,60,120]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-10/001.png",
+   "hold": 5,
+   "caption": "UNIT hw/app/web/lib/rules.mjs"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-10/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

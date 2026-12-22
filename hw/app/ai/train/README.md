@@ -48,7 +48,10 @@ python3 hw/app/ai/train/audit.py --backend fake --allow-small --data hw/app/ai/t
 python3 hw/app/ai/train/train.py train --backend fake --ignore-phase --allow-small --epochs 2 --workers 0 --data hw/app/ai/train/.smoke/data --results hw/app/ai/train/.smoke/results --work hw/app/ai/train/.smoke/work
 ```
 
-The current environment has no PyTorch or Matplotlib: synthetic preparation and
-the standard-library unit tests were run, but CPU training/resume and the full
-image download have not been verified here. The existing offline audit covers real
-CORD annotations only, and requires a fresh audit with the actual processor.
+CPU smoke verification passed with synthetic images and the fake backend: two
+epochs, an interruption after the first epoch checkpoint, resume, and repeated
+finalization. The train log has four optimizer steps and the validation log has
+exactly two epoch rows; tags and UTC timestamps were checked. The fake processor
+audit also passed. Real image download, real-model training and resume have not
+been tested here. The existing offline audit covers real CORD annotations only,
+and requires a fresh audit with the actual processor and real images.

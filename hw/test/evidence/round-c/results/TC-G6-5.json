@@ -1,0 +1,52 @@
+{
+ "tc": "TC-G6-5",
+ "title": "P 200 · urgent 5 → ACC(5) · pending stays 200",
+ "level": "E2E",
+ "round": "round-c",
+ "run_id": "round-c-031330",
+ "mode": "รันเดี่ยว",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:14:05.093Z",
+ "ended": "2026-12-22T03:14:08.139Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "precondition after prep",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "ACC(5)",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending text",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  }
+ ],
+ "notes": [
+  "precondition P=0 ≠ 200 → single-run prep: reset → PAUSE → cap001…cap200"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G6-5/001.png",
+   "hold": 1.5,
+   "caption": "staff1 urgent capu1–capu5 → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G6-5/002.png",
+   "hold": 2,
+   "caption": "admin1 /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/round-c/frames/TC-G6-5/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+ Image rr-sys1-ac59322e-mock-ai-0 Building 
+ Image rr-sys1-ac59322e-mock-ai-1 Building 
+ Image rr-sys1-ac59322e-web Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.41kB done
+#1 DONE 0.0s
+
+#2 [mock-ai-1 internal] load build definition from Dockerfile
+#2 DONE 0.0s
+
+#3 [web internal] load build definition from Dockerfile
+#3 transferring dockerfile: 238B done
+#3 DONE 0.0s
+
+#2 [mock-ai-1 internal] load build definition from Dockerfile
+#2 transferring dockerfile: 138B done
+#2 DONE 0.0s
+
+#4 [mock-ai-0 internal] load metadata for docker.io/library/node:22-bookworm-slim
+#4 DONE 1.4s
+
+#5 [web internal] load .dockerignore
+#5 transferring context: 64B done
+#5 DONE 0.0s
+
+#6 [mock-ai-0 internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [mock-ai-1 internal] load build context
+#7 transferring context: 4.67kB done
+#7 DONE 0.0s
+
+#8 [mock-ai-0 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#8 resolve docker.io/library/node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e 0.0s done
+#8 DONE 0.0s
+
+#9 [mock-ai-0 2/6] WORKDIR /app
+#9 CACHED
+
+#10 [mock-ai-1 3/3] COPY mock-rules.mjs server.mjs ./
+#10 CACHED
+
+#11 [mock-ai-0] exporting to image
+#11 exporting layers done
+#11 ...
+
+#12 [web internal] load build context
+#12 transferring context: 636.46kB 0.0s done
+#12 DONE 0.0s
+
+#9 [web 2/6] WORKDIR /app
+#9 CACHED
+
+#13 [web 3/6] COPY package*.json ./
+#13 CACHED
+
+#14 [web 4/6] RUN npm install --no-audit --no-fund
+#14 CACHED
+
+#15 [web 5/6] COPY . .
+#15 CACHED
+
+#16 [web 6/6] RUN npm run build
+#16 CACHED
+
+#11 [mock-ai-0] exporting to image
+#11 exporting manifest sha256:2c8eba6de989b3806af60399b88c99712f54c4a7d4fd3c06cabb9121a2e54611 0.0s done
+#11 exporting config sha256:12081549b6964fc2ac47c5346a6b45e86530fda5077306d0cc7077bf16edd694 0.0s done
+#11 exporting attestation manifest sha256:f679f7b046b9658a7ccbd5d7d589b4f38170712766cf2f65684aece6fb312a63 0.1s done
+#11 exporting manifest list sha256:4c0a2c8d2ba95b19d5846e5e22d0160106330ea1f72c4e61fc7a57d6d38078f4
+#11 ...
+
+#17 [mock-ai-1] exporting to image
+#17 exporting layers done
+#17 exporting manifest sha256:a9870b617d765d8a158da6776bbae4865d307ae0e4d8d7687a29c7fc733a50b0 0.0s done
+#17 exporting config sha256:2f578c072c68ddb9234813d21da4deee89e0e7296d462080fa6d749c2b2e05d1 0.0s done
+#17 exporting attestation manifest sha256:c9e1693464e90a15901f62220b78593b6df20dd8c8f54d2560b2aa07f61a5b45 0.1s done
+#17 exporting manifest list sha256:94e0713f571c239611cda5c8eb3c3796f1fa53740effa1d73e6943903ad387a6 0.0s done
+#17 naming to docker.io/library/rr-sys1-ac59322e-mock-ai-1:latest 0.0s done
+#17 unpacking to docker.io/library/rr-sys1-ac59322e-mock-ai-1:latest 0.0s done
+#17 DONE 0.3s
+
+#11 [mock-ai-0] exporting to image
+#11 exporting manifest list sha256:4c0a2c8d2ba95b19d5846e5e22d0160106330ea1f72c4e61fc7a57d6d38078f4 0.1s done
+#11 naming to docker.io/library/rr-sys1-ac59322e-mock-ai-0:latest 0.0s done
+#11 unpacking to docker.io/library/rr-sys1-ac59322e-mock-ai-0:latest 0.0s done
+#11 DONE 0.3s
+
+#18 [web] exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:9156f14cff5dfde01f5dd6d5bf3789a3c378f8f02206717581a6c40606a45b1b 0.0s done
+#18 exporting config sha256:a9bc6cea456e60ca03bcd1926d0317a9d60c5942fa1103b23bd080bd8e6db79e 0.0s done
+#18 exporting attestation manifest sha256:96f978aa1de923175a5bf75f99ccbccdf5e54ac199c3302f73c1a19a62d0e239 0.1s done
+#18 exporting manifest list sha256:2df610a23bb1c018c7418b9d7bea72a6fd1c3a3b65766b8c07863a427daa50ce 0.0s done
+#18 naming to docker.io/library/rr-sys1-ac59322e-web:latest 0.0s done
+#18 unpacking to docker.io/library/rr-sys1-ac59322e-web:latest 0.0s done
+#18 DONE 0.3s
+
+#19 [mock-ai-1] resolving provenance for metadata file
+#19 DONE 0.1s
+
+#20 [mock-ai-0] resolving provenance for metadata file
+#20 DONE 0.1s
+
+#21 [web] resolving provenance for metadata file
+#21 DONE 0.0s
+ Image rr-sys1-ac59322e-mock-ai-0 Built 
+ Image rr-sys1-ac59322e-mock-ai-1 Built 
+ Image rr-sys1-ac59322e-web Built 
+ Network rr-sys1-ac59322e_default Creating 
+ Volume rr-sys1-ac59322e_pgdata Creating 
+ Network rr-sys1-ac59322e_default Creating 
+ Volume rr-sys1-ac59322e_pgdata Creating 
+ Volume rr-sys1-ac59322e_pgdata Created 
+ Volume rr-sys1-ac59322e_pgdata Created 
+ Network rr-sys1-ac59322e_default Created 
+ Network rr-sys1-ac59322e_default Created 
+ Container rr-sys1-ac59322e-nginx-1 Creating 
+ Container rr-sys1-ac59322e-db-1 Creating 
+ Container rr-sys1-ac59322e-db-1 Created 
+ Container rr-sys1-ac59322e-nginx-1 Created 
+ Container rr-sys1-ac59322e-mock-ai-0-1 Creating 
+ Container rr-sys1-ac59322e-mock-ai-1-1 Creating 
+ Container rr-sys1-ac59322e-web-1 Creating 
+ Container rr-sys1-ac59322e-mock-ai-1-1 Created 
+ Container rr-sys1-ac59322e-mock-ai-0-1 Created 
+ Container rr-sys1-ac59322e-web-1 Created 
+ Container rr-sys1-ac59322e-nginx-1 Starting 
+ Container rr-sys1-ac59322e-db-1 Starting 
+ Container rr-sys1-ac59322e-nginx-1 Started 
+ Container rr-sys1-ac59322e-mock-ai-1-1 Starting 
+ Container rr-sys1-ac59322e-mock-ai-0-1 Starting 
+ Container rr-sys1-ac59322e-db-1 Started 
+ Container rr-sys1-ac59322e-db-1 Waiting 
+ Container rr-sys1-ac59322e-mock-ai-1-1 Started 
+ Container rr-sys1-ac59322e-mock-ai-0-1 Started 
+ Container rr-sys1-ac59322e-db-1 Healthy 
+ Container rr-sys1-ac59322e-web-1 Starting 
+ Container rr-sys1-ac59322e-web-1 Started 
+SYS1 project=rr-sys1-ac59322e up_rc=0 up_s=11 total_s=13 code=200 json_ok=1 dirty=0 foreign_lost=0
+SYS1 PASS
+
+exit=0
+/tmp/rr-clean.project=rr-sys1-ac59322e

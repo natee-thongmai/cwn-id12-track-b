@@ -1,0 +1,85 @@
+{
+ "tc": "TC-G6-1",
+ "title": "P 0 · 6 × 30 normal → ACC(30) × 6 · pending 180",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:07:14.959Z",
+ "ended": "2026-12-22T03:07:19.313Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "precondition telemetry-pending = P before",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [cap001–cap030]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [cap031–cap060]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [cap061–cap090]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [cap091–cap120]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [cap121–cap150]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(30) [cap151–cap180]",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending text",
+   "expected": "180",
+   "actual": "180",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G6-1/001.png",
+   "hold": 1.2,
+   "caption": "staff1 batch 1/6 → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G6-1/002.png",
+   "hold": 1.2,
+   "caption": "staff1 batch 6/6 → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G6-1/003.png",
+   "hold": 2,
+   "caption": "admin1 /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G6-1/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

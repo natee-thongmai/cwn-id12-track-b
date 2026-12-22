@@ -1,0 +1,72 @@
+{
+ "tc": "TC-G8-5",
+ "title": "reviewer1 · ALERT · ยอดผิดครับ (10 code points) → 200",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:11.845Z",
+ "ended": "2026-12-22T02:20:13.161Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "HTTP",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "ROW data-status",
+   "expected": "ALERT",
+   "actual": "ALERT",
+   "ok": true
+  },
+  {
+   "name": "ROW data-original-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-5/002.png",
+   "hold": 1.8,
+   "caption": "reviewer1 override i2_s21000_t21000_ovr.jpg → ALERT · reason \"ยอดผิดครับ\" (10 code points)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-5/003.png",
+   "hold": 2,
+   "caption": "POST /api/items/<id>/override → 200 "
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-5/004.png",
+   "hold": 2,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-5/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

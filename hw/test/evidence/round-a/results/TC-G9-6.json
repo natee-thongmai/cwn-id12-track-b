@@ -1,0 +1,39 @@
+{
+ "tc": "TC-G9-6",
+ "title": "g9OkRate · g10Alert vector",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:38.610Z",
+ "ended": "2026-12-22T02:16:39.116Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "g9OkRate().text",
+   "expected": "[\"66.7\",\"6.3\",\"90.0\",\"100.0\",\"NA\",\"79.9\",\"80.1\"]",
+   "actual": "[\"66.7\",\"6.3\",\"90.0\",\"100.0\",\"NA\",\"79.9\",\"80.1\"]",
+   "ok": true
+  },
+  {
+   "name": "g10Alert(799, 800, 801, null)",
+   "expected": "[\"red\",\"none\",\"none\",\"none\"]",
+   "actual": "[\"red\",\"none\",\"none\",\"none\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G9-6/001.png",
+   "hold": 5,
+   "caption": "UNIT hw/app/web/lib/rules.mjs"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G9-6/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

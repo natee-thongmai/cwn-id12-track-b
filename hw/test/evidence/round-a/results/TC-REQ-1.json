@@ -1,0 +1,57 @@
+{
+ "tc": "TC-REQ-1",
+ "title": "callModel request format to NGINX (fake server)",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:39.277Z",
+ "ended": "2026-12-22T02:16:40.026Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "node --test exit · # fail 0",
+   "expected": "[0,true]",
+   "actual": "[0,true]",
+   "ok": true
+  },
+  {
+   "name": "method · path",
+   "expected": "[\"POST\",\"/v1/chat/completions\"]",
+   "actual": "[\"POST\",\"/v1/chat/completions\"]",
+   "ok": true
+  },
+  {
+   "name": "authorization · x-attempt · x-item-name",
+   "expected": "[\"Bearer k-test\",\"2\",\"i2_s1_t1%20%E0%B8%81.png\"]",
+   "actual": "[\"Bearer k-test\",\"2\",\"i2_s1_t1%20%E0%B8%81.png\"]",
+   "ok": true
+  },
+  {
+   "name": "stream · temperature · max_tokens · logprobs · top_logprobs · include_usage · model",
+   "expected": "[true,0,512,true,1,true,\"trained\"]",
+   "actual": "[true,0,512,true,1,true,\"trained\"]",
+   "ok": true
+  },
+  {
+   "name": "image_url data:image/png;base64, · sha256 equal · callModel ok",
+   "expected": "[\"data:image/png;base64,\",true,true]",
+   "actual": "[\"data:image/png;base64,\",true,true]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-REQ-1/001.png",
+   "hold": 5,
+   "caption": "UNIT node --test (fake SSE server)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-REQ-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "tc": "TC-G6-9",
+ "title": "RESUME → pending ≤ 199 → PAUSE → 1 normal → ACC(1)",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:19:48.925Z",
+ "ended": "2026-12-22T02:19:51.796Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "precondition telemetry-pending = P before",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "pending after RESUME ≤ 199",
+   "expected": "≤ 199",
+   "actual": "197",
+   "ok": true
+  },
+  {
+   "name": "ACC(1)",
+   "expected": "201 · accepted=1 · items=1 all QUEUED",
+   "actual": "201 · accepted=1 · items=1 all QUEUED",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-9/001.png",
+   "hold": 2,
+   "caption": "staff1 cap202 → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-9/002.png",
+   "hold": 2,
+   "caption": "admin1 /telemetry"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-9/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

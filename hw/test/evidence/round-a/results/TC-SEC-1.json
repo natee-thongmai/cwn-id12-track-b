@@ -1,0 +1,143 @@
+{
+ "tc": "TC-SEC-1",
+ "title": "no secret in any blob / name / Release asset · media reviewed",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-judges",
+ "mode": "RU",
+ "verdict": "FAIL",
+ "started": "2026-12-22T02:59:35.395Z",
+ "ended": "2026-12-22T02:59:35.950Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "(0) PREP-CLONE by the owner after the rental (PREP PASS C=<C>)",
+   "expected": "owner run",
+   "actual": "PREP PASS C=34d24dcae5cd091a89d3e60ecbdd235ad25f018c refs=1",
+   "ok": false
+  },
+  {
+   "name": "(1) sec-check.sh exit code",
+   "expected": "3",
+   "actual": "3",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"PRE-1 PASS\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"PRE-2 PASS text\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"PRE-2 PASS binary\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-A-META PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-A PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-C PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-D PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-E PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-E-LFS PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-F PASS n=0\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"SEC-B-META SKIP (owner runs with SECRETS_FILE)\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) line \"PATHS withheld (shown only after SEC-META-CTRL, SEC-A-META and SEC-B-META PASS)\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "(1) every media line ends with [path withheld]",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "(1) no line with FAIL",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "(2) owner run with SECRETS_FILE + RELEASE_ASSET → exit 0 · TC-SEC-1 PASS",
+   "expected": "owner run",
+   "actual": "not run (needs the owner secrets file and Release asset adapter.tar.gz)",
+   "ok": false
+  },
+  {
+   "name": "(3) MEDIA-OPEN on (2) · OPENED N of N",
+   "expected": "run",
+   "actual": "not run (needs /tmp/sec-check-2.txt of (2) and ffmpeg/ffprobe, which this machine lacks)",
+   "ok": false
+  },
+  {
+   "name": "(4) record commit R = child of C · MEDIA-TABLE · REC-DIFF PASS",
+   "expected": "run",
+   "actual": "not run (after (2) and (3))",
+   "ok": false
+  }
+ ],
+ "notes": [
+  "rehearsal (0) by B14 without REMOTE: PREP PASS C=34d24dcae5cd091a89d3e60ecbdd235ad25f018c refs=1 (C = test snapshot, not the post-rental commit)"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SEC-1/001.png",
+   "hold": 8,
+   "caption": "TC-SEC-1 · step (1) output (B14 rehearsal in a scan clone)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SEC-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

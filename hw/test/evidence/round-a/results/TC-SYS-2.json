@@ -1,0 +1,39 @@
+{
+ "tc": "TC-SYS-2",
+ "title": "5 services named per WEB-SPEC · all running",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:42.686Z",
+ "ended": "2026-12-22T02:16:43.540Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "config --services | sort",
+   "expected": "[\"db\",\"mock-ai-0\",\"mock-ai-1\",\"nginx\",\"web\"]",
+   "actual": "[\"db\",\"mock-ai-0\",\"mock-ai-1\",\"nginx\",\"web\"]",
+   "ok": true
+  },
+  {
+   "name": "ps: all 5 running",
+   "expected": "{\"db\":\"running\",\"mock-ai-0\":\"running\",\"mock-ai-1\":\"running\",\"nginx\":\"running\",\"web\":\"running\"}",
+   "actual": "{\"db\":\"running\",\"mock-ai-0\":\"running\",\"mock-ai-1\":\"running\",\"nginx\":\"running\",\"web\":\"running\"}",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SYS-2/001.png",
+   "hold": 2.5,
+   "caption": "SYS (project rr-sys1-ac59322e)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SYS-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

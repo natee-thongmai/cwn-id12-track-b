@@ -1,0 +1,17 @@
+PRE-1 PASS revs=1 head=34d24dcae5cd091a89d3e60ecbdd235ad25f018c set=e8a8d2d8d6e94f1e83770d26ff9e81c4113fd506
+PRE-2 PASS text
+PRE-2 PASS binary png=1
+SEC-A-META PASS n=0 commits=1
+SEC-B-META SKIP (owner runs with SECRETS_FILE)
+PATHS withheld (shown only after SEC-META-CTRL, SEC-A-META and SEC-B-META PASS)
+SEC-A PASS n=0
+SEC-B SKIP (owner runs with SECRETS_FILE)
+SEC-C PASS n=0 files=136
+SEC-D PASS n=0 values=4
+SEC-E PASS n=0
+SEC-E-LFS PASS n=0
+SEC-F PASS n=0 png=1
+SEC-G SKIP (owner runs with RELEASE_ASSET)
+MEDIA review=1 skip=0 blobs=1 paths=1
+  media: 029774d4801b06cef5be4e549c4b149361939b4b 34d24dcae5cd091a89d3e60ecbdd235ad25f018c [path withheld]
+TC-SEC-1 INCOMPLETE (SEC-B/SEC-G pending)

@@ -1,0 +1,57 @@
+{
+ "tc": "TC-AI-1",
+ "title": "max_tokens 512 everywhere · prompt.md blocks · loadPrompt",
+ "level": "SCR",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:40.165Z",
+ "ended": "2026-12-22T02:16:40.722Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "(a) AI1-RE: exactly 2 lines",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  },
+  {
+   "name": "(a) line 1 ~ ^ *[0-9]+ 512$",
+   "expected": "match",
+   "actual": "9 512",
+   "ok": true
+  },
+  {
+   "name": "(a) line 2",
+   "expected": "rc=0 0 0 0",
+   "actual": "rc=0 0 0 0",
+   "ok": true
+  },
+  {
+   "name": "(b) lines \"```system\" · \"```user\"",
+   "expected": "[1,1]",
+   "actual": "[1,1]",
+   "ok": true
+  },
+  {
+   "name": "(c) loadPrompt → system/user length > 0",
+   "expected": "[true,true]",
+   "actual": "[true,true]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-1/001.png",
+   "hold": 5,
+   "caption": "SCR"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "tc": "TC-AI-6",
+ "title": "cost.md vs vast_billing.csv · instances_empty.txt (round G)",
+ "level": "GPU",
+ "round": "round-a",
+ "run_id": "round-a-judges",
+ "mode": "RU",
+ "verdict": "FAIL",
+ "started": "2026-12-22T02:59:23.282Z",
+ "ended": "2026-12-22T02:59:24.094Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "input file hw/results/cost.md",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  },
+  {
+   "name": "input file evidence-live:evidence/live/vast_billing.csv",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  },
+  {
+   "name": "input file evidence-live:evidence/live/instances_empty.txt",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  },
+  {
+   "name": "input file evidence-live:evidence/live/heartbeat.jsonl",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  }
+ ],
+ "notes": [
+  "ยังไม่รัน (รอระยะ C): the rented-GPU phases M/C/E have not run yet (no GPU in this build stage) · TEST-PLAN §2.2 counts this as not passed"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-6/001.png",
+   "hold": 5,
+   "caption": "TC-AI-6 · round G inputs"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-6/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

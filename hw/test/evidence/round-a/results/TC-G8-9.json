@@ -1,0 +1,56 @@
+{
+ "tc": "TC-G8-9",
+ "title": "admin1 cannot override (API 403)",
+ "level": "API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:15.506Z",
+ "ended": "2026-12-22T02:20:15.992Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "API HTTP",
+   "expected": "403",
+   "actual": "403",
+   "ok": true
+  },
+  {
+   "name": "item.status",
+   "expected": "ALERT",
+   "actual": "ALERT",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-9/002.png",
+   "hold": 2.5,
+   "caption": "POST /api/items/<id>/override (admin1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-9/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

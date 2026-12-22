@@ -1,0 +1,75 @@
+{
+ "tc": "TC-VAL-1",
+ "title": "check order G1 → G3 → G2",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:04:25.797Z",
+ "ended": "2026-12-22T03:04:36.638Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-API(a) [31 + pdf] HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) [31 + pdf] error",
+   "expected": "G1_TOO_MANY",
+   "actual": "G1_TOO_MANY",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) [31 + pdf] Thai message",
+   "expected": "Thai text",
+   "actual": "ส่งได้ไม่เกิน 30 ภาพต่อชุด",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) [31 + pdf] items before = after 5 s",
+   "expected": "46",
+   "actual": "46",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) [urgent 6 + pdf] HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) [urgent 6 + pdf] error",
+   "expected": "G3_URGENT_LIMIT",
+   "actual": "G3_URGENT_LIMIT",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) [urgent 6 + pdf] Thai message",
+   "expected": "Thai text",
+   "actual": "ชุดด่วนส่งได้ไม่เกิน 5 ภาพ",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) [urgent 6 + pdf] items before = after 5 s",
+   "expected": "46",
+   "actual": "46",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-VAL-1/001.png",
+   "hold": 3,
+   "caption": "POST /api/batches (staff1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-VAL-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

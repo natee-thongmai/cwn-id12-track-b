@@ -1,0 +1,68 @@
+{
+ "tc": "TC-G8-8",
+ "title": "staff1 cannot override (UI 0 buttons · API 403)",
+ "level": "E2E + API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:08:35.482Z",
+ "ended": "2026-12-22T03:08:36.298Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "override-open buttons on staff1 /results",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "API HTTP",
+   "expected": "403",
+   "actual": "403",
+   "ok": true
+  },
+  {
+   "name": "JSON error",
+   "expected": "FORBIDDEN",
+   "actual": "FORBIDDEN",
+   "ok": true
+  },
+  {
+   "name": "item.status",
+   "expected": "ALERT",
+   "actual": "ALERT",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-8/002.png",
+   "hold": 2,
+   "caption": "staff1 /results (no แก้ผล column)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-8/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

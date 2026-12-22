@@ -1,0 +1,45 @@
+{
+ "tc": "TC-G12-2",
+ "title": "staff1 sees only U1",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:21:20.154Z",
+ "ended": "2026-12-22T02:21:20.768Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "every row data-unit=U1",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "has u1only · no u2only",
+   "expected": "[true,false]",
+   "actual": "[true,false]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-2/001.png",
+   "hold": 2.5,
+   "caption": "staff1 /results"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

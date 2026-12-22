@@ -1,0 +1,107 @@
+{
+ "tc": "TC-G9-4",
+ "title": "override U1 ok001 OK → WARN → 60.0 · red",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:36.531Z",
+ "ended": "2026-12-22T02:20:40.227Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "RR(U1 before) data-ok-rate",
+   "expected": "80.0",
+   "actual": "80.0",
+   "ok": true
+  },
+  {
+   "name": "RR(U1 before) data-alert",
+   "expected": "none",
+   "actual": "none",
+   "ok": true
+  },
+  {
+   "name": "override i2_s21000_t21000_ok001.jpg → WARN HTTP",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-ok-rate",
+   "expected": "60.0",
+   "actual": "60.0",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-alert",
+   "expected": "red",
+   "actual": "red",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-n-ok",
+   "expected": "3",
+   "actual": "3",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-n-warn",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G9-4/003.png",
+   "hold": 1.5,
+   "caption": "before override"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G9-4/004.png",
+   "hold": 1.5,
+   "caption": "reviewer1 override i2_s21000_t21000_ok001.jpg → WARN (abcdefghij)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G9-4/005.png",
+   "hold": 3,
+   "caption": "reviewer1 /report reloaded"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G9-4/006.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

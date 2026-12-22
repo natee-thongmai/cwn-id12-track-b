@@ -1,0 +1,63 @@
+{
+ "tc": "TC-G6-6",
+ "title": "P 200 · 8 normal (P + n = 208) → 429 · Retry-After 60",
+ "level": "API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:19:31.425Z",
+ "ended": "2026-12-22T02:19:37.197Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "precondition telemetry-pending = P before",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "header Retry-After",
+   "expected": "60",
+   "actual": "60",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) HTTP",
+   "expected": "429",
+   "actual": "429",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) error",
+   "expected": "G6_CAPACITY",
+   "actual": "G6_CAPACITY",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) Thai message",
+   "expected": "Thai text",
+   "actual": "คิวงานปกติเต็ม กรุณาลองใหม่",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) items before = after 5 s",
+   "expected": "205",
+   "actual": "205",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-6/001.png",
+   "hold": 2.5,
+   "caption": "POST /api/batches · 8 normal at P = 200 (staff1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G6-6/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

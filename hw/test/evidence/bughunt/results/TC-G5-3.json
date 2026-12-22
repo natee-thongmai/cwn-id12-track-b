@@ -1,0 +1,67 @@
+{
+ "tc": "TC-G5-3",
+ "title": "R1 + fail2 → WARN · attempts 3",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:07:08.839Z",
+ "ended": "2026-12-22T03:07:09.727Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(5) [batch A]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(4) [batch B]",
+   "expected": "201 · accepted=4 · items=4 all QUEUED",
+   "actual": "201 · accepted=4 · items=4 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT (A and B)",
+   "expected": "all FINAL",
+   "actual": "all FINAL in 2.0 s",
+   "ok": true
+  },
+  {
+   "name": "ROW(i2_s500000_t500000_fail2.jpg) data-status",
+   "expected": "WARN",
+   "actual": "WARN",
+   "ok": true
+  },
+  {
+   "name": "ROW(i2_s500000_t500000_fail2.jpg) data-attempts",
+   "expected": "3",
+   "actual": "3",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G5-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent batch A (5 files) → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G5-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 sent batch B (4 files) → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G5-3/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G5-3/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

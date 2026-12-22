@@ -1,0 +1,45 @@
+{
+ "tc": "TC-G12-3",
+ "title": "reviewer1 sees both units",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:21:20.912Z",
+ "ended": "2026-12-22T02:21:21.563Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "u1only data-unit",
+   "expected": "U1",
+   "actual": "U1",
+   "ok": true
+  },
+  {
+   "name": "u2only data-unit",
+   "expected": "U2",
+   "actual": "U2",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-3/001.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G12-3/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

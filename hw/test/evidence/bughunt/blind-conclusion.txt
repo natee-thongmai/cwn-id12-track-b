@@ -1,0 +1,5 @@
+# B14 blind conclusion · written 2026-12-22T03:12:51Z after round B (BUG_MODE=1) and BEFORE hw/docs/BUGS-SECRET.md was opened
+stack: rr-sys1-ac59322e · /tmp/rr-clean @ 34d24dc · BUG_MODE=1
+probe (bughunt-probe.mjs → probe.json): R1 as specified · R2 DEVIATES (99000/100000 and 101000/100000 → WARN, expected OK: ±1% bound became exclusive) · R3 as specified · R4 DEVIATES (i1_s1_t1 → INVALID, expected OK: total 1 treated as not readable) · G7 as specified · G3 DEVIATES (urgent 5 → 400, expected 201: limit became < 5) · G4/G6 points fail only where an urgent batch of 5 is sent (rejected by G3) · G4 n2+u4 and G6 normal capacity / Retry-After as specified · G5 as specified
+suite (round B · 112 E2E/API TCs): failed TC-R2-2 TC-R2-5 TC-MOCK-3 (R2) · TC-R4-2 (R4) · TC-G3-2 (G3) · TC-G4-1 TC-G4-3 TC-G4-4 TC-G6-5 (all send urgent batches of 5 → cascade of G3)
+blind verdict: 3 rules broken = R2 · R4 · G3

@@ -1,0 +1,90 @@
+{
+ "tc": "TC-G4-1",
+ "title": "normal n01–n10 · urgent u01–u05 · urgent u06–u10 (V9)",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:18:44.936Z",
+ "ended": "2026-12-22T02:18:45.641Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "PAUSE → 200 {\"paused\":true}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "ok": true
+  },
+  {
+   "name": "ACC(10) [batch 1]",
+   "expected": "201 · accepted=10 · items=10 all QUEUED",
+   "actual": "201 · accepted=10 · items=10 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 3]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "RESUME → 200 {\"paused\":false}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":false}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":false}}",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "all FINAL",
+   "actual": "all FINAL in 1.6 s",
+   "ok": true
+  },
+  {
+   "name": "SEQ (items ordered by data-seq)",
+   "expected": "u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10",
+   "actual": "u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10",
+   "ok": true
+  },
+  {
+   "name": "data-seq = 1..20",
+   "expected": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+   "actual": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G4-1-setup/001.png",
+   "hold": 1.2,
+   "caption": "PAUSE · staff1 sent 10 ปกติ (n01–n10) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G4-1-setup/002.png",
+   "hold": 1.2,
+   "caption": "PAUSE · staff1 sent 5 ด่วน (u01–u05) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G4-1-setup/003.png",
+   "hold": 1.2,
+   "caption": "PAUSE · staff1 sent 5 ด่วน (u06–u10) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G4-1/004.png",
+   "hold": 3,
+   "caption": "reviewer1 /results sorted by data-seq (ลำดับหยิบ)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G4-1/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

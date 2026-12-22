@@ -1,0 +1,74 @@
+{
+ "tc": "TC-G8-12",
+ "title": "override history of _ovr (3 entries)",
+ "level": "API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:18.589Z",
+ "ended": "2026-12-22T02:20:19.100Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "overrides (old → new, reason)",
+   "expected": "[[\"OK\",\"WARN\",\"abcdefghij\"],[\"WARN\",\"OK\",\"abcdefghijk\"],[\"OK\",\"ALERT\",\"ยอดผิดครับ\"]]",
+   "actual": "[[\"OK\",\"WARN\",\"abcdefghij\"],[\"WARN\",\"OK\",\"abcdefghijk\"],[\"OK\",\"ALERT\",\"ยอดผิดครับ\"]]",
+   "ok": true
+  },
+  {
+   "name": "every by = reviewer1",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "every at ~ ISO UTC",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "item.original_status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "raw.text contains \"total\"",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-12/002.png",
+   "hold": 2.5,
+   "caption": "GET /api/items/338 (reviewer1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-12/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

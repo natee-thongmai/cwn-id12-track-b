@@ -1,0 +1,262 @@
+{
+ "charter": "CH-01",
+ "at": "2026-12-22T03:15:39.404Z",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:15:23Z",
+  "instance": null
+ },
+ "data": {
+  "build": {
+   "tag": "hw-12b-xxxxxx",
+   "mode": "mock",
+   "commit": "34d24dc",
+   "utc": "2026-12-22T03:15:23Z",
+   "instance": null
+  },
+  "t0": "2026-12-22T03:15:23.252Z",
+  "accept": {
+   "status": 201,
+   "json": {
+    "batch_id": 180,
+    "accepted": 9,
+    "items": [
+     {
+      "id": 2776,
+      "item": "à¹à¸à¹à¸ªà¸£à¹à¸ i2_s21000_t21000 à¸.jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2777,
+      "item": "i2_s21000_t21000_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2778,
+      "item": "i2_s21000_t21000_dup.jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2779,
+      "item": "i2_s21000_t21000_dup.jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2780,
+      "item": "i2_s21000_t21000_m.Jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2781,
+      "item": "i2_s21000_t21000_m.jPeG",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2782,
+      "item": ".jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2783,
+      "item": "x.pdf.jpg",
+      "status": "QUEUED"
+     },
+     {
+      "id": 2784,
+      "item": "<img src=x onerror=alert(1)>i2_s21000_t21000.jpg",
+      "status": "QUEUED"
+     }
+    ]
+   },
+   "location": null,
+   "retry": null
+  },
+  "accept_wait": {
+   "ms": 837,
+   "items": [
+    {
+     "item": "<img src=x onerror=alert(1)>i2_s21000_t21000.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8002"
+    },
+    {
+     "item": "x.pdf.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8001"
+    },
+    {
+     "item": ".jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8002"
+    },
+    {
+     "item": "i2_s21000_t21000_m.jPeG",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8002"
+    },
+    {
+     "item": "i2_s21000_t21000_m.Jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8001"
+    },
+    {
+     "item": "i2_s21000_t21000_dup.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8001"
+    },
+    {
+     "item": "i2_s21000_t21000_dup.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8002"
+    },
+    {
+     "item": "i2_s21000_t21000_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8002"
+    },
+    {
+     "item": "à¹à¸à¹à¸ªà¸£à¹à¸ i2_s21000_t21000 à¸.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8001"
+    }
+   ]
+  },
+  "long200_len": 200,
+  "jpgpdf": {
+   "status": 400,
+   "json": {
+    "error": "G2_TYPE",
+    "message": "รับเฉพาะไฟล์ JPG หรือ PNG"
+   },
+   "location": null,
+   "retry": null
+  },
+  "urgent_yes": {
+   "status": 201,
+   "urgent": false
+  },
+  "urgent_1": {
+   "status": 201,
+   "urgent": true
+  },
+  "urgent_on": {
+   "status": 201,
+   "urgent": true
+  },
+  "urgent_true": {
+   "status": 201,
+   "urgent": true
+  },
+  "urgent_TRUE": {
+   "status": 201,
+   "urgent": false
+  },
+  "urgent6_pdf": {
+   "status": 400,
+   "json": {
+    "error": "G3_URGENT_LIMIT",
+    "message": "ชุดด่วนส่งได้ไม่เกิน 5 ภาพ"
+   },
+   "location": null,
+   "retry": null
+  },
+  "big30": {
+   "status": 201,
+   "accepted": 30,
+   "post_ms": 3523,
+   "final_ms_after_201": 4855,
+   "statuses": [
+    "OK"
+   ]
+  },
+  "items_delta": 30,
+  "ui_double": {
+   "rows_added": 3,
+   "page_status": 200
+  }
+ },
+ "notes": []
+}

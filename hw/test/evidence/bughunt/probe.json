@@ -1,0 +1,432 @@
+{
+ "started": "2026-12-22T03:01:07.045Z",
+ "base": "http://127.0.0.1:3430",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:01:07Z",
+  "instance": null
+ },
+ "rules": {
+  "R1": {
+   "points": [
+    {
+     "name": "i2_s499999_t499999.jpg",
+     "expected": "OK",
+     "actual": "OK",
+     "ok": true
+    },
+    {
+     "name": "i2_s500000_t500000.jpg",
+     "expected": "WARN",
+     "actual": "WARN",
+     "ok": true
+    },
+    {
+     "name": "i2_s500001_t500001.jpg",
+     "expected": "WARN",
+     "actual": "WARN",
+     "ok": true
+    }
+   ],
+   "deviations": 0
+  },
+  "R2": {
+   "points": [
+    {
+     "name": "i2_s99001_t100000.jpg",
+     "expected": "OK",
+     "actual": "OK",
+     "ok": true
+    },
+    {
+     "name": "i2_s99000_t100000.jpg",
+     "expected": "OK",
+     "actual": "WARN",
+     "ok": false
+    },
+    {
+     "name": "i2_s98999_t100000.jpg",
+     "expected": "WARN",
+     "actual": "WARN",
+     "ok": true
+    },
+    {
+     "name": "i2_s100999_t100000.jpg",
+     "expected": "OK",
+     "actual": "OK",
+     "ok": true
+    },
+    {
+     "name": "i2_s101000_t100000.jpg",
+     "expected": "OK",
+     "actual": "WARN",
+     "ok": false
+    },
+    {
+     "name": "i2_s101001_t100000.jpg",
+     "expected": "WARN",
+     "actual": "WARN",
+     "ok": true
+    }
+   ],
+   "deviations": 2
+  },
+  "R3": {
+   "points": [
+    {
+     "name": "i0_s0_t21000.jpg",
+     "expected": "ALERT",
+     "actual": "ALERT",
+     "ok": true
+    },
+    {
+     "name": "i1_s21000_t21000.jpg",
+     "expected": "OK",
+     "actual": "OK",
+     "ok": true
+    },
+    {
+     "name": "i2_s21000_t21000.jpg",
+     "expected": "OK",
+     "actual": "OK",
+     "ok": true
+    }
+   ],
+   "deviations": 0
+  },
+  "R4": {
+   "points": [
+    {
+     "name": "i2_s21000_t0.jpg",
+     "expected": "INVALID",
+     "actual": "INVALID",
+     "ok": true
+    },
+    {
+     "name": "i1_s1_t1.jpg",
+     "expected": "OK",
+     "actual": "INVALID",
+     "ok": false
+    },
+    {
+     "name": "i1_s2_t2.jpg",
+     "expected": "OK",
+     "actual": "OK",
+     "ok": true
+    },
+    {
+     "name": "i0_s5_t0.jpg",
+     "expected": "INVALID",
+     "actual": "INVALID",
+     "ok": true
+    }
+   ],
+   "deviations": 1
+  },
+  "G7": {
+   "points": [
+    {
+     "name": "i0_s0_t600000.jpg",
+     "expected": "ALERT",
+     "actual": "ALERT",
+     "ok": true
+    },
+    {
+     "name": "i0_s0_t0.jpg",
+     "expected": "INVALID",
+     "actual": "INVALID",
+     "ok": true
+    },
+    {
+     "name": "i0_s0_t500000.jpg",
+     "expected": "ALERT",
+     "actual": "ALERT",
+     "ok": true
+    },
+    {
+     "name": "i2_s0_t600000.jpg",
+     "expected": "WARN",
+     "actual": "WARN",
+     "ok": true
+    }
+   ],
+   "deviations": 0
+  },
+  "G3": {
+   "points": [
+    {
+     "name": "urgent 4",
+     "expected": [
+      201,
+      4
+     ],
+     "actual": [
+      201,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "name": "urgent 4 data-urgent",
+     "expected": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "actual": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "ok": true
+    },
+    {
+     "name": "urgent 5",
+     "expected": [
+      201,
+      5
+     ],
+     "actual": [
+      400,
+      null
+     ],
+     "ok": false
+    },
+    {
+     "name": "urgent 6",
+     "expected": [
+      400,
+      "G3_URGENT_LIMIT"
+     ],
+     "actual": [
+      400,
+      "G3_URGENT_LIMIT"
+     ],
+     "ok": true
+    },
+    {
+     "name": "normal 6",
+     "expected": [
+      201,
+      6
+     ],
+     "actual": [
+      201,
+      6
+     ],
+     "ok": true
+    },
+    {
+     "name": "normal 6 data-urgent",
+     "expected": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "actual": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "ok": true
+    }
+   ],
+   "deviations": 1
+  },
+  "G4": {
+   "points": [
+    {
+     "name": "V9 n10 + u5 + u5",
+     "expected": "u01 u02 u03 u04 n01 u05 u06 u07 u08 n02 u09 u10 n03 n04 n05 n06 n07 n08 n09 n10",
+     "actual": "n01 n02 n03 n04 n05 n06 n07 n08 n09 n10",
+     "ok": false
+    },
+    {
+     "name": "n2 + u4 (streak 3 → urgent)",
+     "expected": "u01 u02 u03 u04 n01 n02",
+     "actual": "u01 u02 u03 u04 n01 n02",
+     "ok": true
+    },
+    {
+     "name": "n2 + u5 (streak 4 → normal)",
+     "expected": "u01 u02 u03 u04 n01 u05 n02",
+     "actual": "n01 n02",
+     "ok": false
+    },
+    {
+     "name": "u5 + u5 (no normal)",
+     "expected": "u01 u02 u03 u04 u05 u06 u07 u08 u09 u10",
+     "actual": "",
+     "ok": false
+    }
+   ],
+   "deviations": 3
+  },
+  "G5": {
+   "points": [
+    {
+     "name": "fail2 (500, 500, 200)",
+     "expected": [
+      "OK",
+      3
+     ],
+     "actual": [
+      "OK",
+      3
+     ],
+     "ok": true
+    },
+    {
+     "name": "poison (500 × 3)",
+     "expected": [
+      "ERROR",
+      3
+     ],
+     "actual": [
+      "ERROR",
+      3
+     ],
+     "ok": true
+    },
+    {
+     "name": "normal item in the same batch",
+     "expected": [
+      "OK",
+      1
+     ],
+     "actual": [
+      "OK",
+      1
+     ],
+     "ok": true
+    },
+    {
+     "name": "poison attempts 5 s after ERROR (no 4th)",
+     "expected": 3,
+     "actual": 3,
+     "ok": true
+    }
+   ],
+   "deviations": 0
+  },
+  "G6": {
+   "points": [
+    {
+     "name": "P after 6 × 30",
+     "expected": 180,
+     "actual": 180,
+     "ok": true
+    },
+    {
+     "name": "P 180 + 19 = 199",
+     "expected": [
+      201,
+      199
+     ],
+     "actual": [
+      201,
+      199
+     ],
+     "ok": true
+    },
+    {
+     "name": "P 199 + 1 = 200",
+     "expected": [
+      201,
+      200
+     ],
+     "actual": [
+      201,
+      200
+     ],
+     "ok": true
+    },
+    {
+     "name": "P 200 + 1 = 201",
+     "expected": [
+      429,
+      "60",
+      "G6_CAPACITY"
+     ],
+     "actual": [
+      429,
+      "60",
+      "G6_CAPACITY"
+     ],
+     "ok": true
+    },
+    {
+     "name": "P 200 + 8 = 208",
+     "expected": [
+      429,
+      "60"
+     ],
+     "actual": [
+      429,
+      "60"
+     ],
+     "ok": true
+    },
+    {
+     "name": "P 200 + 9 = 209",
+     "expected": [
+      429,
+      "120"
+     ],
+     "actual": [
+      429,
+      "120"
+     ],
+     "ok": true
+    },
+    {
+     "name": "P 200 + 30 = 230",
+     "expected": [
+      429,
+      "240"
+     ],
+     "actual": [
+      429,
+      "240"
+     ],
+     "ok": true
+    },
+    {
+     "name": "urgent 5 at P 200",
+     "expected": [
+      201,
+      200
+     ],
+     "actual": [
+      400,
+      200
+     ],
+     "ok": false
+    }
+   ],
+   "deviations": 1
+  }
+ },
+ "ended": "2026-12-22T03:01:33.201Z",
+ "summary": {
+  "R1": "as specified (3 points)",
+  "R2": "DEVIATES (2 of 6 points)",
+  "R3": "as specified (3 points)",
+  "R4": "DEVIATES (1 of 4 points)",
+  "G7": "as specified (4 points)",
+  "G3": "DEVIATES (1 of 6 points)",
+  "G4": "DEVIATES (3 of 4 points)",
+  "G5": "as specified (4 points)",
+  "G6": "DEVIATES (1 of 8 points)"
+ }
+}

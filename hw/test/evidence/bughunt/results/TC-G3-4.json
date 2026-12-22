@@ -1,0 +1,91 @@
+{
+ "tc": "TC-G3-4",
+ "title": "normal 6 → ACC(6) · urgent=false",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:04:23.789Z",
+ "ended": "2026-12-22T03:04:25.653Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(6)",
+   "expected": "201 · accepted=6 · items=6 all QUEUED",
+   "actual": "201 · accepted=6 · items=6 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT (all FINAL ≤ 60 s from 201)",
+   "expected": "all FINAL",
+   "actual": "0.5 s",
+   "ok": true
+  },
+  {
+   "name": "ROW of every file",
+   "expected": "6 rows",
+   "actual": "6 rows",
+   "ok": true
+  },
+  {
+   "name": "ROW(n6_1) data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "ROW(n6_2) data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "ROW(n6_3) data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "ROW(n6_4) data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "ROW(n6_5) data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "ROW(n6_6) data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-4/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /submit · 6 file(s)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-4/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-4/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-4/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

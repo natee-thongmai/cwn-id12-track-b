@@ -1,0 +1,5 @@
+# Entry criteria (TEST-PLAN §3) · 2026-12-22T02:16:00Z
+EN-1 {'B04': 'ok', 'B05': 'ok', 'B06': 'ok', 'B07': 'ok'}
+EN-2 cases 100
+EN-3 /tmp/rr-data/g2/i2_s21000_t21000_5mb.jpg=5242880 /tmp/rr-data/g2/i2_s21000_t21000_5mb1.jpg=5242881 /tmp/rr-data/g2/i2_s21000_t21000_5mbm1.png=5242879 /tmp/rr-data/g2/i2_s21000_t21000_empty.jpg=0 /tmp/rr-data/r1/i2_s499999_t499999.jpg=69  tmp_left=0
+EN-4 porcelain_lines=0 HEAD=34d24dcae5cd091a89d3e60ecbdd235ad25f018c

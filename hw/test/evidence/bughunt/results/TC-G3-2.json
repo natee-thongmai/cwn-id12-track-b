@@ -1,0 +1,85 @@
+{
+ "tc": "TC-G3-2",
+ "title": "urgent 5 → ACC(5) · urgent=true · OK",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "FAIL",
+ "started": "2026-12-22T03:04:00.017Z",
+ "ended": "2026-12-22T03:04:11.352Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(5)",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "400 · accepted=undefined · items=-",
+   "ok": false
+  },
+  {
+   "name": "WAIT (all FINAL ≤ 60 s from 201)",
+   "expected": "all FINAL",
+   "actual": "0.0 s",
+   "ok": true
+  },
+  {
+   "name": "ROW of every file",
+   "expected": "5 rows",
+   "actual": "missing 5: i2_s21000_t21000_u5_1.jpg i2_s21000_t21000_u5_2.jpg i2_s21000_t21000_u5_3.jpg i2_s21000_t21000_u5_4.jpg",
+   "ok": false
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_1.jpg, OK)",
+   "expected": "row exists",
+   "actual": "no row",
+   "ok": false
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_2.jpg, OK)",
+   "expected": "row exists",
+   "actual": "no row",
+   "ok": false
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_3.jpg, OK)",
+   "expected": "row exists",
+   "actual": "no row",
+   "ok": false
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_4.jpg, OK)",
+   "expected": "row exists",
+   "actual": "no row",
+   "ok": false
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_5.jpg, OK)",
+   "expected": "row exists",
+   "actual": "no row",
+   "ok": false
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-2/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /submit · 5 file(s) · ด่วน"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-2/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 400"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-2/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G3-2/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

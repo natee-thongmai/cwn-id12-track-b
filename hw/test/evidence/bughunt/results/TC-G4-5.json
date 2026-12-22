@@ -1,0 +1,74 @@
+{
+ "tc": "TC-G4-5",
+ "title": "normal n01–n03 (no urgent)",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:06:57.410Z",
+ "ended": "2026-12-22T03:06:58.095Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "PAUSE → 200 {\"paused\":true}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":true}}",
+   "ok": true
+  },
+  {
+   "name": "ACC(3) [batch 1]",
+   "expected": "201 · accepted=3 · items=3 all QUEUED",
+   "actual": "201 · accepted=3 · items=3 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "RESUME → 200 {\"paused\":false}",
+   "expected": "{\"status\":200,\"json\":{\"paused\":false}}",
+   "actual": "{\"status\":200,\"json\":{\"paused\":false}}",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "all FINAL",
+   "actual": "all FINAL in 0.5 s",
+   "ok": true
+  },
+  {
+   "name": "SEQ (items ordered by data-seq)",
+   "expected": "n01 n02 n03",
+   "actual": "n01 n02 n03",
+   "ok": true
+  },
+  {
+   "name": "data-seq = 1..3",
+   "expected": "1,2,3",
+   "actual": "1,2,3",
+   "ok": true
+  },
+  {
+   "name": "ROW(n01) data-seq",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G4-5-setup/001.png",
+   "hold": 1.2,
+   "caption": "PAUSE · staff1 sent 3 ปกติ (n01–n03) → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G4-5/002.png",
+   "hold": 3,
+   "caption": "reviewer1 /results sorted by data-seq (ลำดับหยิบ)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G4-5/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

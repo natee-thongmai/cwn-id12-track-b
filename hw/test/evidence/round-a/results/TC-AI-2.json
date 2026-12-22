@@ -1,0 +1,33 @@
+{
+ "tc": "TC-AI-2",
+ "title": "metrics.py on the PROBLEM §6 hand example",
+ "level": "SCR",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:40.849Z",
+ "ended": "2026-12-22T02:16:41.306Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "json_valid_pct · total_exact_pct · items_exact_pct",
+   "expected": "[100,80,60]",
+   "actual": "[100,80,60]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-2/001.png",
+   "hold": 5,
+   "caption": "SCR hw/app/ai/eval/metrics.py"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

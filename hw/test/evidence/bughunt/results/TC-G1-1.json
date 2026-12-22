@@ -1,0 +1,241 @@
+{
+ "tc": "TC-G1-1",
+ "title": "normal batch of 30 → ACC(30) · all OK ≤ 60 s",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:02:48.822Z",
+ "ended": "2026-12-22T03:02:52.374Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(30)",
+   "expected": "201 · accepted=30 · items=30 all QUEUED",
+   "actual": "201 · accepted=30 · items=30 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT (all FINAL ≤ 60 s from 201)",
+   "expected": "all FINAL",
+   "actual": "2.1 s",
+   "ok": true
+  },
+  {
+   "name": "time 201 → last FINAL ≤ 60.0 s",
+   "expected": "≤ 60.0",
+   "actual": "2.1",
+   "ok": true
+  },
+  {
+   "name": "ROW of every file",
+   "expected": "30 rows",
+   "actual": "30 rows",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_01.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 1 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_02.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 2 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_03.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 3 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_04.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 4 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_05.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 5 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_06.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 6 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_07.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 7 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_08.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 8 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_09.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 9 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_10.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 10 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_11.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 11 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_12.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 12 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_13.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 13 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_14.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 14 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_15.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 15 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_16.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 16 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_17.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 17 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_18.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 18 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_19.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 19 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_20.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 20 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_21.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 21 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_22.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 22 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_23.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 23 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_24.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 24 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_25.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 25 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_26.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 26 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_27.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 27 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_28.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 28 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_29.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 29 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b30_30.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 30 · 127.0.0.1:8001)",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-1/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /submit · 30 file(s)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-1/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-1/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G1-1/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "tc": "TC-ANS-3",
+ "title": "moneyToInt / parseModelText · JS = Python",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:35.448Z",
+ "ended": "2026-12-22T02:16:36.152Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "JS moneyToInt(\"60.000\",\"Rp 1,346,000\",\"abc\",\"\",null)",
+   "expected": "[60000,1346000,null,null,null]",
+   "actual": "[60000,1346000,null,null,null]",
+   "ok": true
+  },
+  {
+   "name": "JS parseModelText(total 60.0 · 60000).total",
+   "expected": "[600,60000]",
+   "actual": "[600,60000]",
+   "ok": true
+  },
+  {
+   "name": "Python train_textrules.money_to_int",
+   "expected": "[60000,1346000,null,null,null]",
+   "actual": "[60000,1346000,null,null,null]",
+   "ok": true
+  },
+  {
+   "name": "Python train_textrules.parse_model_text().total",
+   "expected": "[600,60000]",
+   "actual": "[600,60000]",
+   "ok": true
+  },
+  {
+   "name": "Python eval_rules.money_to_int",
+   "expected": "[60000,1346000,null,null,null]",
+   "actual": "[60000,1346000,null,null,null]",
+   "ok": true
+  },
+  {
+   "name": "Python eval_rules.parse_model_text().total",
+   "expected": "[600,60000]",
+   "actual": "[600,60000]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-ANS-3/001.png",
+   "hold": 5,
+   "caption": "UNIT JS + Python"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-ANS-3/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

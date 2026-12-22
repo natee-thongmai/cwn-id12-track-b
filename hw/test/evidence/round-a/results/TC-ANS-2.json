@@ -1,0 +1,33 @@
+{
+ "tc": "TC-ANS-2",
+ "title": "decideStatus(null) → ERROR",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:34.820Z",
+ "ended": "2026-12-22T02:16:35.307Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "decideStatus(null)",
+   "expected": "ERROR",
+   "actual": "ERROR",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-ANS-2/001.png",
+   "hold": 5,
+   "caption": "UNIT hw/app/web/lib/rules.mjs"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-ANS-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

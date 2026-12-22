@@ -1,0 +1,253 @@
+{
+ "charter": "CH-05",
+ "at": "2026-12-22T03:18:39.530Z",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:18:33Z",
+  "instance": null
+ },
+ "data": {
+  "build": {
+   "tag": "hw-12b-xxxxxx",
+   "mode": "mock",
+   "commit": "34d24dc",
+   "utc": "2026-12-22T03:18:33Z",
+   "instance": null
+  },
+  "names": [
+   {
+    "item": "i2_s021000_t021000.jpg",
+    "status": "OK",
+    "attempts": 1,
+    "urgent": false,
+    "answer": {
+     "total": 21000,
+     "n_items": 2,
+     "conf_pct": 90,
+     "sum_items": 21000
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8002"
+   },
+   {
+    "item": "i0_s5_t0.jpg",
+    "status": "INVALID",
+    "attempts": 1,
+    "urgent": false,
+    "answer": {
+     "total": null,
+     "n_items": 0,
+     "conf_pct": 90,
+     "sum_items": 0
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8001"
+   },
+   {
+    "item": "i999_s999999999999_t999999999999.jpg",
+    "status": "ERROR",
+    "attempts": 3,
+    "urgent": false,
+    "answer": null,
+    "error": "truncated",
+    "upstream": "127.0.0.1:8002"
+   },
+   {
+    "item": "i2_s21000_t210001.jpg",
+    "status": "WARN",
+    "attempts": 1,
+    "urgent": false,
+    "answer": {
+     "total": 210001,
+     "n_items": 2,
+     "conf_pct": 90,
+     "sum_items": 21000
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8002"
+   },
+   {
+    "item": "i1_s1_t1_i2_s500000_t500000.jpg",
+    "status": "OK",
+    "attempts": 1,
+    "urgent": false,
+    "answer": {
+     "total": 1,
+     "n_items": 1,
+     "conf_pct": 90,
+     "sum_items": 1
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8001"
+   },
+   {
+    "item": "a_i2_s21000_t21000.jpg",
+    "status": "OK",
+    "attempts": 1,
+    "urgent": false,
+    "answer": {
+     "total": 21000,
+     "n_items": 2,
+     "conf_pct": 90,
+     "sum_items": 21000
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8001"
+   },
+   {
+    "item": "xi2_s21000_t21000.jpg",
+    "status": "OK",
+    "attempts": 1,
+    "urgent": false,
+    "answer": {
+     "total": 21000,
+     "n_items": 2,
+     "conf_pct": 90,
+     "sum_items": 21000
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8002"
+   }
+  ],
+  "js_parse": [
+   {
+    "text": "```json\n{\"items\":[{\"price\":\"5\"}],\"total\":\"5\"}\n```",
+    "answer": {
+     "total": 5,
+     "n_items": 1,
+     "sum_items": 5,
+     "conf_pct": 100
+    },
+    "status": "OK"
+   },
+   {
+    "text": "{\"items\":[],\"total\":\"Rp 0\"}",
+    "answer": {
+     "total": 0,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "INVALID"
+   },
+   {
+    "text": "{\"items\":[],\"total\":0}",
+    "answer": {
+     "total": 0,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "INVALID"
+   },
+   {
+    "text": "{\"items\":[],\"total\":\"-5.000\"}",
+    "answer": {
+     "total": 5000,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "ALERT"
+   },
+   {
+    "text": "{\"items\":[],\"total\":60.0}",
+    "answer": {
+     "total": 600,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "ALERT"
+   },
+   {
+    "text": "{\"items\":{},\"total\":\"5\"}",
+    "answer": {
+     "total": 5,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "ALERT"
+   },
+   {
+    "text": "{\"items\":[],\"total\":NaN}",
+    "answer": null,
+    "status": "ERROR"
+   }
+  ],
+  "js_exit": 0,
+  "py_parse": [
+   {
+    "text": "```json\n{\"items\":[{\"price\":\"5\"}],\"total\":\"5\"}\n```",
+    "answer": {
+     "total": 5,
+     "n_items": 1,
+     "sum_items": 5,
+     "conf_pct": 100
+    },
+    "status": "OK"
+   },
+   {
+    "text": "{\"items\":[],\"total\":\"Rp 0\"}",
+    "answer": {
+     "total": 0,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "INVALID"
+   },
+   {
+    "text": "{\"items\":[],\"total\":0}",
+    "answer": {
+     "total": 0,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "INVALID"
+   },
+   {
+    "text": "{\"items\":[],\"total\":\"-5.000\"}",
+    "answer": {
+     "total": 5000,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "ALERT"
+   },
+   {
+    "text": "{\"items\":[],\"total\":60.0}",
+    "answer": {
+     "total": 600,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "ALERT"
+   },
+   {
+    "text": "{\"items\":{},\"total\":\"5\"}",
+    "answer": {
+     "total": 5,
+     "n_items": 0,
+     "sum_items": 0,
+     "conf_pct": 100
+    },
+    "status": "ALERT"
+   },
+   {
+    "text": "{\"items\":[],\"total\":NaN}",
+    "answer": null,
+    "status": "ERROR"
+   }
+  ],
+  "py_exit": 0,
+  "py_err": ""
+ },
+ "notes": []
+}

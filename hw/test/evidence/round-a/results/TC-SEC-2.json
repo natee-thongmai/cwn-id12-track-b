@@ -1,0 +1,45 @@
+{
+ "tc": "TC-SEC-2",
+ "title": "login cookie flags HttpOnly · SameSite=Lax",
+ "level": "API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:27.895Z",
+ "ended": "2026-12-22T02:22:28.432Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "HTTP",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "Set-Cookie has rc_session= · HttpOnly · SameSite=Lax",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "user.role · user.unit",
+   "expected": "[\"staff\",\"U1\"]",
+   "actual": "[\"staff\",\"U1\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SEC-2/001.png",
+   "hold": 2.5,
+   "caption": "POST /api/login staff1"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SEC-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

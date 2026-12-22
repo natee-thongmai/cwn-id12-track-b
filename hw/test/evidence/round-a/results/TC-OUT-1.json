@@ -1,0 +1,84 @@
+{
+ "tc": "TC-OUT-1",
+ "title": "queued items survive docker compose restart web",
+ "level": "SYS + E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:40.329Z",
+ "ended": "2026-12-22T02:22:54.986Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(5)",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "docker compose restart web exit",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "health 200 ≤ 120 s after restart",
+   "expected": "≤ 120 s",
+   "actual": "1.0 s",
+   "ok": true
+  },
+  {
+   "name": "after restart before RESUME: 5 rows QUEUED",
+   "expected": "[\"QUEUED\",\"QUEUED\",\"QUEUED\",\"QUEUED\",\"QUEUED\"]",
+   "actual": "[\"QUEUED\",\"QUEUED\",\"QUEUED\",\"QUEUED\",\"QUEUED\"]",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "5 rows OK · attempts 1",
+   "expected": "[[\"OK\",\"1\"],[\"OK\",\"1\"],[\"OK\",\"1\"],[\"OK\",\"1\"],[\"OK\",\"1\"]]",
+   "actual": "[[\"OK\",\"1\"],[\"OK\",\"1\"],[\"OK\",\"1\"],[\"OK\",\"1\"],[\"OK\",\"1\"]]",
+   "ok": true
+  },
+  {
+   "name": "data-seq = 1..5",
+   "expected": "1,2,3,4,5",
+   "actual": "1,2,3,4,5",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-OUT-1/001.png",
+   "hold": 1.5,
+   "caption": "PAUSE · staff1 sent dur1–dur5 → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-OUT-1/002.png",
+   "hold": 2,
+   "caption": "SYS restart"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-OUT-1/003.png",
+   "hold": 2,
+   "caption": "after restart · 5 rows QUEUED"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-OUT-1/004.png",
+   "hold": 2,
+   "caption": "after RESUME · 5 rows OK"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-OUT-1/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "tc": "TC-G5-7",
+ "title": "resend poison as a new batch → 2 ERROR rows, different ids",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:07:12.033Z",
+ "ended": "2026-12-22T03:07:14.674Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(1)",
+   "expected": "201 · accepted=1 · items=1 all QUEUED",
+   "actual": "201 · accepted=1 · items=1 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "all FINAL",
+   "actual": "all FINAL",
+   "ok": true
+  },
+  {
+   "name": "rows with data-item=poison",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  },
+  {
+   "name": "both rows ERROR · attempts 3",
+   "expected": "[[\"ERROR\",\"3\"],[\"ERROR\",\"3\"]]",
+   "actual": "[[\"ERROR\",\"3\"],[\"ERROR\",\"3\"]]",
+   "ok": true
+  },
+  {
+   "name": "2 items in GET /api/items with different id",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G5-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent batch A (5 files) → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G5-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 sent batch B (4 files) → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G5-7/003.png",
+   "hold": 1.5,
+   "caption": "staff1 resends poison_i2_s21000_t21000.jpg → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G5-7/004.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results · 2 poison rows"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G5-7/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

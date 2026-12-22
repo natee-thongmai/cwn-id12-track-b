@@ -1,0 +1,86 @@
+{
+ "tc": "TC-G9-3",
+ "title": "U1 INVALID 2 → NA · U2 none",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:37.810Z",
+ "ended": "2026-12-22T03:09:39.681Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [batch 1]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-ok-rate",
+   "expected": "NA",
+   "actual": "NA",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-alert",
+   "expected": "none",
+   "actual": "none",
+   "ok": true
+  },
+  {
+   "name": "RR(U1) data-n-invalid",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-ok-rate",
+   "expected": "NA",
+   "actual": "NA",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-alert",
+   "expected": "none",
+   "actual": "none",
+   "ok": true
+  },
+  {
+   "name": "RR(U2) data-total",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "report-row count",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-E-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 2 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-3/002.png",
+   "hold": 3,
+   "caption": "reviewer1 /report · 2026-12-22"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G9-3/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

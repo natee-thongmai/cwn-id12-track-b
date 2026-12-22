@@ -1,0 +1,61 @@
+{
+ "tc": "TC-G2-3",
+ "title": "5,242,879 bytes PNG → ACC · OK",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:03:23.386Z",
+ "ended": "2026-12-22T03:03:26.629Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(1)",
+   "expected": "201 · accepted=1 · items=1 all QUEUED",
+   "actual": "201 · accepted=1 · items=1 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT (all FINAL ≤ 60 s from 201)",
+   "expected": "all FINAL",
+   "actual": "0.6 s",
+   "ok": true
+  },
+  {
+   "name": "ROW of every file",
+   "expected": "1 rows",
+   "actual": "1 rows",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_5mbm1.png, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 33 · 127.0.0.1:8002)",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-3/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /submit · 1 file(s)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-3/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-3/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-3/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

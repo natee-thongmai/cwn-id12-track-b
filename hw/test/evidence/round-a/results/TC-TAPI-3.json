@@ -1,0 +1,41 @@
+{
+ "tc": "TC-TAPI-3",
+ "title": "ENABLE_TEST_API=0 → 404 TEST_API_DISABLED",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:55.144Z",
+ "ended": "2026-12-22T02:23:24.108Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "HTTP",
+   "expected": "404",
+   "actual": "404",
+   "ok": true
+  },
+  {
+   "name": "JSON error",
+   "expected": "TEST_API_DISABLED",
+   "actual": "TEST_API_DISABLED",
+   "ok": true
+  }
+ ],
+ "notes": [
+  "cleanup: test API back = true"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TAPI-3/001.png",
+   "hold": 4,
+   "caption": "SYS RU-TAPI3"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TAPI-3/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

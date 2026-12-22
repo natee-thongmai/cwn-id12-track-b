@@ -350,6 +350,15 @@ def recover_log(path: Path, header: list[str], key: str, committed: int, tag: st
         info(f"rolled back {len(rows) - len(keep)} uncheckpointed rows in {path.name}", PROG)
 
 
+def verify_completed_logs(out: Path, state: dict, tag: str) -> None:
+    """Check the evidence again when rebuilding already completed outputs."""
+    recover_log(out / "train-log.csv", TRAIN_LOG_HEADER, "step", state["step"], tag)
+    recover_log(out / "val-log.csv", VAL_LOG_HEADER, "epoch", state["epochs_done"], tag)
+    if (len(read_csv(out / "train-log.csv")) != state["step"] or
+            len(read_csv(out / "val-log.csv")) != state["epochs_done"]):
+        die("log row counts do not match the completed optimizer steps and epochs", prog=PROG)
+
+
 # ----------------------------------------------------------------------------- outputs
 
 def fmt_metric(v) -> str:
@@ -519,6 +528,8 @@ def cmd_train(a) -> int:
     if state is not None and state.get("fingerprint") != fp:
         die(f"checkpoint in {a.work} belongs to a different configuration; move it away to start fresh", prog=PROG)
     if state is not None and state.get("done"):
+        # Finalization must not silently accept damaged or duplicated evidence on rerun.
+        verify_completed_logs(out, state, ident["tag"])
         info("training already finished: rebuilding the selection outputs only", PROG)
         finalize(a, ident, state, a.backend)
         return 0
@@ -686,6 +697,7 @@ def cmd_finalize(a) -> int:
         die(f"no checkpoint in {a.work}", prog=PROG)
     if not state.get("done"):
         die("training has not finished; rerun `train.py train` to resume it", prog=PROG)
+    verify_completed_logs(a.results / "train", state, ident["tag"])
     finalize(a, ident, state, a.backend)
     return 0
 

@@ -1,0 +1,85 @@
+{
+ "tc": "TC-G3-2",
+ "title": "urgent 5 → ACC(5) · urgent=true · OK",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:18:19.876Z",
+ "ended": "2026-12-22T02:18:21.734Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(5)",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT (all FINAL ≤ 60 s from 201)",
+   "expected": "all FINAL",
+   "actual": "0.5 s",
+   "ok": true
+  },
+  {
+   "name": "ROW of every file",
+   "expected": "5 rows",
+   "actual": "5 rows",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_1.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=true unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 41 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_2.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=true unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 42 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_3.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=true unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 43 · 127.0.0.1:8001)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_4.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=true unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 44 · 127.0.0.1:8002)",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_u5_5.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=true unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 45 · 127.0.0.1:8002)",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-2/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /submit · 5 file(s) · ด่วน"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-2/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-2/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-2/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

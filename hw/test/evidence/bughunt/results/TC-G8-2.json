@@ -1,0 +1,72 @@
+{
+ "tc": "TC-G8-2",
+ "title": "reviewer1 · WARN · 10 chars → 200 · original OK",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:08:27.661Z",
+ "ended": "2026-12-22T03:08:29.061Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "HTTP",
+   "expected": "200",
+   "actual": "200",
+   "ok": true
+  },
+  {
+   "name": "ROW data-status",
+   "expected": "WARN",
+   "actual": "WARN",
+   "ok": true
+  },
+  {
+   "name": "ROW data-original-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-2/002.png",
+   "hold": 1.8,
+   "caption": "reviewer1 override i2_s21000_t21000_ovr.jpg → WARN · reason \"abcdefghij\" (10 code points)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-2/003.png",
+   "hold": 2,
+   "caption": "POST /api/items/<id>/override → 200 "
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-2/004.png",
+   "hold": 2,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-2/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

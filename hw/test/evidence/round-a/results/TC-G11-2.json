@@ -1,0 +1,90 @@
+{
+ "tc": "TC-G11-2",
+ "title": "CSV rows = report-row",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:29.793Z",
+ "ended": "2026-12-22T02:20:31.686Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "line 2",
+   "expected": "2026-12-22,U1,5,4,1,0,0,0,80.0",
+   "actual": "2026-12-22,U1,5,4,1,0,0,0,80.0",
+   "ok": true
+  },
+  {
+   "name": "line 3",
+   "expected": "2026-12-22,U2,14,8,2,0,3,1,80.0",
+   "actual": "2026-12-22,U2,14,8,2,0,3,1,80.0",
+   "ok": true
+  },
+  {
+   "name": "CSV U1 = RR(U1)",
+   "expected": "[\"5\",\"4\",\"1\",\"0\",\"0\",\"0\",\"80.0\"]",
+   "actual": "[\"5\",\"4\",\"1\",\"0\",\"0\",\"0\",\"80.0\"]",
+   "ok": true
+  },
+  {
+   "name": "CSV U2 = RR(U2)",
+   "expected": "[\"14\",\"8\",\"2\",\"0\",\"3\",\"1\",\"80.0\"]",
+   "actual": "[\"14\",\"8\",\"2\",\"0\",\"3\",\"1\",\"80.0\"]",
+   "ok": true
+  },
+  {
+   "name": "no non-empty line 4+",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G11-2/003.png",
+   "hold": 2,
+   "caption": "reviewer1 /report"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G11-2/004.png",
+   "hold": 2.5,
+   "caption": "report-2026-12-22.csv vs report-row"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G11-2/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

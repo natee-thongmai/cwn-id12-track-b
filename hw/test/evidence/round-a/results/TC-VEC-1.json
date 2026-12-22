@@ -1,0 +1,46 @@
+{
+ "tc": "TC-VEC-1",
+ "title": "node --test hw/app/web/test/",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "FAIL",
+ "started": "2026-12-22T02:16:25.107Z",
+ "ended": "2026-12-22T02:16:26.360Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "exit code",
+   "expected": "0",
+   "actual": "1",
+   "ok": false
+  },
+  {
+   "name": "node summary has \"# fail 0\"",
+   "expected": "true",
+   "actual": "false",
+   "ok": false
+  }
+ ],
+ "notes": [
+  "supplementary: node --test hw/app/web/test/*.test.mjs → exit 0 · # tests 109 · # pass 108 · # fail 0 · # skipped 1"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-VEC-1/001.png",
+   "hold": 5,
+   "caption": "UNIT (as written in TEST-PLAN)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-VEC-1/002.png",
+   "hold": 5,
+   "caption": "supplementary · glob form"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-VEC-1/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

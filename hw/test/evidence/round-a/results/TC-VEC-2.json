@@ -1,0 +1,81 @@
+{
+ "tc": "TC-VEC-2",
+ "title": "python3 -m unittest discover (train · eval · loadgen)",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:31.768Z",
+ "ended": "2026-12-22T02:16:33.977Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "train: exit code",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "train: last line starts with OK",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "train: Ran N ≥ 1",
+   "expected": "≥ 1",
+   "actual": "10",
+   "ok": true
+  },
+  {
+   "name": "eval: exit code",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "eval: last line starts with OK",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "eval: Ran N ≥ 1",
+   "expected": "≥ 1",
+   "actual": "3",
+   "ok": true
+  },
+  {
+   "name": "loadgen: exit code",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "loadgen: last line starts with OK",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "loadgen: Ran N ≥ 1",
+   "expected": "≥ 1",
+   "actual": "3",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-VEC-2/001.png",
+   "hold": 5,
+   "caption": "UNIT python unittest"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-VEC-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

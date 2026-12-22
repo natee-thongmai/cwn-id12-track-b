@@ -1,0 +1,62 @@
+{
+ "tc": "TC-G8-11",
+ "title": "not FINAL (QUEUED) → button disabled · API 400 NOT_FINAL",
+ "level": "E2E + API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:20:17.616Z",
+ "ended": "2026-12-22T02:20:18.450Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "ACC(1) [_q.jpg]",
+   "expected": "201 · accepted=1 · items=1 all QUEUED",
+   "actual": "201 · accepted=1 · items=1 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "override-open of _q has attribute disabled",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "API HTTP 400 NOT_FINAL",
+   "expected": "[400,\"NOT_FINAL\"]",
+   "actual": "[400,\"NOT_FINAL\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-11/002.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results · _q QUEUED (button disabled)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G8-11/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

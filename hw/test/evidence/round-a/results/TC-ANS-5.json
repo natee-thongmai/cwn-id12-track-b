@@ -1,0 +1,320 @@
+{
+ "tc": "TC-ANS-5",
+ "title": "answer of all 24 files = {T, I, S, conf_pct 90}",
+ "level": "API",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:17:07.961Z",
+ "ended": "2026-12-22T02:17:08.682Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "i2_s499999_t499999.jpg item.answer",
+   "expected": "{\"total\":499999,\"n_items\":2,\"sum_items\":499999,\"conf_pct\":90}",
+   "actual": "{\"total\":499999,\"n_items\":2,\"conf_pct\":90,\"sum_items\":499999}",
+   "ok": true
+  },
+  {
+   "name": "i2_s499999_t499999.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=145 · ct=107",
+   "ok": true
+  },
+  {
+   "name": "i2_s500000_t500000.jpg item.answer",
+   "expected": "{\"total\":500000,\"n_items\":2,\"sum_items\":500000,\"conf_pct\":90}",
+   "actual": "{\"total\":500000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":500000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s500000_t500000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=145 · ct=107",
+   "ok": true
+  },
+  {
+   "name": "i2_s500001_t500001.jpg item.answer",
+   "expected": "{\"total\":500001,\"n_items\":2,\"sum_items\":500001,\"conf_pct\":90}",
+   "actual": "{\"total\":500001,\"n_items\":2,\"conf_pct\":90,\"sum_items\":500001}",
+   "ok": true
+  },
+  {
+   "name": "i2_s500001_t500001.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=145 · ct=107",
+   "ok": true
+  },
+  {
+   "name": "i2_s99001_t100000.jpg item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":99001,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":99001}",
+   "ok": true
+  },
+  {
+   "name": "i2_s99001_t100000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i2_s99000_t100000.jpg item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":99000,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":99000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s99000_t100000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i2_s98999_t100000.jpg item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":98999,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":98999}",
+   "ok": true
+  },
+  {
+   "name": "i2_s98999_t100000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i2_s100999_t100000.jpg item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":100999,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":100999}",
+   "ok": true
+  },
+  {
+   "name": "i2_s100999_t100000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i2_s101000_t100000.jpg item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":101000,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":101000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s101000_t100000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i2_s101001_t100000.jpg item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":101001,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":101001}",
+   "ok": true
+  },
+  {
+   "name": "i2_s101001_t100000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t21000.jpg item.answer",
+   "expected": "{\"total\":21000,\"n_items\":0,\"sum_items\":0,\"conf_pct\":90}",
+   "actual": "{\"total\":21000,\"n_items\":0,\"conf_pct\":90,\"sum_items\":0}",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t21000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=32 · ct=24",
+   "ok": true
+  },
+  {
+   "name": "i1_s21000_t21000.jpg item.answer",
+   "expected": "{\"total\":21000,\"n_items\":1,\"sum_items\":21000,\"conf_pct\":90}",
+   "actual": "{\"total\":21000,\"n_items\":1,\"conf_pct\":90,\"sum_items\":21000}",
+   "ok": true
+  },
+  {
+   "name": "i1_s21000_t21000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=86 · ct=63",
+   "ok": true
+  },
+  {
+   "name": "i2_s21000_t21000.jpg item.answer",
+   "expected": "{\"total\":21000,\"n_items\":2,\"sum_items\":21000,\"conf_pct\":90}",
+   "actual": "{\"total\":21000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":21000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s21000_t21000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=142 · ct=104",
+   "ok": true
+  },
+  {
+   "name": "i2_s21000_t0.jpg item.answer",
+   "expected": "{\"total\":null,\"n_items\":2,\"sum_items\":21000,\"conf_pct\":90}",
+   "actual": "{\"total\":null,\"n_items\":2,\"conf_pct\":90,\"sum_items\":21000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s21000_t0.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=138 · ct=97",
+   "ok": true
+  },
+  {
+   "name": "i1_s1_t1.jpg item.answer",
+   "expected": "{\"total\":1,\"n_items\":1,\"sum_items\":1,\"conf_pct\":90}",
+   "actual": "{\"total\":1,\"n_items\":1,\"conf_pct\":90,\"sum_items\":1}",
+   "ok": true
+  },
+  {
+   "name": "i1_s1_t1.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=76 · ct=53",
+   "ok": true
+  },
+  {
+   "name": "i1_s2_t2.jpg item.answer",
+   "expected": "{\"total\":2,\"n_items\":1,\"sum_items\":2,\"conf_pct\":90}",
+   "actual": "{\"total\":2,\"n_items\":1,\"conf_pct\":90,\"sum_items\":2}",
+   "ok": true
+  },
+  {
+   "name": "i1_s2_t2.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=76 · ct=53",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t600000.jpg item.answer",
+   "expected": "{\"total\":600000,\"n_items\":0,\"sum_items\":0,\"conf_pct\":90}",
+   "actual": "{\"total\":600000,\"n_items\":0,\"conf_pct\":90,\"sum_items\":0}",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t600000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=33 · ct=25",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t0.jpg item.answer",
+   "expected": "{\"total\":null,\"n_items\":0,\"sum_items\":0,\"conf_pct\":90}",
+   "actual": "{\"total\":null,\"n_items\":0,\"conf_pct\":90,\"sum_items\":0}",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t0.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=28 · ct=17",
+   "ok": true
+  },
+  {
+   "name": "lunch.jpg item.answer",
+   "expected": "{\"total\":21000,\"n_items\":2,\"sum_items\":21000,\"conf_pct\":90}",
+   "actual": "{\"total\":21000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":21000}",
+   "ok": true
+  },
+  {
+   "name": "lunch.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=142 · ct=104",
+   "ok": true
+  },
+  {
+   "name": "i2_s600000_t600000.jpg item.answer",
+   "expected": "{\"total\":600000,\"n_items\":2,\"sum_items\":600000,\"conf_pct\":90}",
+   "actual": "{\"total\":600000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":600000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s600000_t600000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=145 · ct=107",
+   "ok": true
+  },
+  {
+   "name": "i2_s0_t600000.jpg item.answer",
+   "expected": "{\"total\":600000,\"n_items\":2,\"sum_items\":0,\"conf_pct\":90}",
+   "actual": "{\"total\":600000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":0}",
+   "ok": true
+  },
+  {
+   "name": "i2_s0_t600000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=133 · ct=95",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t500000.jpg item.answer",
+   "expected": "{\"total\":500000,\"n_items\":0,\"sum_items\":0,\"conf_pct\":90}",
+   "actual": "{\"total\":500000,\"n_items\":0,\"conf_pct\":90,\"sum_items\":0}",
+   "ok": true
+  },
+  {
+   "name": "i0_s0_t500000.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=33 · ct=25",
+   "ok": true
+  },
+  {
+   "name": "i2_s500000_t500000_a.jpg item.answer",
+   "expected": "{\"total\":500000,\"n_items\":2,\"sum_items\":500000,\"conf_pct\":90}",
+   "actual": "{\"total\":500000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":500000}",
+   "ok": true
+  },
+  {
+   "name": "i2_s500000_t500000_a.jpg raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=145 · ct=107",
+   "ok": true
+  },
+  {
+   "name": "I2_S99000_T100000.JPG item.answer",
+   "expected": "{\"total\":100000,\"n_items\":2,\"sum_items\":99000,\"conf_pct\":90}",
+   "actual": "{\"total\":100000,\"n_items\":2,\"conf_pct\":90,\"sum_items\":99000}",
+   "ok": true
+  },
+  {
+   "name": "I2_S99000_T100000.JPG raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=143 · ct=105",
+   "ok": true
+  },
+  {
+   "name": "i1_s21000_t21000.png item.answer",
+   "expected": "{\"total\":21000,\"n_items\":1,\"sum_items\":21000,\"conf_pct\":90}",
+   "actual": "{\"total\":21000,\"n_items\":1,\"conf_pct\":90,\"sum_items\":21000}",
+   "ok": true
+  },
+  {
+   "name": "i1_s21000_t21000.png raw.text non-empty · completion_tokens 1–511",
+   "expected": "text>0 · 1..511",
+   "actual": "text=86 · ct=63",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/RU-R-setup/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 201 accepted=24"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-ANS-5/002.png",
+   "hold": 4,
+   "caption": "GET /api/items/<id> × 24 (reviewer1)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-ANS-5/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

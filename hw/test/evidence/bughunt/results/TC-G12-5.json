@@ -1,0 +1,67 @@
+{
+ "tc": "TC-G12-5",
+ "title": "admin1: override · /results · /report · GET /api/items → 403",
+ "level": "E2E + API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:45.311Z",
+ "ended": "2026-12-22T03:09:46.264Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "POST override → 403 FORBIDDEN",
+   "expected": "[403,\"FORBIDDEN\"]",
+   "actual": "[403,\"FORBIDDEN\"]",
+   "ok": true
+  },
+  {
+   "name": "admin1 /results → 403 page",
+   "expected": "403 + forbidden-message",
+   "actual": "403 + forbidden-message",
+   "ok": true
+  },
+  {
+   "name": "admin1 /report → 403 page",
+   "expected": "403 + forbidden-message",
+   "actual": "403 + forbidden-message",
+   "ok": true
+  },
+  {
+   "name": "GET /api/items → 403 FORBIDDEN",
+   "expected": "[403,\"FORBIDDEN\"]",
+   "actual": "[403,\"FORBIDDEN\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-5/001.png",
+   "hold": 1.8,
+   "caption": "admin1 opens /results → 403"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-5/002.png",
+   "hold": 1.8,
+   "caption": "admin1 opens /report → 403"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-5/003.png",
+   "hold": 2.5,
+   "caption": "admin1 API"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-5/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

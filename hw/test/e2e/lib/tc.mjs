@@ -4,6 +4,8 @@ import { test, expect } from '@playwright/test';
 import { Rec, api } from './rr.mjs';
 export { test, expect };
 export function tc(id, title, level, fn) {
+  // round B (TEST-PLAN §2.2): RR_ONLY_WEB=1 keeps only TCs whose level has E2E or API (no UNIT · SCR · SYS · GPU · TC-BUG-1 itself)
+  if (process.env.RR_ONLY_WEB === '1' && (!/E2E|API/.test(level) || id === 'TC-BUG-1')) return;
   test(`${id} ${title}`, async ({ page, browser }) => {
     const rec = new Rec(id, title, level);
     try { await fn({ page, browser, rec }); }

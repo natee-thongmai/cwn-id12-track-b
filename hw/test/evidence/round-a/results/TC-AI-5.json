@@ -1,0 +1,47 @@
+{
+ "tc": "TC-AI-5",
+ "title": "summary.json recomputed from loadgen_raw.jsonl (round G)",
+ "level": "GPU",
+ "round": "round-a",
+ "run_id": "round-a-judges",
+ "mode": "RU",
+ "verdict": "FAIL",
+ "started": "2026-12-22T02:59:16.815Z",
+ "ended": "2026-12-22T02:59:17.292Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "input file hw/results/serving/loadgen_raw.jsonl",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  },
+  {
+   "name": "input file hw/results/serving/failover_timeline.json",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  },
+  {
+   "name": "input file hw/results/serving/summary.json",
+   "expected": "exists",
+   "actual": "missing",
+   "ok": false
+  }
+ ],
+ "notes": [
+  "ยังไม่รัน (รอระยะ C): the rented-GPU phases M/C/E have not run yet (no GPU in this build stage) · TEST-PLAN §2.2 counts this as not passed"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-5/001.png",
+   "hold": 5,
+   "caption": "TC-AI-5 · round G inputs"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-5/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

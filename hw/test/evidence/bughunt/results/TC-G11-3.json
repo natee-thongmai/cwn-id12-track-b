@@ -1,0 +1,61 @@
+{
+ "tc": "TC-G11-3",
+ "title": "CSV of D after TC-G9-4 → U1 5,3,2 · 60.0",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:01.547Z",
+ "ended": "2026-12-22T03:09:02.033Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(14) [batch 1]",
+   "expected": "201 · accepted=14 · items=14 all QUEUED",
+   "actual": "201 · accepted=14 · items=14 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "ACC(5) [batch 2]",
+   "expected": "201 · accepted=5 · items=5 all QUEUED",
+   "actual": "201 · accepted=5 · items=5 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT every batch",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "U1 line",
+   "expected": "2026-12-22,U1,5,3,2,0,0,0,60.0",
+   "actual": "2026-12-22,U1,5,3,2,0,0,0,60.0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff2 /submit · 14 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-REP-A-setup/002.png",
+   "hold": 1.2,
+   "caption": "staff1 /submit · 5 files → 201 (batch 1/1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G11-3/003.png",
+   "hold": 2.5,
+   "caption": "GET /api/report.csv?date=2026-12-22 → 200"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G11-3/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

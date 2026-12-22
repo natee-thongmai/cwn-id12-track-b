@@ -1,0 +1,66 @@
+{
+ "tc": "TC-RES-1",
+ "title": "310 rows on one page · newest first · no paging",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:21:45.031Z",
+ "ended": "2026-12-22T02:22:13.019Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "11 batches 201 + WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "result-row count",
+   "expected": "310",
+   "actual": "310",
+   "ok": true
+  },
+  {
+   "name": "buttons/links with ถัดไป or next",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "DOM order = r310 … r001",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-1/001.png",
+   "hold": 1.2,
+   "caption": "staff1 batch 1/11 (30) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-1/002.png",
+   "hold": 1.2,
+   "caption": "staff1 batch 11/11 (10) → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-1/003.png",
+   "hold": 1.8,
+   "caption": "reviewer1 /results top (r310)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-1/004.png",
+   "hold": 1.8,
+   "caption": "reviewer1 /results bottom (r001)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-1/005.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

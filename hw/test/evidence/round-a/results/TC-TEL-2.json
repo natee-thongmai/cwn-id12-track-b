@@ -1,0 +1,67 @@
+{
+ "tc": "TC-TEL-2",
+ "title": "telemetry: 8002 down while stopped · up after start",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:23:49.883Z",
+ "ended": "2026-12-22T02:24:31.203Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "while stopped: 8002 down · 8001 up",
+   "expected": "{\"127.0.0.1:8001\":\"up\",\"127.0.0.1:8002\":\"down\"}",
+   "actual": "{\"127.0.0.1:8001\":\"up\",\"127.0.0.1:8002\":\"down\"}",
+   "ok": true
+  },
+  {
+   "name": "docker compose start mock-ai-1 exit",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "ACC(10)",
+   "expected": "201 · accepted=10 · items=10 all QUEUED",
+   "actual": "201 · accepted=10 · items=10 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "8002 up ≤ 60 s after WAIT",
+   "expected": "up",
+   "actual": "up",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TEL-2/001.png",
+   "hold": 2.5,
+   "caption": "admin1 /telemetry · mock-ai-1 stopped"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TEL-2/002.png",
+   "hold": 1.5,
+   "caption": "SYS"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TEL-2/003.png",
+   "hold": 2.5,
+   "caption": "admin1 /telemetry · mock-ai-1 started again"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-TEL-2/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

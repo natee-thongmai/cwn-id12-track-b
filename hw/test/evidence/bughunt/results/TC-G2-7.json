@@ -1,0 +1,80 @@
+{
+ "tc": "TC-G2-7",
+ "title": "one PDF in the batch → whole batch 400 G2_TYPE",
+ "level": "E2E",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:03:49.734Z",
+ "ended": "2026-12-22T03:03:56.039Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-UI(e) submit-error count 1 and visible",
+   "expected": "1 visible",
+   "actual": "1 visible",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(f) Thai text",
+   "expected": "Thai text",
+   "actual": "รับเฉพาะไฟล์ JPG หรือ PNG",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(g) submit-ok not visible",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) error",
+   "expected": "G2_TYPE",
+   "actual": "G2_TYPE",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) Thai message",
+   "expected": "Thai text",
+   "actual": "รับเฉพาะไฟล์ JPG หรือ PNG",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) items before = after 5 s",
+   "expected": "33",
+   "actual": "33",
+   "ok": true
+  },
+  {
+   "name": "rows with _m1 or _m2",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-7/001.png",
+   "hold": 3,
+   "caption": "staff1 /submit → 400 G2_TYPE"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-7/002.png",
+   "hold": 2,
+   "caption": "reviewer1 /results · rows with _m1 or _m2"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-7/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

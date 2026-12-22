@@ -1,0 +1,63 @@
+{
+ "tc": "TC-SYS-1",
+ "title": "clean clone · cp .env.example .env · up --build · health 200 ≤ 600 s",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:42.175Z",
+ "ended": "2026-12-22T02:16:42.558Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "exit code",
+   "expected": "exit=0",
+   "actual": "exit=0",
+   "ok": true
+  },
+  {
+   "name": "last line",
+   "expected": "SYS1 PASS",
+   "actual": "SYS1 PASS",
+   "ok": true
+  },
+  {
+   "name": "line before last ~ SYS1 project=… up_rc=0 … code=200 json_ok=1 dirty=0 foreign_lost=0",
+   "expected": "match",
+   "actual": "SYS1 project=rr-sys1-ac59322e up_rc=0 up_s=11 total_s=13 code=200 json_ok=1 dirty=0 foreign_lost=0",
+   "ok": true
+  },
+  {
+   "name": "project = /tmp/rr-clean.project",
+   "expected": "rr-sys1-ac59322e",
+   "actual": "rr-sys1-ac59322e",
+   "ok": true
+  },
+  {
+   "name": "total_s ≤ 600",
+   "expected": "≤ 600",
+   "actual": "13",
+   "ok": true
+  },
+  {
+   "name": "no \"SYS1 FAIL\" line",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SYS-1/001.png",
+   "hold": 7,
+   "caption": "SYS bash hw/test/e2e/sys1-time.sh <repo> | tee /tmp/sys1.txt"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-SYS-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

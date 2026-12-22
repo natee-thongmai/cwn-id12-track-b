@@ -1,0 +1,135 @@
+{
+ "charter": "CH-06",
+ "at": "2026-12-22T03:19:23.862Z",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:18:39Z",
+  "instance": null
+ },
+ "data": {
+  "build": {
+   "tag": "hw-12b-xxxxxx",
+   "mode": "mock",
+   "commit": "34d24dc",
+   "utc": "2026-12-22T03:18:39Z",
+   "instance": null
+  },
+  "stop0": {
+   "statuses": [
+    "OK"
+   ],
+   "telemetry": {
+    "pending": 0,
+    "dispatcher": {
+     "paused": false,
+     "urgent_streak": 0,
+     "last_seq": 10
+    },
+    "upstreams": [
+     {
+      "upstream": "127.0.0.1:8001",
+      "state": "down",
+      "count": 0,
+      "last_ok_at": null,
+      "last_status": 200
+     },
+     {
+      "upstream": "127.0.0.1:8002",
+      "state": "up",
+      "count": 10,
+      "last_ok_at": "2026-12-22T03:18:51.623Z",
+      "last_status": 200
+     }
+    ]
+   }
+  },
+  "after_start0": {
+   "pending": 0,
+   "dispatcher": {
+    "paused": false,
+    "urgent_streak": 0,
+    "last_seq": 16
+   },
+   "upstreams": [
+    {
+     "upstream": "127.0.0.1:8001",
+     "state": "down",
+     "count": 0,
+     "last_ok_at": null,
+     "last_status": 200
+    },
+    {
+     "upstream": "127.0.0.1:8002",
+     "state": "up",
+     "count": 16,
+     "last_ok_at": "2026-12-22T03:18:56.614Z",
+     "last_status": 200
+    }
+   ]
+  },
+  "quick_stop_start1": {
+   "pending": 0,
+   "dispatcher": {
+    "paused": false,
+    "urgent_streak": 0,
+    "last_seq": 22
+   },
+   "upstreams": [
+    {
+     "upstream": "127.0.0.1:8001",
+     "state": "down",
+     "count": 0,
+     "last_ok_at": null,
+     "last_status": 200
+    },
+    {
+     "upstream": "127.0.0.1:8002",
+     "state": "down",
+     "count": 16,
+     "last_ok_at": "2026-12-22T03:18:56.614Z",
+     "last_status": 502
+    }
+   ]
+  },
+  "restart_nginx_exit": 0,
+  "restart_nginx": {
+   "ms": 4914,
+   "statuses": {
+    "ERROR": 30
+   },
+   "max_attempts": 3,
+   "multi_upstream": 1
+  },
+  "count_vs_log": {
+   "sum_data_count": 16,
+   "log_200_lines_since_reset": 16,
+   "log_lines": 118,
+   "upstream_rows": [
+    "127.0.0.1:8001",
+    "127.0.0.1:8002"
+   ]
+  },
+  "err_log_tail": [
+   "2026/12/22 03:19:15 [error] 35#35: *2 no live upstreams while connecting to upstream, client: <ip>, server: , request: \"POST /v1/chat/completions HTTP/1.1\", upstream: \"http://hw_ai/v1/chat/completions\", host: \"nginx:8080\"",
+   "2026/12/22 03:19:15 [error] 35#35: *2 no live upstreams while connecting to upstream, client: <ip>, server: , request: \"POST /v1/chat/completions HTTP/1.1\", upstream: \"http://hw_ai/v1/chat/completions\", host: \"nginx:8080\"",
+   "2026/12/22 03:19:15 [error] 35#35: *2 no live upstreams while connecting to upstream, client: <ip>, server: , request: \"POST /v1/chat/completions HTTP/1.1\", upstream: \"http://hw_ai/v1/chat/completions\", host: \"nginx:8080\"",
+   "2026/12/22 03:19:16 [error] 35#35: *2 no live upstreams while connecting to upstream, client: <ip>, server: , request: \"POST /v1/chat/completions HTTP/1.1\", upstream: \"http://hw_ai/v1/chat/completions\", host: \"nginx:8080\"",
+   "2026/12/22 03:19:16 [error] 35#35: *2 no live upstreams while connecting to upstream, client: <ip>, server: , request: \"POST /v1/chat/completions HTTP/1.1\", upstream: \"http://hw_ai/v1/chat/completions\", host: \"nginx:8080\"",
+   ""
+  ],
+  "stamp_America/New_York": {
+   "stamp": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T03:19:18Z",
+   "local_utc": "2026-12-22T03:19:20.246Z"
+  },
+  "stamp_Asia/Tokyo": {
+   "stamp": "hw-12b-xxxxxx · mock · 34d24dc · 2026-12-22T03:19:20Z",
+   "local_utc": "2026-12-22T03:19:22.042Z"
+  },
+  "p403": 403
+ },
+ "notes": [
+  "retry POST /api/batches after EPIPE"
+ ]
+}

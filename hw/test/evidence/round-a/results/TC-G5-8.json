@@ -1,0 +1,51 @@
+{
+ "tc": "TC-G5-8",
+ "title": "g5AfterAttempt · callModel timeout · limits",
+ "level": "UNIT",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:37.107Z",
+ "ended": "2026-12-22T02:16:37.731Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "g5AfterAttempt (1,f) (2,f) (3,f) (3,t)",
+   "expected": "[\"RETRY\",\"RETRY\",\"ERROR\",\"SUCCESS\"]",
+   "actual": "[\"RETRY\",\"RETRY\",\"ERROR\",\"SUCCESS\"]",
+   "ok": true
+  },
+  {
+   "name": "callModel(hanging fetch, timeout 50) → error timeout ≤ 1000 ms",
+   "expected": "[false,\"timeout\",true]",
+   "actual": "[false,\"timeout\",true]",
+   "ok": true
+  },
+  {
+   "name": "LIMITS.ATTEMPT_TIMEOUT_MS · MAX_ATTEMPTS",
+   "expected": "[60000,3]",
+   "actual": "[60000,3]",
+   "ok": true
+  },
+  {
+   "name": ".env.example AI_TIMEOUT_MS=",
+   "expected": "[\"AI_TIMEOUT_MS=60000\"]",
+   "actual": "[\"AI_TIMEOUT_MS=60000\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G5-8/001.png",
+   "hold": 5,
+   "caption": "UNIT rules.mjs + dispatcher.mjs"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G5-8/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

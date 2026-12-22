@@ -1,0 +1,80 @@
+{
+ "tc": "TC-G3-3",
+ "title": "urgent 6 → 400 G3_URGENT_LIMIT",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:18:21.869Z",
+ "ended": "2026-12-22T02:18:28.205Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "REJ-UI(e) submit-error count 1 and visible",
+   "expected": "1 visible",
+   "actual": "1 visible",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(f) Thai text",
+   "expected": "Thai text",
+   "actual": "ชุดด่วนส่งได้ไม่เกิน 5 ภาพ",
+   "ok": true
+  },
+  {
+   "name": "REJ-UI(g) submit-ok not visible",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(a) HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(b) error",
+   "expected": "G3_URGENT_LIMIT",
+   "actual": "G3_URGENT_LIMIT",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(c) Thai message",
+   "expected": "Thai text",
+   "actual": "ชุดด่วนส่งได้ไม่เกิน 5 ภาพ",
+   "ok": true
+  },
+  {
+   "name": "REJ-API(d) items before = after 5 s",
+   "expected": "45",
+   "actual": "45",
+   "ok": true
+  },
+  {
+   "name": "rows with _u6_",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-3/001.png",
+   "hold": 3,
+   "caption": "staff1 /submit → 400 G3_URGENT_LIMIT"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-3/002.png",
+   "hold": 2,
+   "caption": "reviewer1 /results · rows with _u6_"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G3-3/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

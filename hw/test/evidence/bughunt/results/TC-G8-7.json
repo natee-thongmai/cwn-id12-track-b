@@ -1,0 +1,56 @@
+{
+ "tc": "TC-G8-7",
+ "title": "reasons \"ok\" and \"แก้แล้ว\" → 400",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:08:34.821Z",
+ "ended": "2026-12-22T03:08:35.328Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "\"ok\" → HTTP 400 G8_REASON_SHORT",
+   "expected": "[400,\"G8_REASON_SHORT\"]",
+   "actual": "[400,\"G8_REASON_SHORT\"]",
+   "ok": true
+  },
+  {
+   "name": "\"แก้แล้ว\" → HTTP 400 G8_REASON_SHORT",
+   "expected": "[400,\"G8_REASON_SHORT\"]",
+   "actual": "[400,\"G8_REASON_SHORT\"]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-7/002.png",
+   "hold": 2.5,
+   "caption": "POST /api/items/<id>/override (reviewer1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-7/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

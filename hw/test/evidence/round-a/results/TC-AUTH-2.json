@@ -1,0 +1,39 @@
+{
+ "tc": "TC-AUTH-2",
+ "title": "NGINX wrong key → 401 · mock key → not 401",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:30.166Z",
+ "ended": "2026-12-22T02:22:31.373Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "wrong-key stdout",
+   "expected": "401",
+   "actual": "401",
+   "ok": true
+  },
+  {
+   "name": ".env.example key stdout ≠ 401",
+   "expected": "not 401",
+   "actual": "404",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AUTH-2/001.png",
+   "hold": 2.5,
+   "caption": "SYS docker compose exec web → nginx:8080"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AUTH-2/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "tc": "TC-G1-4",
+ "title": "normal batch of 1 → ACC(1) · OK",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:17:30.069Z",
+ "ended": "2026-12-22T02:17:31.828Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(1)",
+   "expected": "201 · accepted=1 · items=1 all QUEUED",
+   "actual": "201 · accepted=1 · items=1 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT (all FINAL ≤ 60 s from 201)",
+   "expected": "all FINAL",
+   "actual": "0.5 s",
+   "ok": true
+  },
+  {
+   "name": "ROW of every file",
+   "expected": "1 rows",
+   "actual": "1 rows",
+   "ok": true
+  },
+  {
+   "name": "STD(i2_s21000_t21000_b1.jpg, OK)",
+   "expected": "status=original=OK attempts=1 urgent=false unit=U1 seq/upstream/rid ok",
+   "actual": "all match (seq 31 · 127.0.0.1:8001)",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-4/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /submit · 1 file(s)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-4/002.png",
+   "hold": 1.5,
+   "caption": "POST /api/batches → 201"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-4/003.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-G1-4/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

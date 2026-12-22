@@ -1,0 +1,56 @@
+{
+ "tc": "TC-G12-4",
+ "title": "admin1 cannot submit (page 403 · API 403)",
+ "level": "E2E + API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:09:43.417Z",
+ "ended": "2026-12-22T03:09:45.187Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "setup: staff1 u1only 201 · staff2 u2only 201 · WAIT",
+   "expected": "[201,201,true]",
+   "actual": "[201,201,true]",
+   "ok": true
+  },
+  {
+   "name": "admin1 /submit → 403 page",
+   "expected": "403 + forbidden-message",
+   "actual": "403 + forbidden-message",
+   "ok": true
+  },
+  {
+   "name": "POST /api/batches (admin1) HTTP",
+   "expected": "403",
+   "actual": "403",
+   "ok": true
+  },
+  {
+   "name": "item count (reviewer1) unchanged",
+   "expected": "2",
+   "actual": "2",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-4/001.png",
+   "hold": 1.8,
+   "caption": "admin1 opens /submit → 403"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-4/002.png",
+   "hold": 2.5,
+   "caption": "admin1 POST /api/batches"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G12-4/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

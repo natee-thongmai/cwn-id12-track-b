@@ -1,0 +1,39 @@
+{
+ "tc": "TC-AI-3",
+ "title": "train unit tests · no CORD-v2 test split in code",
+ "level": "SCR",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:16:41.442Z",
+ "ended": "2026-12-22T02:16:42.019Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "(a) exit code",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "(b) AI3-GREP no output · exit 1",
+   "expected": "[\"\",1]",
+   "actual": "[\"\",1]",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-3/001.png",
+   "hold": 5,
+   "caption": "SCR"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-AI-3/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "tc": "TC-G8-6",
+ "title": "reason \"  abcdefghi  \" (9 after trim) → 400",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:08:34.150Z",
+ "ended": "2026-12-22T03:08:34.667Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(2) [setup]",
+   "expected": "201 · accepted=2 · items=2 all QUEUED",
+   "actual": "201 · accepted=2 · items=2 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "setup WAIT",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "HTTP",
+   "expected": "400",
+   "actual": "400",
+   "ok": true
+  },
+  {
+   "name": "JSON error",
+   "expected": "G8_REASON_SHORT",
+   "actual": "G8_REASON_SHORT",
+   "ok": true
+  },
+  {
+   "name": "item.status",
+   "expected": "ALERT",
+   "actual": "ALERT",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/RU-G8-setup/001.png",
+   "hold": 1.2,
+   "caption": "staff1 sent _ovr + poison_ovr → 201"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-6/002.png",
+   "hold": 2.5,
+   "caption": "POST /api/items/<id>/override (reviewer1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G8-6/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

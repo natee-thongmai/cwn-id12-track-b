@@ -97,7 +97,12 @@ def replace_dir_atomic(src_tmp: Path, dst: Path) -> None:
     """Move a fully written directory into place; a crash leaves either the old or the new copy."""
     dst = Path(dst)
     old = dst.with_name(dst.name + ".old")
-    shutil.rmtree(old, ignore_errors=True)
+    # A previous interruption can leave only .old. Restore it before touching it:
+    # deleting it first would destroy the last checkpoint if interrupted again.
+    if not dst.exists() and old.exists():
+        os.replace(old, dst)
+    elif dst.exists() and old.exists():
+        shutil.rmtree(old)
     if dst.exists():
         os.replace(dst, old)
     os.replace(src_tmp, dst)

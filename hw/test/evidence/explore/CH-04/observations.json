@@ -1,0 +1,268 @@
+{
+ "charter": "CH-04",
+ "at": "2026-12-22T03:18:32.954Z",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:18:27Z",
+  "instance": null
+ },
+ "data": {
+  "build": {
+   "tag": "hw-12b-xxxxxx",
+   "mode": "mock",
+   "commit": "34d24dc",
+   "utc": "2026-12-22T03:18:27Z",
+   "instance": null
+  },
+  "emoji_9plus1": {
+   "status": 200,
+   "json": {
+    "item": {
+     "id": 2950,
+     "item": "i2_s21000_t21000_ov_a.jpg",
+     "unit": "U1",
+     "urgent": false,
+     "status": "WARN",
+     "original_status": "OK",
+     "seq": 1,
+     "attempts": 1,
+     "upstream": "127.0.0.1:8002",
+     "request_id": "efbf317c36e0b62505e9467c94696dc0",
+     "received_at": "2026-12-22T03:18:27.751Z",
+     "finished_at": "2026-12-22T03:18:28.094Z",
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "override": {
+      "old_status": "OK",
+      "new_status": "WARN",
+      "reason": "abcdefghi😀",
+      "by": "reviewer1",
+      "at": "2026-12-22T03:18:29.014556+00:00"
+     }
+    }
+   },
+   "location": null,
+   "retry": null
+  },
+  "emoji_8plus1": {
+   "status": 400,
+   "json": {
+    "error": "G8_REASON_SHORT",
+    "message": "เหตุผลต้องยาวอย่างน้อย 10 ตัวอักษร"
+   },
+   "location": null,
+   "retry": null
+  },
+  "newline": {
+   "status": 200,
+   "json": {
+    "item": {
+     "id": 2950,
+     "item": "i2_s21000_t21000_ov_a.jpg",
+     "unit": "U1",
+     "urgent": false,
+     "status": "OK",
+     "original_status": "OK",
+     "seq": 1,
+     "attempts": 1,
+     "upstream": "127.0.0.1:8002",
+     "request_id": "efbf317c36e0b62505e9467c94696dc0",
+     "received_at": "2026-12-22T03:18:27.751Z",
+     "finished_at": "2026-12-22T03:18:28.094Z",
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "override": {
+      "old_status": "WARN",
+      "new_status": "OK",
+      "reason": "abcd\nefghi",
+      "by": "reviewer1",
+      "at": "2026-12-22T03:18:29.03091+00:00"
+     }
+    }
+   },
+   "location": null,
+   "retry": null
+  },
+  "report_before_error_fix": {
+   "unit": "U1",
+   "total": 3,
+   "ok": 2,
+   "warn": 0,
+   "alert": 0,
+   "invalid": 0,
+   "error": 1,
+   "ok_rate": "100.0",
+   "alert_flag": "none"
+  },
+  "error_to_ok": {
+   "status": 200,
+   "json": {
+    "item": {
+     "id": 2951,
+     "item": "poison_ov_i2_s21000_t21000.jpg",
+     "unit": "U1",
+     "urgent": false,
+     "status": "OK",
+     "original_status": "ERROR",
+     "seq": 2,
+     "attempts": 3,
+     "upstream": "127.0.0.1:8001",
+     "request_id": "58034166e37904f96edd89b804027272",
+     "received_at": "2026-12-22T03:18:27.751Z",
+     "finished_at": "2026-12-22T03:18:28.938Z",
+     "answer": null,
+     "error": "http_500",
+     "override": {
+      "old_status": "ERROR",
+      "new_status": "OK",
+      "reason": "abcdefghij",
+      "by": "reviewer1",
+      "at": "2026-12-22T03:18:29.052427+00:00"
+     }
+    }
+   },
+   "location": null,
+   "retry": null
+  },
+  "report_after_error_fix": {
+   "unit": "U1",
+   "total": 3,
+   "ok": 3,
+   "warn": 0,
+   "alert": 0,
+   "invalid": 0,
+   "error": 0,
+   "ok_rate": "100.0",
+   "alert_flag": "none"
+  },
+  "same_status": {
+   "status": 200,
+   "json": {
+    "item": {
+     "id": 2952,
+     "item": "i2_s21000_t21000_ov_b.jpg",
+     "unit": "U1",
+     "urgent": false,
+     "status": "OK",
+     "original_status": "OK",
+     "seq": 3,
+     "attempts": 1,
+     "upstream": "127.0.0.1:8001",
+     "request_id": "20ad32216e10ecb53e643a3a6eaa0822",
+     "received_at": "2026-12-22T03:18:27.751Z",
+     "finished_at": "2026-12-22T03:18:28.115Z",
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "override": {
+      "old_status": "OK",
+      "new_status": "OK",
+      "reason": "abcdefghij",
+      "by": "reviewer1",
+      "at": "2026-12-22T03:18:29.107403+00:00"
+     }
+    }
+   },
+   "location": null,
+   "retry": null
+  },
+  "after_4_overrides": {
+   "original": "OK",
+   "status": "OK",
+   "n_overrides": 4
+  },
+  "report_date_2026-13-40": {
+   "status": 400,
+   "json": {
+    "error": "BAD_DATE",
+    "message": "BAD_DATE"
+   },
+   "location": null,
+   "retry": null
+  },
+  "report_date_abc": {
+   "status": 400,
+   "json": {
+    "error": "BAD_DATE",
+    "message": "BAD_DATE"
+   },
+   "location": null,
+   "retry": null
+  },
+  "report_date_empty": {
+   "status": 400,
+   "json": {
+    "error": "BAD_DATE",
+    "message": "BAD_DATE"
+   },
+   "location": null,
+   "retry": null
+  },
+  "report_date_2026-02-30": {
+   "status": 400,
+   "json": {
+    "error": "BAD_DATE",
+    "message": "BAD_DATE"
+   },
+   "location": null,
+   "retry": null
+  },
+  "report_date_2099-01-01": {
+   "status": 200,
+   "json": {
+    "date": "2099-01-01",
+    "threshold": "80.0",
+    "rows": [
+     {
+      "unit": "U1",
+      "total": 0,
+      "ok": 0,
+      "warn": 0,
+      "alert": 0,
+      "invalid": 0,
+      "error": 0,
+      "ok_rate": "NA",
+      "alert_flag": "none"
+     },
+     {
+      "unit": "U2",
+      "total": 0,
+      "ok": 0,
+      "warn": 0,
+      "alert": 0,
+      "invalid": 0,
+      "error": 0,
+      "ok_rate": "NA",
+      "alert_flag": "none"
+     }
+    ]
+   },
+   "location": null,
+   "retry": null
+  },
+  "csv": {
+   "content_type": "text/csv; charset=utf-8",
+   "bom": false,
+   "crlf": false,
+   "text": "date,unit,total,ok,warn,alert,invalid,error,ok_rate\n2026-12-22,U1,3,3,0,0,0,0,100.0\n2026-12-22,U2,0,0,0,0,0,0,NA\n"
+  },
+  "future_ui": 200
+ },
+ "notes": []
+}

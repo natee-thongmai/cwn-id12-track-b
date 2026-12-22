@@ -1,0 +1,41 @@
+{
+ "tc": "TC-NGX-1",
+ "title": "every access-log line matches NGX-RE · ≥ 30 lines",
+ "level": "SYS",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:36.584Z",
+ "ended": "2026-12-22T02:22:37.073Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "grep -cvE NGX-RE prints",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "script exit (wc -l ≥ 30)",
+   "expected": "exit=0",
+   "actual": "exit=0",
+   "ok": true
+  }
+ ],
+ "notes": [
+  "log lines: 1004"
+ ],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-NGX-1/001.png",
+   "hold": 2.5,
+   "caption": "SYS NGX-RE (cwd /tmp/rr-clean)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-NGX-1/002.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

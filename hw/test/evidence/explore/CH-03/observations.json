@@ -1,0 +1,185 @@
+{
+ "charter": "CH-03",
+ "at": "2026-12-22T03:18:27.498Z",
+ "build": {
+  "tag": "hw-12b-xxxxxx",
+  "mode": "mock",
+  "commit": "34d24dc",
+  "utc": "2026-12-22T03:17:38Z",
+  "instance": null
+ },
+ "data": {
+  "build": {
+   "tag": "hw-12b-xxxxxx",
+   "mode": "mock",
+   "commit": "34d24dc",
+   "utc": "2026-12-22T03:17:38Z",
+   "instance": null
+  },
+  "flip": {
+   "final": true,
+   "seq_contiguous": true,
+   "max_attempts": 2,
+   "statuses": [
+    "OK"
+   ]
+  },
+  "reset_mid": {
+   "items_after": [
+    {
+     "item": "i2_s21000_t21000_after_reset.jpg",
+     "status": "OK",
+     "attempts": 1,
+     "urgent": false,
+     "answer": {
+      "total": 21000,
+      "n_items": 2,
+      "conf_pct": 90,
+      "sum_items": 21000
+     },
+     "error": null,
+     "upstream": "127.0.0.1:8001"
+    }
+   ],
+   "seq": [
+    1
+   ]
+  },
+  "both_stopped": {
+   "ms": 1360,
+   "items": [
+    {
+     "item": "i2_s21000_t21000_dead3.jpg",
+     "status": "ERROR",
+     "attempts": 3,
+     "urgent": false,
+     "answer": null,
+     "error": "http_502",
+     "upstream": "hw_ai"
+    },
+    {
+     "item": "i2_s21000_t21000_dead2.jpg",
+     "status": "ERROR",
+     "attempts": 3,
+     "urgent": false,
+     "answer": null,
+     "error": "http_502",
+     "upstream": "hw_ai"
+    },
+    {
+     "item": "i2_s21000_t21000_dead1.jpg",
+     "status": "ERROR",
+     "attempts": 3,
+     "urgent": false,
+     "answer": null,
+     "error": "http_502",
+     "upstream": "hw_ai"
+    }
+   ]
+  },
+  "stop_mid": {
+   "ms": 13,
+   "statuses": {
+    "OK": 30
+   },
+   "max_attempts": 1
+  },
+  "telemetry_during": {
+   "pending": 0,
+   "dispatcher": {
+    "paused": false,
+    "urgent_streak": 0,
+    "last_seq": 34
+   },
+   "upstreams": [
+    {
+     "upstream": "127.0.0.1:8001",
+     "state": "up",
+     "count": 16,
+     "last_ok_at": "2026-12-22T03:18:01.768Z",
+     "last_status": 200
+    },
+    {
+     "upstream": "127.0.0.1:8002",
+     "state": "up",
+     "count": 15,
+     "last_ok_at": "2026-12-22T03:18:01.782Z",
+     "last_status": 200
+    }
+   ]
+  },
+  "urgent_mix": [
+   {
+    "item": "POISON_x.jpg",
+    "status": "ERROR",
+    "attempts": 3,
+    "urgent": true,
+    "answer": null,
+    "error": "http_500",
+    "upstream": "127.0.0.1:8002"
+   },
+   {
+    "item": "poison_fail2_i2_s21000_t21000.jpg",
+    "status": "ERROR",
+    "attempts": 3,
+    "urgent": true,
+    "answer": null,
+    "error": "http_500",
+    "upstream": "127.0.0.1:8002"
+   },
+   {
+    "item": "i2_s21000_t21000_u_ok.jpg",
+    "status": "OK",
+    "attempts": 1,
+    "urgent": true,
+    "answer": {
+     "total": 21000,
+     "n_items": 2,
+     "conf_pct": 90,
+     "sum_items": 21000
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8001"
+   },
+   {
+    "item": "poison_u_i2_s21000_t21000.jpg",
+    "status": "ERROR",
+    "attempts": 3,
+    "urgent": true,
+    "answer": null,
+    "error": "http_500",
+    "upstream": "127.0.0.1:8001"
+   },
+   {
+    "item": "i2_s21000_t21000_fail2_u.jpg",
+    "status": "OK",
+    "attempts": 3,
+    "urgent": true,
+    "answer": {
+     "total": 21000,
+     "n_items": 2,
+     "conf_pct": 90,
+     "sum_items": 21000
+    },
+    "error": null,
+    "upstream": "127.0.0.1:8001"
+   }
+  ],
+  "restart_web_exit": 0,
+  "restart_poison": [
+   {
+    "item": "poison_rs_i2_s21000_t21000.jpg",
+    "status": "ERROR",
+    "attempts": 3,
+    "urgent": false,
+    "answer": null,
+    "error": "http_500",
+    "upstream": "127.0.0.1:8001"
+   }
+  ],
+  "pending_end": 0
+ },
+ "notes": [
+  "retry POST /api/batches after EPIPE"
+ ]
+}

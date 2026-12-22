@@ -1,0 +1,62 @@
+{
+ "tc": "TC-G2-8",
+ "title": "upper-case extensions → ACC(3) · OK",
+ "level": "API",
+ "round": "bughunt",
+ "run_id": "bughunt-030141",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T03:03:56.184Z",
+ "ended": "2026-12-22T03:03:57.787Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "ACC(3)",
+   "expected": "201 · accepted=3 · items=3 all QUEUED",
+   "actual": "201 · accepted=3 · items=3 all QUEUED",
+   "ok": true
+  },
+  {
+   "name": "WAIT",
+   "expected": "all FINAL",
+   "actual": "all FINAL",
+   "ok": true
+  },
+  {
+   "name": "ROW(i2_s21000_t21000_up.JPEG) data-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "ROW(i2_s21000_t21000_up.PNG) data-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "ROW(i2_s21000_t21000_up.JPG) data-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-8/001.png",
+   "hold": 3,
+   "caption": "POST /api/batches (staff1)"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-8/002.png",
+   "hold": 2.5,
+   "caption": "reviewer1 /results"
+  },
+  {
+   "file": "hw/test/evidence/bughunt/frames/TC-G2-8/003.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}

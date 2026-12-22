@@ -1,0 +1,61 @@
+{
+ "tc": "TC-RES-3",
+ "title": "new row appears on an open /results without reload",
+ "level": "E2E",
+ "round": "round-a",
+ "run_id": "round-a-021610",
+ "mode": "RU",
+ "verdict": "PASS",
+ "started": "2026-12-22T02:22:15.313Z",
+ "ended": "2026-12-22T02:22:17.563Z",
+ "commit": "34d24dc",
+ "checks": [
+  {
+   "name": "POST /api/batches (page.request, same cookie)",
+   "expected": "201",
+   "actual": "201",
+   "ok": true
+  },
+  {
+   "name": "ROW appears ≤ 3 s",
+   "expected": "≤ 3000 ms",
+   "actual": "1334 ms",
+   "ok": true
+  },
+  {
+   "name": "ROW data-status OK ≤ 60 s",
+   "expected": "true",
+   "actual": "true",
+   "ok": true
+  },
+  {
+   "name": "main-frame navigations after opening (reload/goto)",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  }
+ ],
+ "notes": [],
+ "frames": [
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-3/001.png",
+   "hold": 1.5,
+   "caption": "staff1 /results open (empty)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-3/002.png",
+   "hold": 1.5,
+   "caption": "row appeared (no reload)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-3/003.png",
+   "hold": 2,
+   "caption": "row OK (no reload)"
+  },
+  {
+   "file": "hw/test/evidence/round-a/frames/TC-RES-3/004.png",
+   "hold": 3,
+   "caption": "verdict"
+  }
+ ]
+}
